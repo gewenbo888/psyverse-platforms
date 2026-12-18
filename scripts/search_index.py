@@ -16,6 +16,9 @@ labels = {'live': '实发已核验', 'history': '历史文章可读', 'support':
 counts = Counter(row['status'] for row in rows)
 assert set(counts) <= set(labels)
 intro = f'目录共 {len(rows):,} 条。' + '，'.join(f'{label} {counts[key]} 条' for key,label in labels.items()) + '。仅有新发布回执且匿名回读正文匹配的平台计入 1,000 个平台目标。'
+candidates = [row for row in rows if row.get('authorCandidate')]
+assert all(row['status'] == 'cataloged' for row in candidates)
+intro += f' 储备资源中含 {len(candidates)} 个作者入口候选，尚未通过实发验证。'
 page = ['''<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>创作者平台分类索引｜Psyverse Platforms</title>
@@ -39,7 +42,7 @@ for i,(name,items) in enumerate(groups.items()):
     full.extend(['','## '+name])
     for item in items:
         title = item['name'].split('@')[0].strip() or name
-        status = labels[item['status']]
+        status = '储备资源 · 作者入口候选' if item.get('authorCandidate') else labels[item['status']]
         line = f"{item['lang']} · {status}"
         detail = item['desc'] if 942 <= item['id'] <= 1030 else ''
         display = escape(title)
