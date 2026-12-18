@@ -1,27 +1,28 @@
 # Psyverse Platforms
 
-> 共 1030 个平台与社区，按类别和语言标签整理。编目储备仅供选站参考，注册、投稿和授权条件请以各平台规则为准。
+> 目录共 1,035 条。本轮实发 2 条，历史文章可读 14 条，辅助工具回读 274 条，合并或镜像 181 条，待复核 255 条，储备资源 309 条。仅本轮实发计入 1,000 个平台目标。
 
 ## 目录
+- [核验标准与回执](https://platforms.psyverse.fun/verification.html)
 - [平台搜索与筛选](https://platforms.psyverse.fun/)
 - [分类索引](https://platforms.psyverse.fun/directory.html)
 - [完整文本目录](https://platforms.psyverse.fun/llms-full.txt)
 
 ## 分类
-- [文化与文献 (8)](https://platforms.psyverse.fun/directory.html#group-0)
-- [音乐与声音 (17)](https://platforms.psyverse.fun/directory.html#group-1)
-- [播客制作与发行 (12)](https://platforms.psyverse.fun/directory.html#group-2)
-- [游戏与互动 (10)](https://platforms.psyverse.fun/directory.html#group-3)
-- [三维资产 (6)](https://platforms.psyverse.fun/directory.html#group-4)
-- [图库与设计 (12)](https://platforms.psyverse.fun/directory.html#group-5)
-- [影像素材 (5)](https://platforms.psyverse.fun/directory.html#group-6)
-- [故事与创作者社区 (3)](https://platforms.psyverse.fun/directory.html#group-7)
-- [创客与设计 (3)](https://platforms.psyverse.fun/directory.html#group-8)
-- [影视与短片 (6)](https://platforms.psyverse.fun/directory.html#group-9)
-- [插画与漫画 (7)](https://platforms.psyverse.fun/directory.html#group-10)
-- [独立博客与出版 (44)](https://platforms.psyverse.fun/directory.html#group-11)
-- [去中心化与抗审查 (85)](https://platforms.psyverse.fun/directory.html#group-12)
-- [极客代码与分发 (228)](https://platforms.psyverse.fun/directory.html#group-13)
+- [极客代码与分发 (233)](https://platforms.psyverse.fun/directory.html#group-0)
+- [文化与文献 (8)](https://platforms.psyverse.fun/directory.html#group-1)
+- [音乐与声音 (17)](https://platforms.psyverse.fun/directory.html#group-2)
+- [播客制作与发行 (12)](https://platforms.psyverse.fun/directory.html#group-3)
+- [游戏与互动 (10)](https://platforms.psyverse.fun/directory.html#group-4)
+- [三维资产 (6)](https://platforms.psyverse.fun/directory.html#group-5)
+- [图库与设计 (12)](https://platforms.psyverse.fun/directory.html#group-6)
+- [影像素材 (5)](https://platforms.psyverse.fun/directory.html#group-7)
+- [故事与创作者社区 (3)](https://platforms.psyverse.fun/directory.html#group-8)
+- [创客与设计 (3)](https://platforms.psyverse.fun/directory.html#group-9)
+- [影视与短片 (6)](https://platforms.psyverse.fun/directory.html#group-10)
+- [插画与漫画 (7)](https://platforms.psyverse.fun/directory.html#group-11)
+- [独立博客与出版 (44)](https://platforms.psyverse.fun/directory.html#group-12)
+- [去中心化与抗审查 (85)](https://platforms.psyverse.fun/directory.html#group-13)
 - [开源协同 Etherpad (229)](https://platforms.psyverse.fun/directory.html#group-14)
 - [顶级开发者生态 (169)](https://platforms.psyverse.fun/directory.html#group-15)
 - [东亚本土高流量 (48)](https://platforms.psyverse.fun/directory.html#group-16)
