@@ -12,10 +12,10 @@ assert len({p['id'] for p in rows}) == len(rows)
 groups = {}
 for row in reversed(rows):
     groups.setdefault(row['category'], []).append(row)
-labels = {'live': '本轮实发', 'history': '历史文章可读', 'support': '辅助工具回读', 'mirror': '合并或镜像', 'review': '待复核', 'cataloged': '储备资源'}
+labels = {'live': '实发已核验', 'history': '历史文章可读', 'support': '辅助工具回读', 'mirror': '合并或镜像', 'review': '待复核', 'expired': '旧回执超期', 'cataloged': '储备资源'}
 counts = Counter(row['status'] for row in rows)
 assert set(counts) <= set(labels)
-intro = f'目录共 {len(rows):,} 条。' + '，'.join(f'{label} {counts[key]} 条' for key,label in labels.items()) + '。仅本轮实发计入 1,000 个平台目标。'
+intro = f'目录共 {len(rows):,} 条。' + '，'.join(f'{label} {counts[key]} 条' for key,label in labels.items()) + '。仅有新发布回执且匿名回读正文匹配的平台计入 1,000 个平台目标。'
 page = ['''<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>创作者平台分类索引｜Psyverse Platforms</title>

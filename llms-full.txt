@@ -1,6 +1,55 @@
 # Psyverse Platforms
 
-> 目录共 1,035 条。本轮实发 2 条，历史文章可读 14 条，辅助工具回读 274 条，合并或镜像 181 条，待复核 255 条，储备资源 309 条。仅本轮实发计入 1,000 个平台目标。
+> 目录共 1,038 条。实发已核验 17 条，历史文章可读 2 条，辅助工具回读 292 条，合并或镜像 183 条，待复核 137 条，旧回执超期 98 条，储备资源 309 条。仅有新发布回执且匿名回读正文匹配的平台计入 1,000 个平台目标。
+
+## 独立博客与出版
+- Markdrop | EN · 实发已核验
+- Output.pub | EN · 实发已核验
+- Markdown.page | EN · 实发已核验
+- Royal Road | EN · 待复核
+- shrib.com | EN · 待复核
+- notepin.co | EN · 历史文章可读
+- static.md (Static.md Markdown Host) | EN · 实发已核验
+- markdown.bz (markdown共有ツール) | JA · 实发已核验
+- txt.fyi (txt.fyi Minimalist Publisher) | EN · 实发已核验
+- Joomag Digital Media | EN · 储备资源
+- FlipHTML5 | EN · 储备资源
+- AnyFlip | EN · 储备资源
+- PubHTML5 | EN · 储备资源
+- Yumpu Digital Documents | EN · 储备资源
+- Calaméo Publishing | EN · 储备资源
+- Issuu Digital Publishing | EN · 储备资源
+- Flipsnack | EN · 储备资源
+- Payhip Creator Platform | EN · 储备资源
+- Blurb Self-Publishing | EN · 储备资源
+- Lulu Publishing | EN · 储备资源
+- Draft2Digital | EN · 储备资源
+- Smashwords | EN · 储备资源
+- Barnes & Noble Press | EN · 储备资源
+- Kobo Writing Life | EN · 储备资源
+- Buy Me a Coffee | EN · 储备资源
+- Ko-fi Creator Community | EN · 储备资源
+- Gumroad Creator Hub | EN · 储备资源
+- Leanpub Agile Publishing | EN · 储备资源
+- Seeking Alpha Quant | EN · 储备资源
+- Notion Sites / Super.so | EN · 储备资源
+- Bandcamp | EN · 储备资源
+- SoundCloud | EN · 储备资源
+- Castbox | EN · 储备资源
+- Podbean | EN · 储备资源
+- Buttondown Pro | EN · 储备资源
+- Ghost | EN · 储备资源
+- WordPress.com | EN · 实发已核验
+- Blogger | EN · 实发已核验
+- note.com | EN · 待复核
+- Medium | EN · 待复核
+- mataroa.blog | EN · 实发已核验
+- rant.li | EN · 待复核
+- Paper.wf | EN · 待复核
+- Buttondown | EN · 待复核
+- Matters | EN · 待复核
+- Tumblr | EN · 待复核
+- Write.as | EN · 历史文章可读
 
 ## 极客代码与分发
 - TextDB | ZH · 辅助工具回读
@@ -10,17 +59,17 @@
 - Pastebin.fi | EN · 辅助工具回读
 - pastefy.app | EN · 待复核
 - zerobin.no | EN · 待复核
-- tasty.rocks | EN · 待复核
-- paste.rbn.gr | EN · 待复核
-- p.kapsi.fi | EN · 待复核
-- bin.nixnet.services | EN · 待复核
-- bin.mezzo.moe | EN · 待复核
-- bin.hbubli.cc | EN · 待复核
-- bin.bloat.cat | EN · 待复核
-- secrets.bytekrieger.de | DE · 待复核
-- bin.0xfc.de | DE · 待复核
+- tasty.rocks | EN · 辅助工具回读
+- paste.rbn.gr | EN · 辅助工具回读
+- p.kapsi.fi | EN · 辅助工具回读
+- bin.nixnet.services | EN · 辅助工具回读
+- bin.mezzo.moe | EN · 辅助工具回读
+- bin.hbubli.cc | EN · 辅助工具回读
+- bin.bloat.cat | EN · 辅助工具回读
+- secrets.bytekrieger.de | DE · 辅助工具回读
+- bin.0xfc.de | DE · 辅助工具回读
 - bin.wantguns.dev | EN · 辅助工具回读
-- privatenotes.canwork.cloud (canWork Cloud PrivateNotes) | EN · 待复核
+- privatenotes.canwork.cloud (canWork Cloud PrivateNotes) | EN · 辅助工具回读
 - pastie.dev (Pastie.dev) | EN · 待复核
 - pastebin.ai (Pastebin.ai) | EN · 辅助工具回读
 - ipasteit.bond (IPasteIt) | EN · 待复核
@@ -29,11 +78,11 @@
 - logshare.in (LogShare) | EN · 辅助工具回读
 - www.primenotepad.com/share-text (PrimeNotepad) | EN · 辅助工具回读
 - basedbin.fly.dev (BasedBin) | EN · 辅助工具回读
-- txtbin.org (TxtBin PrivateBin) | EN · 待复核
+- txtbin.org (TxtBin PrivateBin) | EN · 辅助工具回读
 - www.geany.org/p/ (Geany Pastebin) | EN · 待复核
 - paste.swordarmor.fr (Paste it §) | FR · 辅助工具回读
 - pastecn.com (pastecn) | EN · 辅助工具回读
-- dochost.io (dochost) | EN · 历史文章可读
+- dochost.io (dochost) | EN · 实发已核验
 - haste.prod.getfire.bot (Fire Hastebin) | EN · 待复核
 - tutpaste.com (TutPaste) | EN · 辅助工具回读
 - pasteithere.com (Paste It Here) | EN · 辅助工具回读
@@ -49,119 +98,119 @@
 - beanpaste.fun (BeanPaste) | EN · 辅助工具回读
 - 235523.xyz (MicroBin Public Node) | EN · 辅助工具回读
 - bin.bloerg.net (Bloerg Wastebin) | EN · 待复核
-- paste.nobaraproject.org (Nobara Project PrivateBin) | EN · 待复核
-- paste.milkywan.fr (MilkyWan PrivateBin) | FR · 待复核
-- paste.parinux.org (Parinux PrivateBin) | FR · 待复核
-- bin.garudalinux.org (Garuda Linux PrivateBin) | EN · 待复核
-- yhjf.gumin.cc.cd/ (YHjf PrivateBin) | EN · 待复核
-- xkwy2018.com/PrivateBin/ (xkwy2018 PrivateBin) | EN · 待复核
-- ktbky.kaaass.net/paste/ (KAAASS PrivateBin) | EN · 待复核
-- hoyfamily.tech/private/ (HoyFamily PrivateBin) | EN · 待复核
-- photistic.org/paste/ (Photistic PrivateBin) | EN · 待复核
-- www.encrypt0r.net/privatebin/ (Encrypt0r PrivateBin) | EN · 待复核
-- zerobin.oliverbuda.de (Oliver Buda PrivateBin) | DE · 待复核
-- pvnotes.sms-electro.no (SMS Electro PrivateBin) | EN · 待复核
-- secure.popien-webdesign.de (Popien Webdesign PrivateBin) | DE · 待复核
-- gilles.wittezaele.fr/paste/ (Gilles Wittezaele PrivateBin) | FR · 待复核
-- pw.bwv-net.de (BWV-Net PrivateBin) | DE · 待复核
-- privatebin.diyarciftci.xyz (DiyarCiftci PrivateBin) | EN · 待复核
-- securebin.fastm.de (FastM PrivateData PrivateBin) | DE · 待复核
-- privatebin-ext.dnx.lu (DNX Luxembourg PrivateBin) | EN · 待复核
-- private.cyclelab.eu (CycleLab EU PrivateBin) | EN · 待复核
-- logs.notifiarr.com (Notifiarr PrivateBin) | EN · 待复核
-- copypaste.aiagency.now (AI Agency PrivateBin) | EN · 待复核
-- private.nowhere.com.au (Nowhere.com.au PrivateBin) | EN · 待复核
+- paste.nobaraproject.org (Nobara Project PrivateBin) | EN · 辅助工具回读
+- paste.milkywan.fr (MilkyWan PrivateBin) | FR · 辅助工具回读
+- paste.parinux.org (Parinux PrivateBin) | FR · 辅助工具回读
+- bin.garudalinux.org (Garuda Linux PrivateBin) | EN · 旧回执超期
+- yhjf.gumin.cc.cd/ (YHjf PrivateBin) | EN · 旧回执超期
+- xkwy2018.com/PrivateBin/ (xkwy2018 PrivateBin) | EN · 旧回执超期
+- ktbky.kaaass.net/paste/ (KAAASS PrivateBin) | EN · 旧回执超期
+- hoyfamily.tech/private/ (HoyFamily PrivateBin) | EN · 旧回执超期
+- photistic.org/paste/ (Photistic PrivateBin) | EN · 旧回执超期
+- www.encrypt0r.net/privatebin/ (Encrypt0r PrivateBin) | EN · 旧回执超期
+- zerobin.oliverbuda.de (Oliver Buda PrivateBin) | DE · 旧回执超期
+- pvnotes.sms-electro.no (SMS Electro PrivateBin) | EN · 旧回执超期
+- secure.popien-webdesign.de (Popien Webdesign PrivateBin) | DE · 旧回执超期
+- gilles.wittezaele.fr/paste/ (Gilles Wittezaele PrivateBin) | FR · 旧回执超期
+- pw.bwv-net.de (BWV-Net PrivateBin) | DE · 旧回执超期
+- privatebin.diyarciftci.xyz (DiyarCiftci PrivateBin) | EN · 旧回执超期
+- securebin.fastm.de (FastM PrivateData PrivateBin) | DE · 旧回执超期
+- privatebin-ext.dnx.lu (DNX Luxembourg PrivateBin) | EN · 旧回执超期
+- private.cyclelab.eu (CycleLab EU PrivateBin) | EN · 旧回执超期
+- logs.notifiarr.com (Notifiarr PrivateBin) | EN · 旧回执超期
+- copypaste.aiagency.now (AI Agency PrivateBin) | EN · 旧回执超期
+- private.nowhere.com.au (Nowhere.com.au PrivateBin) | EN · 旧回执超期
 - bin.readthedocs.fr (ReadTheDocs Bin) | FR · 待复核
 - paste.unit193.net (Unit193 ZeroBin) | EN · 待复核
-- privatepastebin.com (Private Paste Bin PrivateBin) | EN · 待复核
-- paste.momobako.com (Nanahira's Pastebin PrivateBin) | EN · 待复核
-- pastebin.24unix.net (24unix.net PrivateBin) | EN · 待复核
-- ponypaste.de (PonyPaste PrivateBin) | DE · 待复核
-- privatebin.mbiz.io (Monsieur Biz PrivateBin) | FR · 待复核
+- privatepastebin.com (Private Paste Bin PrivateBin) | EN · 旧回执超期
+- paste.momobako.com (Nanahira's Pastebin PrivateBin) | EN · 旧回执超期
+- pastebin.24unix.net (24unix.net PrivateBin) | EN · 旧回执超期
+- ponypaste.de (PonyPaste PrivateBin) | DE · 旧回执超期
+- privatebin.mbiz.io (Monsieur Biz PrivateBin) | FR · 旧回执超期
 - 8n1.org (Nu::Simple Pastebin) | EN · 辅助工具回读
-- paste.grammicals.com (Grammicals PrivateBin) | EN · 待复核
-- ots.pfcloud.io (Pfcloud PrivateBin) | EN · 待复核
+- paste.grammicals.com (Grammicals PrivateBin) | EN · 旧回执超期
+- ots.pfcloud.io (Pfcloud PrivateBin) | EN · 旧回执超期
 - bin.lysator.liu.se (Lysator Wastebin) | EN · 辅助工具回读
-- bin.chimuc.com (ChiMuc PrivateBin) | VI · 待复核
-- paste.tech-port.de (Tech-Port Paste PrivateBin) | DE · 待复核
-- bin.vdx.sh (VDX Bin PrivateBin) | EN · 待复核
-- pb.fly.dev (Fly.dev PrivateBin) | EN · 待复核
-- lukisko.eu/privbin/ (MyBin PrivateBin) | EN · 待复核
-- secure.superior.nl/paste/ (Superior B.V. PrivateBin) | NL · 待复核
-- bin.habedieeh.re (EhrenBin PrivateBin) | DE · 待复核
-- paste.helkor.eu (Helkor.eu PrivateBin) | EN · 待复核
-- privatebin.zebandt.dev (Zebandt PrivateBin) | EN · 待复核
-- bin.jmayr.de (JMayr PrivateBin) | DE · 待复核
-- paste.i2pd.xyz (PurpleI2P PrivateBin) | EN · 待复核
-- privatebin.freinetz.ch (Freinetz CH PrivateBin) | DE · 待复核
-- paste.tecff.de (TecFF PrivateBin) | DE · 待复核
-- privatebin.unige.ch (UNIGE PrivateBin) | FR · 待复核
-- privatebin.is (PrivateBin.is) | EN · 待复核
-- zbin.io (zbin.io PrivateBin) | EN · 待复核
-- notas.gatooscuro.xyz (Notas Gato Oscuro PrivateBin) | ES · 待复核
-- p.dousse.eu (DousseBin PrivateBin) | FR · 待复核
-- ots.ip-projects.de (IPP PrivateBin) | DE · 待复核
-- secrets.janjaapvandijk.nl (Janjaap van Dijk Secrets PrivateBin) | NL · 待复核
-- bin.2255.me (Roki's PrivateBin) | EN · 待复核
-- ots.kocsar.com (Kocsar PrivateBin) | EN · 待复核
-- paste.captain.webhop.org (Captain Webhop PrivateBin) | EN · 待复核
-- privatebin.kilya.net (Kilya PrivateBin) | EN · 待复核
-- pb.fbin.in (FBin PrivateBin) | EN · 待复核
-- hot.phat.wales (Hot Phat Wales PrivateBin) | EN · 待复核
-- vadian.cc (Vadian.cc PrivateBin) | EN · 待复核
-- paste.linxx.net (Linxx PrivateBin) | EN · 待复核
-- paste.apphoster.cc (AppHoster PrivateBin) | EN · 待复核
-- private.keokee.com (Keokee PrivateBin) | EN · 待复核
-- paste.encrypt.co.il (Encrypted Pastes PrivateBin) | EN · 待复核
-- pbin.app.nyara.cloud (Nyara.cloud PrivateBin) | EN · 待复核
-- bin.graveyard.sh (Graveyard.sh PrivateBin) | EN · 待复核
-- pastebin.kelsoncraft.net (Kelsoncraft PrivateBin) | EN · 待复核
-- bin.outv.im (Outv.im PrivateBin) | EN · 待复核
-- enjoys.rocks (RockBin PrivateBin) | EN · 待复核
-- privatebin.lol (PrivateBin.lol) | EN · 待复核
-- paste.plus (Paste.plus PrivateBin) | EN · 待复核
+- bin.chimuc.com (ChiMuc PrivateBin) | VI · 旧回执超期
+- paste.tech-port.de (Tech-Port Paste PrivateBin) | DE · 旧回执超期
+- bin.vdx.sh (VDX Bin PrivateBin) | EN · 旧回执超期
+- pb.fly.dev (Fly.dev PrivateBin) | EN · 旧回执超期
+- lukisko.eu/privbin/ (MyBin PrivateBin) | EN · 旧回执超期
+- secure.superior.nl/paste/ (Superior B.V. PrivateBin) | NL · 旧回执超期
+- bin.habedieeh.re (EhrenBin PrivateBin) | DE · 旧回执超期
+- paste.helkor.eu (Helkor.eu PrivateBin) | EN · 旧回执超期
+- privatebin.zebandt.dev (Zebandt PrivateBin) | EN · 旧回执超期
+- bin.jmayr.de (JMayr PrivateBin) | DE · 旧回执超期
+- paste.i2pd.xyz (PurpleI2P PrivateBin) | EN · 旧回执超期
+- privatebin.freinetz.ch (Freinetz CH PrivateBin) | DE · 旧回执超期
+- paste.tecff.de (TecFF PrivateBin) | DE · 旧回执超期
+- privatebin.unige.ch (UNIGE PrivateBin) | FR · 旧回执超期
+- privatebin.is (PrivateBin.is) | EN · 旧回执超期
+- zbin.io (zbin.io PrivateBin) | EN · 旧回执超期
+- notas.gatooscuro.xyz (Notas Gato Oscuro PrivateBin) | ES · 旧回执超期
+- p.dousse.eu (DousseBin PrivateBin) | FR · 旧回执超期
+- ots.ip-projects.de (IPP PrivateBin) | DE · 旧回执超期
+- secrets.janjaapvandijk.nl (Janjaap van Dijk Secrets PrivateBin) | NL · 旧回执超期
+- bin.2255.me (Roki's PrivateBin) | EN · 旧回执超期
+- ots.kocsar.com (Kocsar PrivateBin) | EN · 旧回执超期
+- paste.captain.webhop.org (Captain Webhop PrivateBin) | EN · 旧回执超期
+- privatebin.kilya.net (Kilya PrivateBin) | EN · 旧回执超期
+- pb.fbin.in (FBin PrivateBin) | EN · 旧回执超期
+- hot.phat.wales (Hot Phat Wales PrivateBin) | EN · 旧回执超期
+- vadian.cc (Vadian.cc PrivateBin) | EN · 旧回执超期
+- paste.linxx.net (Linxx PrivateBin) | EN · 旧回执超期
+- paste.apphoster.cc (AppHoster PrivateBin) | EN · 旧回执超期
+- private.keokee.com (Keokee PrivateBin) | EN · 旧回执超期
+- paste.encrypt.co.il (Encrypted Pastes PrivateBin) | EN · 旧回执超期
+- pbin.app.nyara.cloud (Nyara.cloud PrivateBin) | EN · 旧回执超期
+- bin.graveyard.sh (Graveyard.sh PrivateBin) | EN · 旧回执超期
+- pastebin.kelsoncraft.net (Kelsoncraft PrivateBin) | EN · 旧回执超期
+- bin.outv.im (Outv.im PrivateBin) | EN · 旧回执超期
+- enjoys.rocks (RockBin PrivateBin) | EN · 旧回执超期
+- privatebin.lol (PrivateBin.lol) | EN · 旧回执超期
+- paste.plus (Paste.plus PrivateBin) | EN · 旧回执超期
 - pastie.io (Pastie.io) | EN · 辅助工具回读
-- paste.eccologic.net (Eccologic PrivateBin) | EN · 待复核
-- paste.fckswg.de (fckswgPaste PrivateBin) | DE · 待复核
-- paste.gstd.eu (gstd.eu PrivateBin) | EN · 待复核
-- paste.coalserver.de (Coalbin PrivateBin) | DE · 待复核
-- bin.6600.fyi (6600.fyi PrivateBin) | EN · 待复核
-- textbin.quick-space.de (Quick-Space TextBin) | DE · 待复核
+- paste.eccologic.net (Eccologic PrivateBin) | EN · 旧回执超期
+- paste.fckswg.de (fckswgPaste PrivateBin) | DE · 旧回执超期
+- paste.gstd.eu (gstd.eu PrivateBin) | EN · 旧回执超期
+- paste.coalserver.de (Coalbin PrivateBin) | DE · 旧回执超期
+- bin.6600.fyi (6600.fyi PrivateBin) | EN · 旧回执超期
+- textbin.quick-space.de (Quick-Space TextBin) | DE · 旧回执超期
 - 03c.de (03c.de PrivateBin) | DE · 待复核
-- passwords.gestionalda.com (Alda Passwords PrivateBin) | ES · 待复核
+- passwords.gestionalda.com (Alda Passwords PrivateBin) | ES · 旧回执超期
 - defuse.ca (Defuse Security Encrypted Pastebin) | EN · 辅助工具回读
-- tools.beardic.cn/paste/ (Beardic PrivateBin) | ZH · 待复核
-- privatebin.seattlematrix.org (Seattle Matrix PrivateBin) | EN · 待复核
-- snip.dssr.ch (DSSR PrivateBin) | DE · 待复核
-- paste.nz (Paste.nz PrivateBin) | EN · 待复核
-- safepad.pagnozzi.info (SafePAD PrivateBin) | IT · 待复核
-- pastebin.hot-chilli.net (Hot-Chilli PrivateBin) | EN · 待复核
-- bin.senofo.de (Senofo PrivateBin) | DE · 待复核
-- paste.vonar.ch (Paste | EN · 待复核
-- paste.elyday.net (Elyday MyPaste PrivateBin) | DE · 待复核
-- paste.webevolutions.ch (WebEvolutions PrivateBin) | FR · 待复核
-- paste.ethernia.net (Ethernia PrivateBin) | EN · 待复核
-- cpaste.org (CPaste PrivateBin) | EN · 待复核
-- notizen.freifunk-ba.de (Freifunk BA PrivateBin) | DE · 待复核
+- tools.beardic.cn/paste/ (Beardic PrivateBin) | ZH · 旧回执超期
+- privatebin.seattlematrix.org (Seattle Matrix PrivateBin) | EN · 旧回执超期
+- snip.dssr.ch (DSSR PrivateBin) | DE · 旧回执超期
+- paste.nz (Paste.nz PrivateBin) | EN · 旧回执超期
+- safepad.pagnozzi.info (SafePAD PrivateBin) | IT · 旧回执超期
+- pastebin.hot-chilli.net (Hot-Chilli PrivateBin) | EN · 旧回执超期
+- bin.senofo.de (Senofo PrivateBin) | DE · 旧回执超期
+- paste.vonar.ch (Paste | EN · 旧回执超期
+- paste.elyday.net (Elyday MyPaste PrivateBin) | DE · 旧回执超期
+- paste.webevolutions.ch (WebEvolutions PrivateBin) | FR · 旧回执超期
+- paste.ethernia.net (Ethernia PrivateBin) | EN · 旧回执超期
+- cpaste.org (CPaste PrivateBin) | EN · 旧回执超期
+- notizen.freifunk-ba.de (Freifunk BA PrivateBin) | DE · 旧回执超期
 - paste.omnios.org (OmniOS PrivateBin) | EN · 待复核
 - 0bin.xyz (Papyrus Paste) | EN · 待复核
-- anonpaste.org (AnonPaste PrivateBin) | EN · 待复核
+- anonpaste.org (AnonPaste PrivateBin) | EN · 旧回执超期
 - nopaste.net (pcopy REST Clipboard) | EN · 辅助工具回读
-- privatebin.cc (PrivateBin.cc) | EN · 待复核
-- geheimvandesmit.nl (SMIT PrivateBin) | NL · 待复核
-- privatebin.devol.it (Devol PrivateBin) | IT · 待复核
+- privatebin.cc (PrivateBin.cc) | EN · 旧回执超期
+- geheimvandesmit.nl (SMIT PrivateBin) | NL · 旧回执超期
+- privatebin.devol.it (Devol PrivateBin) | IT · 旧回执超期
 - paste.myconan.net (MyConan Zeropaste) | EN · 辅助工具回读
-- pb.jaska.cc (Jaska PrivateBin) | EN · 待复核
-- privatebin.vaclavek.cloud (Vaclavek PrivateBin) | EN · 待复核
-- otp.media-kontor.com (Media-Kontor PrivateBin) | DE · 待复核
-- privatebin.app (Binero PrivateBin) | EN · 待复核
-- paste.mayhem.academy (Mayhem PrivateBin) | FR · 待复核
-- paste.lugons.org (LUGONS PrivateBin) | EN · 待复核
-- 0bin.ch (Swiss 0bin PrivateBin) | DE · 待复核
+- pb.jaska.cc (Jaska PrivateBin) | EN · 旧回执超期
+- privatebin.vaclavek.cloud (Vaclavek PrivateBin) | EN · 旧回执超期
+- otp.media-kontor.com (Media-Kontor PrivateBin) | DE · 旧回执超期
+- privatebin.app (Binero PrivateBin) | EN · 旧回执超期
+- paste.mayhem.academy (Mayhem PrivateBin) | FR · 旧回执超期
+- paste.lugons.org (LUGONS PrivateBin) | EN · 旧回执超期
+- 0bin.ch (Swiss 0bin PrivateBin) | DE · 旧回执超期
 - paste.opendev.org (OpenDev LodgeIt) | EN · 辅助工具回读
-- paste.dvotx.org (dvotx PrivateBin) | EN · 待复核
-- privatebin.ch (Swiss PrivateBin) | EN · 待复核
-- bin.idrix.fr (IDRIX PrivateBin) | FR · 待复核
+- paste.dvotx.org (dvotx PrivateBin) | EN · 旧回执超期
+- privatebin.ch (Swiss PrivateBin) | EN · 旧回执超期
+- bin.idrix.fr (IDRIX PrivateBin) | FR · 旧回执超期
 - paste.tr (Turkish Pastebin) | TR · 辅助工具回读
 - paste.coagul.org (COAGUL Goploader) | FR · 待复核
 - paste.fhrnet.eu (FHRNet Paste) | EN · 辅助工具回读
@@ -196,7 +245,7 @@
 - haste.unbelievaboat.com | EN · 待复核
 - batbin.me | EN · 辅助工具回读
 - paste.enginehub.org | EN · 辅助工具回读
-- katb.in | EN · 待复核
+- katb.in | EN · 辅助工具回读
 - paste.gentoo.zip | EN · 辅助工具回读
 - hst.sh | EN · 待复核
 - paste.osmc.tv | EN · 辅助工具回读
@@ -219,9 +268,9 @@
 - Raw Silicon CDN | EN · 合并或镜像
 - Raw Manifest CDN | EN · 合并或镜像
 - Statically CDN | EN · 合并或镜像
-- Paste.rs Rust Code & Text Drop | EN · 待复核
+- Paste.rs Rust Code & Text Drop | EN · 合并或镜像
 - CachyOS Paste | RU · 待复核
-- Paste2.org | RU · 待复核
+- Paste2.org | RU · 辅助工具回读
 - Raw GitHub | EN · 合并或镜像
 - jsDelivr Global Open CDN | EN · 合并或镜像
 - paste.helpch.at | EN · 待复核
@@ -234,7 +283,7 @@
 - paste.sh | EN · 待复核
 - paste.c-net.org | EN · 辅助工具回读
 - dpaste.com | EN · 待复核
-- rentry.co | EN · 历史文章可读
+- rentry.co | EN · 实发已核验
 - paste.rs | EN · 待复核
 
 ## 文化与文献
@@ -348,52 +397,6 @@
 - Blender Artists | EN · 储备资源 展示 Blender 渲染作品，讨论角色建模、灯光和动画制作。
 - pixiv | JA · 储备资源 按日文标签查找插画、漫画和小说，了解角色题材的读者偏好。
 
-## 独立博客与出版
-- Royal Road | EN · 待复核
-- shrib.com | EN · 待复核
-- notepin.co | EN · 历史文章可读
-- static.md (Static.md Markdown Host) | EN · 历史文章可读
-- markdown.bz (markdown共有ツール) | JA · 历史文章可读
-- txt.fyi (txt.fyi Minimalist Publisher) | EN · 历史文章可读
-- Joomag Digital Media | EN · 储备资源
-- FlipHTML5 | EN · 储备资源
-- AnyFlip | EN · 储备资源
-- PubHTML5 | EN · 储备资源
-- Yumpu Digital Documents | EN · 储备资源
-- Calaméo Publishing | EN · 储备资源
-- Issuu Digital Publishing | EN · 储备资源
-- Flipsnack | EN · 储备资源
-- Payhip Creator Platform | EN · 储备资源
-- Blurb Self-Publishing | EN · 储备资源
-- Lulu Publishing | EN · 储备资源
-- Draft2Digital | EN · 储备资源
-- Smashwords | EN · 储备资源
-- Barnes & Noble Press | EN · 储备资源
-- Kobo Writing Life | EN · 储备资源
-- Buy Me a Coffee | EN · 储备资源
-- Ko-fi Creator Community | EN · 储备资源
-- Gumroad Creator Hub | EN · 储备资源
-- Leanpub Agile Publishing | EN · 储备资源
-- Seeking Alpha Quant | EN · 储备资源
-- Notion Sites / Super.so | EN · 储备资源
-- Bandcamp | EN · 储备资源
-- SoundCloud | EN · 储备资源
-- Castbox | EN · 储备资源
-- Podbean | EN · 储备资源
-- Buttondown Pro | EN · 储备资源
-- Ghost | EN · 储备资源
-- WordPress.com | EN · 历史文章可读
-- Blogger | EN · 历史文章可读
-- note.com | EN · 待复核
-- Medium | EN · 待复核
-- mataroa.blog | EN · 历史文章可读
-- rant.li | EN · 待复核
-- Paper.wf | EN · 待复核
-- Buttondown | EN · 待复核
-- Matters | EN · 待复核
-- Tumblr | EN · 待复核
-- Write.as | EN · 历史文章可读
-
 ## 去中心化与抗审查
 - ntfy.envs.net | EN · 待复核
 - offchain.pub | EN · 待复核
@@ -446,7 +449,7 @@
 - YakiHonne Web3 Publishing | EN · 待复核
 - Nostr Iris Client (iris.to) | EN · 合并或镜像
 - Nostr Coracle Client | EN · 合并或镜像
-- Bluesky WhiteWind | EN · 历史文章可读
+- Bluesky WhiteWind | EN · 实发已核验
 - Nostr Habla.news | EN · 储备资源
 - Mirror.xyz / Paragraph | EN · 储备资源
 - Snapshot Governance | EN · 储备资源
@@ -459,7 +462,7 @@
 - DeBank Stream | EN · 储备资源
 - Lens Protocol / Hey | EN · 储备资源
 - Farcaster / Warpcast | EN · 储备资源
-- Bluesky | EN · 历史文章可读
+- Bluesky | EN · 实发已核验
 - Nostr NIP-23 长文 | EN · 待复核
 - Mastodon defcon.social | EN · 待复核
 - Nostr primal.net | EN · 合并或镜像
@@ -479,7 +482,7 @@
 - Mastodon piaille.fr | FR · 待复核
 - Mastodon ieji.de | DE · 待复核
 - Mastodon tilde.zone | EN · 待复核
-- Telegraph (×20语言) | EN · 历史文章可读
+- Telegraph (×20语言) | EN · 实发已核验
 
 ## 开源协同 Etherpad
 - hedgedoc.c3d2.de | DE · 待复核
@@ -574,10 +577,10 @@
 - etherpad.debalance.de (Debalance.de Etherpad) | DE · 辅助工具回读
 - pad.cryptler.com (Cryptler Pads Etherpad) | EN · 辅助工具回读
 - pad.confederationpaysanne.fr (Confédération Paysanne Etherpad) | FR · 辅助工具回读
-- pad.void.gr (Voidpad Etherpad) | EL · 待复核
+- pad.void.gr (Voidpad Etherpad) | EL · 辅助工具回读
 - pad.mikutano.co.tz (eMikutano-Pad Tanzania Etherpad) | SW · 辅助工具回读
 - etherpad.lkcamp.dev (LKCAMP Brazil Etherpad) | PT · 辅助工具回读
-- pad.demokratische-ki.de (Demokratische KI Etherpad) | DE · 待复核
+- pad.demokratische-ki.de (Demokratische KI Etherpad) | DE · 辅助工具回读
 - etherpad.hackersanddesigners.nl (Hackers & Designers Etherpad) | NL · 辅助工具回读
 - pad.jnnk.uber.space (Jnnk Uberspace Etherpad) | DE · 辅助工具回读
 - tinycolab.com (Tiny Colab Etherpad) | EN · 辅助工具回读
@@ -869,11 +872,11 @@
 - GitHub Releases | EN · 合并或镜像
 - Netlify Drop | EN · 待复核
 - Product Hunt | EN · 待复核
-- GitHub · 仓库文档 | EN · 本轮实发
+- GitHub · 仓库文档 | EN · 实发已核验
 - CodePen | EN · 待复核
 - Read the Docs | EN · 待复核
-- Vercel · 自有站点 | EN · 本轮实发
-- surge.sh | EN · 历史文章可读
+- Vercel · 自有站点 | EN · 实发已核验
+- surge.sh | EN · 实发已核验
 - GitHub Pages | EN · 合并或镜像
 - GitHub Gist | EN · 合并或镜像
 - velog.io | EN · 待复核
@@ -1081,7 +1084,7 @@
 - GitHub Pull Request #18 | HE · 合并或镜像
 - GitHub Discussions #17 | IT · 合并或镜像
 - GitHub Issue #16 | PL · 合并或镜像
-- GitHub Release Asset CDN (Tarball) | HI · 待复核
+- GitHub Release Asset CDN (Tarball) | HI · 合并或镜像
 - GitHub Commits Web | BN · 合并或镜像
 - GitHub Tags Tree (v1.7.0) | TR · 合并或镜像
 - GitHub Release v1.7.0 | VI · 合并或镜像
