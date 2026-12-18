@@ -37,7 +37,7 @@ for i,(name,items) in enumerate(groups.items()):
         title = item['name'].split('@')[0].strip() or name
         status = {'cataloged':'编目储备','stateless':'开放或 API','active':'已验证账号'}[item['status']]
         line = f"{item['lang']} · {status}"
-        detail = item['desc'] if 942 <= item['id'] <= 976 else ''
+        detail = item['desc'] if 942 <= item['id'] <= 1030 else ''
         page.append(f'<li>{escape(title)}<small>{line}</small>{escape(detail)}</li>')
         full.append(f'- {title} | {line} {detail}'.rstrip())
     page.append('</ul><a href="#categories">返回分类</a>')
