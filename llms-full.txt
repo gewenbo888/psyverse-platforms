@@ -1,8 +1,11 @@
 # Psyverse Platforms
 
-> 目录共 1,038 条。实发已核验 17 条，历史文章可读 2 条，辅助工具回读 292 条，合并或镜像 183 条，待复核 137 条，旧回执超期 98 条，储备资源 309 条。仅有新发布回执且匿名回读正文匹配的平台计入 1,000 个平台目标。
+> 目录共 1,041 条。实发已核验 21 条，历史文章可读 3 条，辅助工具回读 293 条，工具未核实正文 91 条，合并或镜像 201 条，待复核 40 条，旧回执超期 98 条，储备资源 294 条。仅有新发布回执且匿名回读正文匹配的平台计入 1,000 个平台目标。
 
 ## 独立博客与出版
+- easl | EN · 实发已核验
+- ShipPage | EN · 实发已核验
+- Verbose.blog | EN · 实发已核验
 - Markdrop | EN · 实发已核验
 - Output.pub | EN · 实发已核验
 - Markdown.page | EN · 实发已核验
@@ -37,7 +40,7 @@
 - SoundCloud | EN · 储备资源
 - Castbox | EN · 储备资源
 - Podbean | EN · 储备资源
-- Buttondown Pro | EN · 储备资源
+- Buttondown Pro | EN · 合并或镜像
 - Ghost | EN · 储备资源
 - WordPress.com | EN · 实发已核验
 - Blogger | EN · 实发已核验
@@ -57,8 +60,8 @@
 - openSUSE Paste | EN · 辅助工具回读
 - FTB Paste | EN · 辅助工具回读
 - Pastebin.fi | EN · 辅助工具回读
-- pastefy.app | EN · 待复核
-- zerobin.no | EN · 待复核
+- pastefy.app | EN · 工具未核实正文
+- zerobin.no | EN · 工具未核实正文
 - tasty.rocks | EN · 辅助工具回读
 - paste.rbn.gr | EN · 辅助工具回读
 - p.kapsi.fi | EN · 辅助工具回读
@@ -70,34 +73,34 @@
 - bin.0xfc.de | DE · 辅助工具回读
 - bin.wantguns.dev | EN · 辅助工具回读
 - privatenotes.canwork.cloud (canWork Cloud PrivateNotes) | EN · 辅助工具回读
-- pastie.dev (Pastie.dev) | EN · 待复核
+- pastie.dev (Pastie.dev) | EN · 工具未核实正文
 - pastebin.ai (Pastebin.ai) | EN · 辅助工具回读
-- ipasteit.bond (IPasteIt) | EN · 待复核
+- ipasteit.bond (IPasteIt) | EN · 工具未核实正文
 - paste.squadroom.app (SquadRoom Paste) | EN · 辅助工具回读
-- markdownpastebin.com (MarkdownPastebin) | EN · 待复核
+- markdownpastebin.com (MarkdownPastebin) | EN · 工具未核实正文
 - logshare.in (LogShare) | EN · 辅助工具回读
 - www.primenotepad.com/share-text (PrimeNotepad) | EN · 辅助工具回读
 - basedbin.fly.dev (BasedBin) | EN · 辅助工具回读
 - txtbin.org (TxtBin PrivateBin) | EN · 辅助工具回读
-- www.geany.org/p/ (Geany Pastebin) | EN · 待复核
+- www.geany.org/p/ (Geany Pastebin) | EN · 工具未核实正文
 - paste.swordarmor.fr (Paste it §) | FR · 辅助工具回读
 - pastecn.com (pastecn) | EN · 辅助工具回读
 - dochost.io (dochost) | EN · 实发已核验
-- haste.prod.getfire.bot (Fire Hastebin) | EN · 待复核
+- haste.prod.getfire.bot (Fire Hastebin) | EN · 工具未核实正文
 - tutpaste.com (TutPaste) | EN · 辅助工具回读
 - pasteithere.com (Paste It Here) | EN · 辅助工具回读
 - n0paste.eu (n0paste.eu Paste) | EN · 辅助工具回读
-- commie.io (Commie Paste) | EN · 待复核
+- commie.io (Commie Paste) | EN · 工具未核实正文
 - pastecode.ru (Pastecode Russia) | RU · 辅助工具回读
 - xi.pe (xi.pe Plain-Text Paste API) | EN · 辅助工具回读
 - paste.bea.sh (Bea Paste) | EN · 辅助工具回读
-- zerobin-legacy.dssr.ch (dSSR ZeroBin 0.20) | DE · 待复核
+- zerobin-legacy.dssr.ch (dSSR ZeroBin 0.20) | DE · 工具未核实正文
 - bin.jarkon.fi (Jarkon Bin) | EN · 辅助工具回读
-- hastebin.dev (Hastebin.dev Public Node) | EN · 待复核
+- hastebin.dev (Hastebin.dev Public Node) | EN · 工具未核实正文
 - pastes.fmhy.net (Snowbin Pastebin) | EN · 辅助工具回读
 - beanpaste.fun (BeanPaste) | EN · 辅助工具回读
 - 235523.xyz (MicroBin Public Node) | EN · 辅助工具回读
-- bin.bloerg.net (Bloerg Wastebin) | EN · 待复核
+- bin.bloerg.net (Bloerg Wastebin) | EN · 工具未核实正文
 - paste.nobaraproject.org (Nobara Project PrivateBin) | EN · 辅助工具回读
 - paste.milkywan.fr (MilkyWan PrivateBin) | FR · 辅助工具回读
 - paste.parinux.org (Parinux PrivateBin) | FR · 辅助工具回读
@@ -120,8 +123,8 @@
 - logs.notifiarr.com (Notifiarr PrivateBin) | EN · 旧回执超期
 - copypaste.aiagency.now (AI Agency PrivateBin) | EN · 旧回执超期
 - private.nowhere.com.au (Nowhere.com.au PrivateBin) | EN · 旧回执超期
-- bin.readthedocs.fr (ReadTheDocs Bin) | FR · 待复核
-- paste.unit193.net (Unit193 ZeroBin) | EN · 待复核
+- bin.readthedocs.fr (ReadTheDocs Bin) | FR · 工具未核实正文
+- paste.unit193.net (Unit193 ZeroBin) | EN · 工具未核实正文
 - privatepastebin.com (Private Paste Bin PrivateBin) | EN · 旧回执超期
 - paste.momobako.com (Nanahira's Pastebin PrivateBin) | EN · 旧回执超期
 - pastebin.24unix.net (24unix.net PrivateBin) | EN · 旧回执超期
@@ -176,7 +179,7 @@
 - paste.coalserver.de (Coalbin PrivateBin) | DE · 旧回执超期
 - bin.6600.fyi (6600.fyi PrivateBin) | EN · 旧回执超期
 - textbin.quick-space.de (Quick-Space TextBin) | DE · 旧回执超期
-- 03c.de (03c.de PrivateBin) | DE · 待复核
+- 03c.de (03c.de PrivateBin) | DE · 工具未核实正文
 - passwords.gestionalda.com (Alda Passwords PrivateBin) | ES · 旧回执超期
 - defuse.ca (Defuse Security Encrypted Pastebin) | EN · 辅助工具回读
 - tools.beardic.cn/paste/ (Beardic PrivateBin) | ZH · 旧回执超期
@@ -192,8 +195,8 @@
 - paste.ethernia.net (Ethernia PrivateBin) | EN · 旧回执超期
 - cpaste.org (CPaste PrivateBin) | EN · 旧回执超期
 - notizen.freifunk-ba.de (Freifunk BA PrivateBin) | DE · 旧回执超期
-- paste.omnios.org (OmniOS PrivateBin) | EN · 待复核
-- 0bin.xyz (Papyrus Paste) | EN · 待复核
+- paste.omnios.org (OmniOS PrivateBin) | EN · 工具未核实正文
+- 0bin.xyz (Papyrus Paste) | EN · 工具未核实正文
 - anonpaste.org (AnonPaste PrivateBin) | EN · 旧回执超期
 - nopaste.net (pcopy REST Clipboard) | EN · 辅助工具回读
 - privatebin.cc (PrivateBin.cc) | EN · 旧回执超期
@@ -212,47 +215,47 @@
 - privatebin.ch (Swiss PrivateBin) | EN · 旧回执超期
 - bin.idrix.fr (IDRIX PrivateBin) | FR · 旧回执超期
 - paste.tr (Turkish Pastebin) | TR · 辅助工具回读
-- paste.coagul.org (COAGUL Goploader) | FR · 待复核
+- paste.coagul.org (COAGUL Goploader) | FR · 工具未核实正文
 - paste.fhrnet.eu (FHRNet Paste) | EN · 辅助工具回读
-- paste.org.cn (代码便利贴) | ZH · 待复核
+- paste.org.cn (代码便利贴) | ZH · 工具未核实正文
 - paste.cat (Paste.cat) | EN · 辅助工具回读
 - mocki.io (Public Mock API) | EN · 辅助工具回读
 - paste.in.ua (piu Pastebin) | EN · 辅助工具回读
-- haste.rys.pw (Rys Hastebin) | EN · 待复核
-- paste.labymod.net (LabyMod Paste) | EN · 待复核
+- haste.rys.pw (Rys Hastebin) | EN · 工具未核实正文
+- paste.labymod.net (LabyMod Paste) | EN · 工具未核实正文
 - qu.ax | EN · 辅助工具回读
 - paste.fyi | EN · 辅助工具回读
 - paste.gentoozh.org (Gentoo-zh Paste) | EN · 辅助工具回读
-- wastebin.zip | EN · 待复核
+- wastebin.zip | EN · 工具未核实正文
 - freepastebin.com (FreePastebin) | EN · 辅助工具回读
-- nullpaste.org (NullPaste) | EN · 待复核
-- ptsv3.com (PTSV3) | EN · 待复核
-- tmpfiles.org (/tmp/files) | EN · 待复核
+- nullpaste.org (NullPaste) | EN · 工具未核实正文
+- ptsv3.com (PTSV3) | EN · 工具未核实正文
+- tmpfiles.org (/tmp/files) | EN · 工具未核实正文
 - pastebin.cz (Pastebin.cz) | EN · 辅助工具回读
-- webhook.site | EN · 待复核
+- webhook.site | EN · 工具未核实正文
 - paste.pm | EN · 辅助工具回读
 - paste.jvnv.net (JVnV Pastebin) | EN · 辅助工具回读
-- copyandpaste.at | EN · 待复核
+- copyandpaste.at | EN · 工具未核实正文
 - api.restful-api.dev | EN · 辅助工具回读
-- haste.potat.app | EN · 待复核
-- paste.trom.tf | EN · 待复核
+- haste.potat.app | EN · 工具未核实正文
+- paste.trom.tf | EN · 工具未核实正文
 - p.ip.fi | EN · 辅助工具回读
 - paste.laravel.io | EN · 辅助工具回读
 - jsonkeeper.com | EN · 辅助工具回读
-- hastebin.de | DE · 待复核
+- hastebin.de | DE · 工具未核实正文
 - snippet.host | EN · 辅助工具回读
 - p.iotek.org | EN · 辅助工具回读
-- haste.unbelievaboat.com | EN · 待复核
+- haste.unbelievaboat.com | EN · 工具未核实正文
 - batbin.me | EN · 辅助工具回读
 - paste.enginehub.org | EN · 辅助工具回读
 - katb.in | EN · 辅助工具回读
 - paste.gentoo.zip | EN · 辅助工具回读
-- hst.sh | EN · 待复核
+- hst.sh | EN · 工具未核实正文
 - paste.osmc.tv | EN · 辅助工具回读
-- bin.birdflop.com | EN · 待复核
+- bin.birdflop.com | EN · 工具未核实正文
 - mclo.gs | EN · 辅助工具回读
-- pastes.dev | EN · 待复核
-- paste.gg | EN · 待复核
+- pastes.dev | EN · 工具未核实正文
+- paste.gg | EN · 工具未核实正文
 - ShaderToy | EN · 储备资源
 - Raw Multilingual KO CDN | KO · 合并或镜像
 - Raw Multilingual JA CDN | JA · 合并或镜像
@@ -269,149 +272,149 @@
 - Raw Manifest CDN | EN · 合并或镜像
 - Statically CDN | EN · 合并或镜像
 - Paste.rs Rust Code & Text Drop | EN · 合并或镜像
-- CachyOS Paste | RU · 待复核
+- CachyOS Paste | RU · 工具未核实正文
 - Paste2.org | RU · 辅助工具回读
 - Raw GitHub | EN · 合并或镜像
 - jsDelivr Global Open CDN | EN · 合并或镜像
-- paste.helpch.at | EN · 待复核
-- hastebin (zneix) | EN · 待复核
+- paste.helpch.at | EN · 工具未核实正文
+- hastebin (zneix) | EN · 工具未核实正文
 - paste.openstack.org | EN · 辅助工具回读
-- paste.centos.org | EN · 待复核
-- paste.debian.net | EN · 待复核
+- paste.centos.org | EN · 工具未核实正文
+- paste.debian.net | EN · 工具未核实正文
 - pastemyst | EN · 辅助工具回读
-- cl1p.net | EN · 待复核
-- paste.sh | EN · 待复核
+- cl1p.net | EN · 工具未核实正文
+- paste.sh | EN · 工具未核实正文
 - paste.c-net.org | EN · 辅助工具回读
-- dpaste.com | EN · 待复核
+- dpaste.com | EN · 工具未核实正文
 - rentry.co | EN · 实发已核验
-- paste.rs | EN · 待复核
+- paste.rs | EN · 工具未核实正文
 
 ## 文化与文献
-- LibriVox | EN · 储备资源 按作者、语言和朗读者查找志愿者录制的经典作品。
-- Wellcome Collection | EN · 储备资源 查找医学史、科学插画与社会文化档案。
-- Rijksmuseum | NL · 储备资源 查找荷兰国立博物馆的绘画、器物和历史图像。
-- Faded Page | EN · 储备资源 检索加拿大数字化文学作品，跨地区使用前核对版权。
-- Standard Ebooks | EN · 储备资源 阅读校订排版的英语经典作品，寻找故事改编线索。
-- Project Gutenberg | EN · 储备资源 按作者和书名查找经典文本，改编前核对所在地版权状态。
-- Library of Congress | EN · 储备资源 检索美国国会图书馆的历史照片、地图与手稿，查看权利说明。
-- Art Institute of Chicago | EN · 储备资源 检索芝加哥艺术博物馆藏品，查看作品年代和开放授权标记。
+- LibriVox | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 按作者、语言和朗读者查找志愿者录制的经典作品。
+- Wellcome Collection | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 查找医学史、科学插画与社会文化档案。
+- Rijksmuseum | NL · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 查找荷兰国立博物馆的绘画、器物和历史图像。
+- Faded Page | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 检索加拿大数字化文学作品，跨地区使用前核对版权。
+- Standard Ebooks | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 阅读校订排版的英语经典作品，寻找故事改编线索。
+- Project Gutenberg | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 按作者和书名查找经典文本，改编前核对所在地版权状态。
+- Library of Congress | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 检索美国国会图书馆的历史照片、地图与手稿，查看权利说明。
+- Art Institute of Chicago | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 检索芝加哥艺术博物馆藏品，查看作品年代和开放授权标记。
 
 ## 音乐与声音
-- Incompetech | EN · 储备资源 按情绪和节奏筛选 Kevin MacLeod 配乐，查看署名要求。
-- Bensound | EN · 储备资源 按氛围、时长和曲风挑选背景音乐，核对项目授权。
-- Soundtrap | EN · 储备资源 在线编曲和录制人声，与合作者整理音轨。
-- SoundJay | EN · 储备资源 按场景挑选环境音、动作音和按键提示音。
-- Free Music Archive | EN · 储备资源 按风格和许可寻找音乐，核对配乐与商业使用限制。
-- Looperman | EN · 储备资源 查找循环音频和人声素材，分别核对使用条件。
-- Audiotool | EN · 储备资源 使用浏览器内的虚拟设备制作节拍和电子音乐。
-- MusicBrainz | EN · 储备资源 核对艺人、专辑、录音版本与发行信息，整理曲目元数据。
-- Kompoz | EN · 储备资源 寻找词曲作者、歌手和乐手，共同完成分轨录音。
-- hearthis.at | EN · 储备资源 收听电子音乐、DJ 现场录音与混音作品。
-- Freesound | EN · 储备资源 搜索环境音、拟音和采样，逐条核对许可和署名条件。
-- Audius | EN · 储备资源 浏览独立音乐、歌单与制作人主页，了解曲目传播方式。
-- Jamendo | EN · 储备资源 发现独立艺人作品，影视配乐使用前需确认具体授权范围。
-- Clyp | EN · 储备资源 通过链接或嵌入播放器分享音频草稿，收集试听反馈。
-- Mixcloud | EN · 储备资源 查找 DJ 混音、电台节目与音乐访谈，研究节目编排。
-- BandLab | EN · 储备资源 在浏览器中录音、编曲，与其他创作者协作制作歌曲。
-- ReverbNation | EN · 储备资源 展示原创曲目与艺人介绍，查找演出及推广机会。
+- Incompetech | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 按情绪和节奏筛选 Kevin MacLeod 配乐，查看署名要求。
+- Bensound | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 按氛围、时长和曲风挑选背景音乐，核对项目授权。
+- Soundtrap | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 在线编曲和录制人声，与合作者整理音轨。
+- SoundJay | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 按场景挑选环境音、动作音和按键提示音。
+- Free Music Archive | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 按风格和许可寻找音乐，核对配乐与商业使用限制。
+- Looperman | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 查找循环音频和人声素材，分别核对使用条件。
+- Audiotool | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 使用浏览器内的虚拟设备制作节拍和电子音乐。
+- MusicBrainz | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 核对艺人、专辑、录音版本与发行信息，整理曲目元数据。
+- Kompoz | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 寻找词曲作者、歌手和乐手，共同完成分轨录音。
+- hearthis.at | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 收听电子音乐、DJ 现场录音与混音作品。
+- Freesound | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 搜索环境音、拟音和采样，逐条核对许可和署名条件。
+- Audius | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 浏览独立音乐、歌单与制作人主页，了解曲目传播方式。
+- Jamendo | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 发现独立艺人作品，影视配乐使用前需确认具体授权范围。
+- Clyp | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 通过链接或嵌入播放器分享音频草稿，收集试听反馈。
+- Mixcloud | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 查找 DJ 混音、电台节目与音乐访谈，研究节目编排。
+- BandLab | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 在浏览器中录音、编曲，与其他创作者协作制作歌曲。
+- ReverbNation | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 展示原创曲目与艺人介绍，查找演出及推广机会。
 
 ## 播客制作与发行
-- Captivate | EN · 储备资源 比较播客推广、节目管理和听众增长工具。
-- Podpage | EN · 储备资源 把播客订阅源整理成带单集页面的独立网站。
-- Simplecast | EN · 储备资源 查看节目托管、发布和听众数据功能。
-- Podigee | EN · 储备资源 了解节目发布、嵌入式播放和收听分析。
-- Acast | EN · 储备资源 查看节目托管、广告合作与播客分发方案。
-- Zencastr | EN · 储备资源 为异地访谈准备音视频录制和后期制作。
-- Listen Notes | EN · 储备资源 按主题检索节目和单集，寻找访谈嘉宾与合作对象。
-- Podcast.co | EN · 储备资源 查看播客节目页、播放器和发行工具。
-- Spreaker | EN · 储备资源 了解节目分发、听众统计和广告变现选项。
-- Transistor | EN · 储备资源 比较多档节目管理、团队协作和订阅源配置。
-- Podomatic | EN · 储备资源 浏览电台与独立播客，了解节目创建和托管方式。
-- Buzzsprout | EN · 储备资源 了解节目托管、单集发布和播客目录分发流程。
+- Captivate | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 比较播客推广、节目管理和听众增长工具。
+- Podpage | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 把播客订阅源整理成带单集页面的独立网站。
+- Simplecast | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 查看节目托管、发布和听众数据功能。
+- Podigee | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 了解节目发布、嵌入式播放和收听分析。
+- Acast | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 查看节目托管、广告合作与播客分发方案。
+- Zencastr | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 为异地访谈准备音视频录制和后期制作。
+- Listen Notes | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 按主题检索节目和单集，寻找访谈嘉宾与合作对象。
+- Podcast.co | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 查看播客节目页、播放器和发行工具。
+- Spreaker | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 了解节目分发、听众统计和广告变现选项。
+- Transistor | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 比较多档节目管理、团队协作和订阅源配置。
+- Podomatic | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 浏览电台与独立播客，了解节目创建和托管方式。
+- Buzzsprout | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 了解节目托管、单集发布和播客目录分发流程。
 
 ## 游戏与互动
-- Indie Game Bundles | EN · 储备资源 观察独立游戏合集、限时活动和定价方式。
-- Indie Games Plus | EN · 储备资源 研究独立作品的玩法介绍和媒体选题。
-- Gamedev.js | EN · 储备资源 关注 JavaScript 游戏开发活动、工具和创作挑战。
-- Game Developer | EN · 储备资源 阅读游戏设计、制作流程与上线复盘。
-- OpenGameArt | EN · 储备资源 检索精灵图、纹理和配乐，下载前逐项核对署名与授权条件。
-- PlayCanvas | EN · 储备资源 制作浏览器里的 3D 场景、产品演示和 WebGL 游戏。
-- Ludum Dare | EN · 储备资源 按赛事主题浏览独立游戏原型，关注下一轮创作活动。
-- Lexaloffle | EN · 储备资源 探索 PICO-8 社区的游戏卡带，学习像素美术和小型游戏设计。
-- gd.games | EN · 储备资源 寻找可直接试玩的 GDevelop 游戏，参考同类作品的玩法和介绍页。
-- Game Jolt | EN · 储备资源 展示游戏开发进度，和玩家交流角色设定、试玩反馈与同人创作。
+- Indie Game Bundles | EN · 储备资源 专业投稿或出版。需符合选题、审核或作品提交条件。 观察独立游戏合集、限时活动和定价方式。
+- Indie Games Plus | EN · 储备资源 专业投稿或出版。需符合选题、审核或作品提交条件。 研究独立作品的玩法介绍和媒体选题。
+- Gamedev.js | EN · 储备资源 专业投稿或出版。需符合选题、审核或作品提交条件。 关注 JavaScript 游戏开发活动、工具和创作挑战。
+- Game Developer | EN · 储备资源 专业投稿或出版。需符合选题、审核或作品提交条件。 阅读游戏设计、制作流程与上线复盘。
+- OpenGameArt | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 检索精灵图、纹理和配乐，下载前逐项核对署名与授权条件。
+- PlayCanvas | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 制作浏览器里的 3D 场景、产品演示和 WebGL 游戏。
+- Ludum Dare | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 按赛事主题浏览独立游戏原型，关注下一轮创作活动。
+- Lexaloffle | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 探索 PICO-8 社区的游戏卡带，学习像素美术和小型游戏设计。
+- gd.games | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 寻找可直接试玩的 GDevelop 游戏，参考同类作品的玩法和介绍页。
+- Game Jolt | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 展示游戏开发进度，和玩家交流角色设定、试玩反馈与同人创作。
 
 ## 三维资产
-- Blend Swap | EN · 储备资源 浏览 Blender 社区分享的模型和工程，核实作者授权。
-- Share Textures | EN · 储备资源 挑选场景纹理与模型，比较分辨率和下载格式。
-- TextureCan | EN · 储备资源 查找建筑、布料和自然表面的纹理贴图。
-- cgbookcase | EN · 储备资源 按物体表面选择贴图，用于三维渲染。
-- Poly Haven | EN · 储备资源 寻找 HDRI 环境、模型和纹理，为场景搭建与布光做准备。
-- ambientCG | EN · 储备资源 按材质类别选择纹理、环境光贴图和模型。
+- Blend Swap | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 浏览 Blender 社区分享的模型和工程，核实作者授权。
+- Share Textures | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 挑选场景纹理与模型，比较分辨率和下载格式。
+- TextureCan | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 查找建筑、布料和自然表面的纹理贴图。
+- cgbookcase | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 按物体表面选择贴图，用于三维渲染。
+- Poly Haven | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 寻找 HDRI 环境、模型和纹理，为场景搭建与布光做准备。
+- ambientCG | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 按材质类别选择纹理、环境光贴图和模型。
 
 ## 图库与设计
-- The League of Moveable Type | EN · 储备资源 查看开源字体样张和排版示例。
-- DaFont | EN · 储备资源 按主题查找海报字体，注意区分个人使用和商业授权。
-- Font Library | EN · 储备资源 浏览字体家族和字样，核实嵌入与再分发许可。
-- Google Fonts | EN · 储备资源 按语言和字形预览字体，检查标题与正文字体搭配。
-- Phosphor Icons | EN · 储备资源 比较同一符号在不同字重和双色样式下的效果。
-- Simple Icons | EN · 储备资源 查找品牌标志的矢量版本与配色，另行核对商标规范。
-- Heroicons | EN · 储备资源 挑选轮廓或实心图标，复制 SVG 用于网页。
-- Iconify | EN · 储备资源 跨多个图标集搜索同一概念，对比造型和许可。
-- Lucide | EN · 储备资源 选择统一笔画的线性图标，调整尺寸和粗细。
-- SVG Repo | EN · 储备资源 按风格检索 SVG 图标，逐项查看许可证。
-- Vecteezy | EN · 储备资源 搜索矢量插画、照片和视频，按授权类型筛选。
-- Unsplash | EN · 储备资源 按场景和构图找照片，制作封面、分镜参考和情绪板。
+- The League of Moveable Type | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 查看开源字体样张和排版示例。
+- DaFont | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 按主题查找海报字体，注意区分个人使用和商业授权。
+- Font Library | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 浏览字体家族和字样，核实嵌入与再分发许可。
+- Google Fonts | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 按语言和字形预览字体，检查标题与正文字体搭配。
+- Phosphor Icons | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 比较同一符号在不同字重和双色样式下的效果。
+- Simple Icons | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 查找品牌标志的矢量版本与配色，另行核对商标规范。
+- Heroicons | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 挑选轮廓或实心图标，复制 SVG 用于网页。
+- Iconify | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 跨多个图标集搜索同一概念，对比造型和许可。
+- Lucide | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 选择统一笔画的线性图标，调整尺寸和粗细。
+- SVG Repo | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 按风格检索 SVG 图标，逐项查看许可证。
+- Vecteezy | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 搜索矢量插画、照片和视频，按授权类型筛选。
+- Unsplash | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 按场景和构图找照片，制作封面、分镜参考和情绪板。
 
 ## 影像素材
-- Coverr | EN · 储备资源 按主题查找适合网页背景、预告片和转场的镜头。
-- Vidsplay | EN · 储备资源 为短片挑选自然景观与生活场景，留意署名要求。
-- Videezy | EN · 储备资源 检索实拍视频与动态背景，区分免费和付费授权。
-- Motion Places | EN · 储备资源 按地点寻找城市街景、风光与旅行镜头。
-- Mixkit | EN · 储备资源 查找短视频片段、转场模板与音效，下载前核对对应素材许可。
+- Coverr | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 按主题查找适合网页背景、预告片和转场的镜头。
+- Vidsplay | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 为短片挑选自然景观与生活场景，留意署名要求。
+- Videezy | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 检索实拍视频与动态背景，区分免费和付费授权。
+- Motion Places | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 按地点寻找城市街景、风光与旅行镜头。
+- Mixkit | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 查找短视频片段、转场模板与音效，下载前核对对应素材许可。
 
 ## 故事与创作者社区
-- Patreon | EN · 储备资源 了解创作者如何通过会员订阅提供幕后花絮、制作日志与提前观看。
-- Wattpad | EN · 储备资源 浏览原创连载故事，研究章节节奏和读者互动。
-- Archive of Our Own | EN · 储备资源 按原作、角色和内容分级浏览非商业同人创作，遵守禁止商业推广的规则。
+- Patreon | EN · 储备资源 项目会员账号未开通创作者页面。
+- Wattpad | EN · 储备资源 浏览器导航失败，未确认编辑权限。
+- Archive of Our Own | EN · 储备资源 作者入口候选。未确认可用的项目作者权限。 按原作、角色和内容分级浏览非商业同人创作，遵守禁止商业推广的规则。
 
 ## 创客与设计
-- Tinkercad | EN · 储备资源 制作基础三维模型和电路仿真，适合演示入门项目。
-- Instructables | EN · 储备资源 按步骤展示制作方法、材料清单与成品照片。
-- Hackaday.io | EN · 储备资源 用项目日志记录电路、原型和实验过程，寻找协作者。
+- Tinkercad | EN · 储备资源 垂直社区或机构。需匹配社区主题和发布权限。 制作基础三维模型和电路仿真，适合演示入门项目。
+- Instructables | EN · 储备资源 浏览器显示登录入口，未取得已授权的作者会话。
+- Hackaday.io | EN · 储备资源 浏览器显示登录入口，未取得已授权的作者会话。
 
 ## 影视与短片
-- Shortfilmdepot | EN · 储备资源 查找短片征集活动，准备字幕、剧照和报名资料。
-- Festhome | EN · 储备资源 按影片类型寻找电影节，核对截止时间、报名费与首映要求。
-- PeerTube.TV | EN · 储备资源 浏览 PeerTube 视频和频道，各实例分别制定注册和上传规则。
-- Stage 32 | EN · 储备资源 寻找编剧、导演与制作人交流机会，关注剧本创作活动。
-- Vimeo | EN · 储备资源 展示作品集、预告片和成片，按项目选择分享权限。
-- Dailymotion | EN · 储备资源 浏览专题视频和频道，研究短片标题、封面和选题。
+- Shortfilmdepot | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 查找短片征集活动，准备字幕、剧照和报名资料。
+- Festhome | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 按影片类型寻找电影节，核对截止时间、报名费与首映要求。
+- PeerTube.TV | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 浏览 PeerTube 视频和频道，各实例分别制定注册和上传规则。
+- Stage 32 | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 寻找编剧、导演与制作人交流机会，关注剧本创作活动。
+- Vimeo | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 展示作品集、预告片和成片，按项目选择分享权限。
+- Dailymotion | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 浏览专题视频和频道，研究短片标题、封面和选题。
 
 ## 插画与漫画
-- WebComics | EN · 储备资源 查找英语连载漫画，比较不同地区作品的译名和封面设计。
-- WEBTOON | EN · 储备资源 通过 CANVAS 了解原创条漫发布流程和移动端分镜。
-- GlobalComix | EN · 储备资源 浏览独立漫画、图像小说和系列作品，了解数字出版方式。
-- ComicFury | EN · 储备资源 为原创网络漫画建立独立阅读页，按章节整理作品。
-- Tapas | EN · 储备资源 浏览英语漫画与网络小说，比较不同题材的开篇和分集节奏。
-- Blender Artists | EN · 储备资源 展示 Blender 渲染作品，讨论角色建模、灯光和动画制作。
-- pixiv | JA · 储备资源 按日文标签查找插画、漫画和小说，了解角色题材的读者偏好。
+- WebComics | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 查找英语连载漫画，比较不同地区作品的译名和封面设计。
+- WEBTOON | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 通过 CANVAS 了解原创条漫发布流程和移动端分镜。
+- GlobalComix | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 浏览独立漫画、图像小说和系列作品，了解数字出版方式。
+- ComicFury | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 为原创网络漫画建立独立阅读页，按章节整理作品。
+- Tapas | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 浏览英语漫画与网络小说，比较不同题材的开篇和分集节奏。
+- Blender Artists | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 展示 Blender 渲染作品，讨论角色建模、灯光和动画制作。
+- pixiv | JA · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 按日文标签查找插画、漫画和小说，了解角色题材的读者偏好。
 
 ## 去中心化与抗审查
-- ntfy.envs.net | EN · 待复核
-- offchain.pub | EN · 待复核
-- no.str.cr | EN · 待复核
-- ntfy.fediverse.radio (Fediverse Radio ntfy) | EN · 待复核
-- ntfy.nanoy.fr (Nanoy ntfy) | FR · 待复核
-- notify.utilibre.org | EN · 待复核
-- ntfy.mzte.de | DE · 待复核
-- ntfy.tedomum.fr (TeDomum ntfy) | FR · 待复核
-- ntfy.uk | EN · 待复核
-- ntfy.private.coffee | EN · 待复核
-- ntfy.bsd.cafe | EN · 待复核
-- ntfy.nerdvpn.de | EN · 待复核
-- ntfy.adminforge.de | EN · 待复核
-- Psyverse Omniverse Apex (500终极枢纽) | EN · 储备资源
+- ntfy.envs.net | EN · 工具未核实正文
+- offchain.pub | EN · 合并或镜像
+- no.str.cr | EN · 合并或镜像
+- ntfy.fediverse.radio (Fediverse Radio ntfy) | EN · 工具未核实正文
+- ntfy.nanoy.fr (Nanoy ntfy) | FR · 工具未核实正文
+- notify.utilibre.org | EN · 工具未核实正文
+- ntfy.mzte.de | DE · 工具未核实正文
+- ntfy.tedomum.fr (TeDomum ntfy) | FR · 工具未核实正文
+- ntfy.uk | EN · 工具未核实正文
+- ntfy.private.coffee | EN · 工具未核实正文
+- ntfy.bsd.cafe | EN · 工具未核实正文
+- ntfy.nerdvpn.de | EN · 工具未核实正文
+- ntfy.adminforge.de | EN · 工具未核实正文
+- Psyverse Omniverse Apex (500终极枢纽) | EN · 合并或镜像
 - Freqtrade Algorithmic Community | EN · 储备资源
 - Hummingbot Community | EN · 储备资源
 - Free Software Foundation (FSF) | EN · 储备资源
@@ -446,11 +449,11 @@
 - Nostr Noogle Gateway | YO · 合并或镜像
 - Nostr Hamstr Client | EN · 合并或镜像
 - Nostr Jumble Client | EN · 合并或镜像
-- YakiHonne Web3 Publishing | EN · 待复核
+- YakiHonne Web3 Publishing | EN · 合并或镜像
 - Nostr Iris Client (iris.to) | EN · 合并或镜像
 - Nostr Coracle Client | EN · 合并或镜像
 - Bluesky WhiteWind | EN · 实发已核验
-- Nostr Habla.news | EN · 储备资源
+- Nostr Habla.news | EN · 合并或镜像
 - Mirror.xyz / Paragraph | EN · 储备资源
 - Snapshot Governance | EN · 储备资源
 - Ethereum Magicians | EN · 储备资源
@@ -463,7 +466,7 @@
 - Lens Protocol / Hey | EN · 储备资源
 - Farcaster / Warpcast | EN · 储备资源
 - Bluesky | EN · 实发已核验
-- Nostr NIP-23 长文 | EN · 待复核
+- Nostr NIP-23 长文 | EN · 实发已核验
 - Mastodon defcon.social | EN · 待复核
 - Nostr primal.net | EN · 合并或镜像
 - Nostr nostter.app | EN · 合并或镜像
@@ -485,7 +488,7 @@
 - Telegraph (×20语言) | EN · 实发已核验
 
 ## 开源协同 Etherpad
-- hedgedoc.c3d2.de | DE · 待复核
+- hedgedoc.c3d2.de | DE · 工具未核实正文
 - pad.ini.hu-berlin.de | DE · 辅助工具回读
 - pad.queerweg.de | DE · 辅助工具回读
 - pad.godot.foundation | EN · 辅助工具回读
@@ -521,7 +524,7 @@
 - etherpad.janun.de | DE · 辅助工具回读
 - etherpad-7wlje-u40674.vm.elestio.app | EN · 辅助工具回读
 - pad.elumeo.com | EN · 辅助工具回读
-- etherpad.blablalinux.be | EN · 待复核
+- etherpad.blablalinux.be | EN · 工具未核实正文
 - coolguycolin.duckdns.org | EN · 辅助工具回读
 - etherpad.biz-suite.io | EN · 辅助工具回读
 - notes.openmrs.org | EN · 辅助工具回读
@@ -543,7 +546,7 @@
 - epad.hs-rm.de (HS RheinMain Etherpad) | DE · 辅助工具回读
 - pad.kmz-hok.de (KMZ Hohenlohekreis Etherpad) | DE · 辅助工具回读
 - pad.kolleegium.ch (Kolleegium Schweiz Etherpad) | DE · 辅助工具回读
-- pad.opentechstrategies.com (Open Tech Strategies Etherpad) | EN · 待复核
+- pad.opentechstrategies.com (Open Tech Strategies Etherpad) | EN · 工具未核实正文
 - pad.paul.zhdk.ch (ZHdK Etherpad Paul) | DE · 辅助工具回读
 - pad.gym-hartberg.ac.at (GymPad Hartberg) | DE · 辅助工具回读
 - pad.leiden.digital (Leiden Digital Etherpad) | NL · 辅助工具回读
@@ -624,7 +627,7 @@
 - pad.energie-partagee.org (Énergie Partagée Etherpad) | FR · 辅助工具回读
 - ether.infho.eu (InfHo Etherpad) | DE · 辅助工具回读
 - pad.fsfw-dresden.de (FSFW Dresden Etherpad) | DE · 辅助工具回读
-- pad.anjara.eu (Anjara Etherpad) | FR · 待复核
+- pad.anjara.eu (Anjara Etherpad) | FR · 工具未核实正文
 - pad.redcubesummer.de (RedCubeSummer Etherpad) | DE · 辅助工具回读
 - pad.i2e.fsr.haw-hamburg.de (HAW Hamburg FSR I2E Etherpad) | DE · 辅助工具回读
 - pad.die-linke.cloud (Die Linke Cloud Etherpad) | DE · 辅助工具回读
@@ -642,8 +645,8 @@
 - notes.sh0rt.si (Sh0rt.si Notes Etherpad) | EN · 辅助工具回读
 - pad.telepono.info (Telepono Etherpad) | EN · 辅助工具回读
 - pad.lfavole.fr (Lfavole France Etherpad) | FR · 辅助工具回读
-- etherpad.its.sfu.ca (SFU ITS Etherpad) | EN · 待复核
-- etherpad.bastli.ethz.ch (Bastli ETH Zürich Etherpad) | DE · 待复核
+- etherpad.its.sfu.ca (SFU ITS Etherpad) | EN · 工具未核实正文
+- etherpad.bastli.ethz.ch (Bastli ETH Zürich Etherpad) | DE · 工具未核实正文
 - pads.univ-grenoble-alpes.fr (Etherpad UGA) | FR · 辅助工具回读
 - pad.kmz-emmendingen.de (KMZ Emmendingen Etherpad) | DE · 辅助工具回读
 - pads.congresodelospueblos.net (El Etherpad del C d P) | ES · 辅助工具回读
@@ -660,7 +663,7 @@
 - pad.lassul.us (lassul.us HedgeDoc) | EN · 辅助工具回读
 - md.ccc-mannheim.de (CCC Mannheim) | DE · 辅助工具回读
 - md.warpzone.ms (Warpzone Münster) | DE · 辅助工具回读
-- md.darmstadt.ccc.de (CCC Darmstadt) | DE · 待复核
+- md.darmstadt.ccc.de (CCC Darmstadt) | DE · 工具未核实正文
 - md.coredump.ch (Coredump Hackerspace) | DE · 辅助工具回读
 - pad.allmende.io (Allmende Pads) | DE · 辅助工具回读
 - pad.mittelab.org (Mittelab Trieste) | IT · 辅助工具回读
@@ -670,7 +673,7 @@
 - etherpad.asta.rwth-aachen.de (RWTH Aachen AStA) | DE · 辅助工具回读
 - pad.attraktor.org (Attraktor Hamburg) | DE · 辅助工具回读
 - pad.fablab-nuernberg.de (FabLab Nürnberg) | DE · 辅助工具回读
-- pad.k-space.ee (k-space.ee Tallinn) | EN · 待复核
+- pad.k-space.ee (k-space.ee Tallinn) | EN · 辅助工具回读
 - pad.bitlair.nl (Bitlair Amersfoort) | NL · 辅助工具回读
 - pad.techinc.nl (TechInc Amsterdam) | NL · 辅助工具回读
 - pad.fixme.ch (Fixme Hackerspace) | FR · 辅助工具回读
@@ -693,7 +696,7 @@
 - pad.sindominio.net | ES · 辅助工具回读
 - etherpad.pp-international.net | EN · 辅助工具回读
 - pad.piratenpartei.at | DE · 辅助工具回读
-- pad.puscii.nl | NL · 待复核
+- pad.puscii.nl | NL · 工具未核实正文
 - pad.parinux.org | FR · 辅助工具回读
 - pad.coagul.org | FR · 辅助工具回读
 - pad.libre-service.eu | FR · 辅助工具回读
@@ -711,41 +714,41 @@
 - pad.chapril.org | FR · 辅助工具回读
 - board.net | EN · 辅助工具回读
 - pad.disroot.org | EN · 辅助工具回读
-- pad.systemli.org | EN · 待复核
-- etherpad.wikimedia.org | EN · 待复核
-- pad.riseup.net | EN · 待复核
+- pad.systemli.org | EN · 工具未核实正文
+- etherpad.wikimedia.org | EN · 工具未核实正文
+- pad.riseup.net | EN · 工具未核实正文
 
 ## 顶级开发者生态
 - mongoplayground.net (Mongo Playground) | EN · 辅助工具回读
-- sagecell.sagemath.org (SageMathCell) | EN · 待复核
-- play.sqlc.dev (sqlc Playground) | EN · 待复核
-- play.kotlinlang.org (Kotlin Playground) | EN · 待复核
-- try.jsoup.org (jsoup Tryout) | EN · 待复核
-- db-fiddle.com (DB Fiddle) | EN · 待复核
-- try.haxe.org (Try Haxe) | EN · 待复核
+- sagecell.sagemath.org (SageMathCell) | EN · 工具未核实正文
+- play.sqlc.dev (sqlc Playground) | EN · 工具未核实正文
+- play.kotlinlang.org (Kotlin Playground) | EN · 工具未核实正文
+- try.jsoup.org (jsoup Tryout) | EN · 工具未核实正文
+- db-fiddle.com (DB Fiddle) | EN · 工具未核实正文
+- try.haxe.org (Try Haxe) | EN · 工具未核实正文
 - cppinsights.io (C++ Insights) | EN · 辅助工具回读
-- play.jqlang.org (jq Playground) | EN · 待复核
-- sqlize.online (SQLize Online) | EN · 待复核
-- ellie-app.com (Ellie Elm Playground) | EN · 待复核
-- fiddle.skia.org (Skia Fiddle) | EN · 待复核
-- fiddle.clickhouse.com (ClickHouse Fiddle) | EN · 待复核
-- play.tailwindcss.com (Tailwind Play) | EN · 待复核
-- play.haskell.org (Haskell Playground) | EN · 待复核
-- coliru.stacked-crooked.com (Coliru C++ Sandbox) | EN · 待复核
-- carc.in (Carcin Sandbox) | EN · 待复核
+- play.jqlang.org (jq Playground) | EN · 工具未核实正文
+- sqlize.online (SQLize Online) | EN · 工具未核实正文
+- ellie-app.com (Ellie Elm Playground) | EN · 工具未核实正文
+- fiddle.skia.org (Skia Fiddle) | EN · 工具未核实正文
+- fiddle.clickhouse.com (ClickHouse Fiddle) | EN · 工具未核实正文
+- play.tailwindcss.com (Tailwind Play) | EN · 工具未核实正文
+- play.haskell.org (Haskell Playground) | EN · 工具未核实正文
+- coliru.stacked-crooked.com (Coliru C++ Sandbox) | EN · 工具未核实正文
+- carc.in (Carcin Sandbox) | EN · 工具未核实正文
 - wandbox.org (Wandbox) | EN · 辅助工具回读
-- godbolt.org (Compiler Explorer) | EN · 待复核
-- play.rust-lang.org (Rust Playground) | EN · 待复核
-- go.dev/play (Go Playground) | EN · 待复核
+- godbolt.org (Compiler Explorer) | EN · 工具未核实正文
+- play.rust-lang.org (Rust Playground) | EN · 工具未核实正文
+- go.dev/play (Go Playground) | EN · 工具未核实正文
 - Overclock3D (OC3D 英国硬件论坛) | EN · 储备资源
 - Level1Techs Forums (欧美Linux与硬件) | EN · 储备资源
 - Hardware Canucks (加拿大顶级硬件) | EN · 储备资源
 - PyAlgoTrade Community | EN · 储备资源
-- Lean Engine Community | EN · 储备资源
-- Zipline Quant Community | EN · 储备资源
+- Lean Engine Community | EN · 合并或镜像
+- Zipline Quant Community | EN · 合并或镜像
 - Backtrader Community | EN · 储备资源
-- CCXT Algorithmic Library | EN · 储备资源
-- TradingView Indicators & Scripts | EN · 储备资源
+- CCXT Algorithmic Library | EN · 合并或镜像
+- TradingView Indicators & Scripts | EN · 合并或镜像
 - MQL4 Trading Community | EN · 储备资源
 - MQL5 Algorithmic Community | EN · 储备资源
 - QuantNet Community | EN · 储备资源
@@ -753,8 +756,8 @@
 - QuantConnect Community | EN · 储备资源
 - ModDB | EN · 储备资源
 - IndieDB | EN · 储备资源
-- WebGPU Community | EN · 储备资源
-- OpenXR Community | EN · 储备资源
+- WebGPU Community | EN · 合并或镜像
+- OpenXR Community | EN · 合并或镜像
 - Inkscape Forum | EN · 储备资源
 - Krita Artists Community | EN · 储备资源
 - Blender Development Forum | EN · 储备资源
@@ -843,14 +846,14 @@
 - Surge.sh Matrix Node | EN · 合并或镜像
 - Raw GitHub Gist (CDN 镜像) | EN · 合并或镜像
 - GitHub Branch & Tree (Git 原生分支) | EN · 合并或镜像
-- YunoHost Paste (paste.yunohost.org) | EN · 待复核
-- Wastebin (wastebin.fly.dev) | EN · 待复核
-- Kodi Paste (paste.kodi.tv) | EN · 待复核
-- MicroBin (paste.tchncs.de) | EN · 待复核
+- YunoHost Paste (paste.yunohost.org) | EN · 工具未核实正文
+- Wastebin (wastebin.fly.dev) | EN · 工具未核实正文
+- Kodi Paste (paste.kodi.tv) | EN · 工具未核实正文
+- MicroBin (paste.tchncs.de) | EN · 工具未核实正文
 - Daily.dev Squads | EN · 储备资源
 - Stack Overflow Discussions | EN · 储备资源
 - Hashnode Teams | EN · 储备资源
-- Dev.to (Forem) | EN · 储备资源
+- Dev.to (Forem) | EN · 合并或镜像
 - Readme.io | EN · 储备资源
 - GitBook | EN · 储备资源
 - BleepingComputer | EN · 储备资源
@@ -873,8 +876,8 @@
 - Netlify Drop | EN · 待复核
 - Product Hunt | EN · 待复核
 - GitHub · 仓库文档 | EN · 实发已核验
-- CodePen | EN · 待复核
-- Read the Docs | EN · 待复核
+- CodePen | EN · 工具未核实正文
+- Read the Docs | EN · 历史文章可读
 - Vercel · 自有站点 | EN · 实发已核验
 - surge.sh | EN · 实发已核验
 - GitHub Pages | EN · 合并或镜像
@@ -929,12 +932,12 @@
 - DC Inside | KO · 储备资源
 - Naver Blog | KO · 储备资源
 - Brunch Story | KO · 储备资源
-- Velog 技术博客 | KO · 储备资源
+- Velog 技术博客 | KO · 合并或镜像
 - Yahoo! 知恵袋 | JA · 储备资源
-- note.com 创作池 | JA · 储备资源
+- note.com 创作池 | JA · 合并或镜像
 - Hatena Bookmark | JA · 储备资源
-- Zenn 开发者社区 | JA · 储备资源
-- Qiita 专栏 | JA · 储备资源
+- Zenn 开发者社区 | JA · 合并或镜像
+- Qiita 专栏 | JA · 合并或镜像
 
 ## 欧洲与西语社区
 - Igor's Lab (德国硬件超频实验室) | DE · 储备资源
@@ -996,7 +999,7 @@
 - AlternativeTo | EN · 储备资源
 - Futurepedia | EN · 储备资源
 - Toolify.ai | EN · 储备资源
-- Product Hunt (Launch) | EN · 储备资源
+- Product Hunt (Launch) | EN · 合并或镜像
 
 ## 认知科学与前沿研究
 - Wilmott Quantitative Forums | EN · 储备资源
@@ -1074,8 +1077,8 @@
 - GitHub Issue Comment | EN · 合并或镜像
 
 ## 开发工具与通讯
-- Armbian Paste (paste.armbian.com) | EN · 待复核
-- Uguu.se File & Code Drop | EN · 待复核
+- Armbian Paste (paste.armbian.com) | EN · 工具未核实正文
+- Uguu.se File & Code Drop | EN · 工具未核实正文
 
 ## 开源协同
 - jsDelivr Branch CDN | EN · 合并或镜像
@@ -1090,4 +1093,4 @@
 - GitHub Release v1.7.0 | VI · 合并或镜像
 
 ## 开源协同与自治网络
-- pad.okfn.de (OKFN 德国开放知识 Etherpad) | DE · 待复核
+- pad.okfn.de (OKFN 德国开放知识 Etherpad) | DE · 工具未核实正文
