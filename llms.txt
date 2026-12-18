@@ -1,0 +1,31 @@
+# Psyverse Platforms
+
+> 共 976 个平台与社区，按类别和语言标签整理。编目储备仅供选站参考，注册、投稿和授权条件请以各平台规则为准。
+
+## 目录
+- [平台搜索与筛选](https://platforms.psyverse.fun/)
+- [分类索引](https://platforms.psyverse.fun/directory.html)
+- [完整文本目录](https://platforms.psyverse.fun/llms-full.txt)
+
+## 分类
+- [故事与创作者社区 (3)](https://platforms.psyverse.fun/directory.html#group-0)
+- [创客与设计 (3)](https://platforms.psyverse.fun/directory.html#group-1)
+- [音乐与声音 (10)](https://platforms.psyverse.fun/directory.html#group-2)
+- [影视与短片 (6)](https://platforms.psyverse.fun/directory.html#group-3)
+- [插画与漫画 (7)](https://platforms.psyverse.fun/directory.html#group-4)
+- [游戏与互动 (6)](https://platforms.psyverse.fun/directory.html#group-5)
+- [独立博客与出版 (44)](https://platforms.psyverse.fun/directory.html#group-6)
+- [去中心化与抗审查 (85)](https://platforms.psyverse.fun/directory.html#group-7)
+- [极客代码与分发 (228)](https://platforms.psyverse.fun/directory.html#group-8)
+- [开源协同 Etherpad (229)](https://platforms.psyverse.fun/directory.html#group-9)
+- [顶级开发者生态 (169)](https://platforms.psyverse.fun/directory.html#group-10)
+- [东亚本土高流量 (48)](https://platforms.psyverse.fun/directory.html#group-11)
+- [欧洲与西语社区 (28)](https://platforms.psyverse.fun/directory.html#group-12)
+- [全球社交与论坛 (15)](https://platforms.psyverse.fun/directory.html#group-13)
+- [AI与产品首发 (13)](https://platforms.psyverse.fun/directory.html#group-14)
+- [认知科学与前沿研究 (8)](https://platforms.psyverse.fun/directory.html#group-15)
+- [云原生与边缘计算 (19)](https://platforms.psyverse.fun/directory.html#group-16)
+- [代码与版本托管 (42)](https://platforms.psyverse.fun/directory.html#group-17)
+- [开发工具与通讯 (2)](https://platforms.psyverse.fun/directory.html#group-18)
+- [开源协同 (10)](https://platforms.psyverse.fun/directory.html#group-19)
+- [开源协同与自治网络 (1)](https://platforms.psyverse.fun/directory.html#group-20)

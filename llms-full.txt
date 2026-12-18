@@ -1,0 +1,1021 @@
+# Psyverse Platforms
+
+> 共 976 个平台与社区，按类别和语言标签整理。编目储备仅供选站参考，注册、投稿和授权条件请以各平台规则为准。
+
+## 故事与创作者社区
+- Patreon | EN · 编目储备 了解创作者如何通过会员订阅提供幕后花絮、制作日志与提前观看。
+- Wattpad | EN · 编目储备 浏览原创连载故事，研究章节节奏和读者互动。
+- Archive of Our Own | EN · 编目储备 按原作、角色和内容分级浏览非商业同人创作，遵守禁止商业推广的规则。
+
+## 创客与设计
+- Tinkercad | EN · 编目储备 制作基础三维模型和电路仿真，适合演示入门项目。
+- Instructables | EN · 编目储备 按步骤展示制作方法、材料清单与成品照片。
+- Hackaday.io | EN · 编目储备 用项目日志记录电路、原型和实验过程，寻找协作者。
+
+## 音乐与声音
+- MusicBrainz | EN · 编目储备 核对艺人、专辑、录音版本与发行信息，整理曲目元数据。
+- Kompoz | EN · 编目储备 寻找词曲作者、歌手和乐手，共同完成分轨录音。
+- hearthis.at | EN · 编目储备 收听电子音乐、DJ 现场录音与混音作品。
+- Freesound | EN · 编目储备 搜索环境音、拟音和采样，逐条核对许可和署名条件。
+- Audius | EN · 编目储备 浏览独立音乐、歌单与制作人主页，了解曲目传播方式。
+- Jamendo | EN · 编目储备 发现独立艺人作品，影视配乐使用前需确认具体授权范围。
+- Clyp | EN · 编目储备 通过链接或嵌入播放器分享音频草稿，收集试听反馈。
+- Mixcloud | EN · 编目储备 查找 DJ 混音、电台节目与音乐访谈，研究节目编排。
+- BandLab | EN · 编目储备 在浏览器中录音、编曲，与其他创作者协作制作歌曲。
+- ReverbNation | EN · 编目储备 展示原创曲目与艺人介绍，查找演出及推广机会。
+
+## 影视与短片
+- Shortfilmdepot | EN · 编目储备 查找短片征集活动，准备字幕、剧照和报名资料。
+- Festhome | EN · 编目储备 按影片类型寻找电影节，核对截止时间、报名费与首映要求。
+- PeerTube.TV | EN · 编目储备 浏览 PeerTube 视频和频道，各实例分别制定注册和上传规则。
+- Stage 32 | EN · 编目储备 寻找编剧、导演与制作人交流机会，关注剧本创作活动。
+- Vimeo | EN · 编目储备 展示作品集、预告片和成片，按项目选择分享权限。
+- Dailymotion | EN · 编目储备 浏览专题视频和频道，研究短片标题、封面和选题。
+
+## 插画与漫画
+- WebComics | EN · 编目储备 查找英语连载漫画，比较不同地区作品的译名和封面设计。
+- WEBTOON | EN · 编目储备 通过 CANVAS 了解原创条漫发布流程和移动端分镜。
+- GlobalComix | EN · 编目储备 浏览独立漫画、图像小说和系列作品，了解数字出版方式。
+- ComicFury | EN · 编目储备 为原创网络漫画建立独立阅读页，按章节整理作品。
+- Tapas | EN · 编目储备 浏览英语漫画与网络小说，比较不同题材的开篇和分集节奏。
+- Blender Artists | EN · 编目储备 展示 Blender 渲染作品，讨论角色建模、灯光和动画制作。
+- pixiv | JA · 编目储备 按日文标签查找插画、漫画和小说，了解角色题材的读者偏好。
+
+## 游戏与互动
+- OpenGameArt | EN · 编目储备 检索精灵图、纹理和配乐，下载前逐项核对署名与授权条件。
+- PlayCanvas | EN · 编目储备 制作浏览器里的 3D 场景、产品演示和 WebGL 游戏。
+- Ludum Dare | EN · 编目储备 按赛事主题浏览独立游戏原型，关注下一轮创作活动。
+- Lexaloffle | EN · 编目储备 探索 PICO-8 社区的游戏卡带，学习像素美术和小型游戏设计。
+- gd.games | EN · 编目储备 寻找可直接试玩的 GDevelop 游戏，参考同类作品的玩法和介绍页。
+- Game Jolt | EN · 编目储备 展示游戏开发进度，和玩家交流角色设定、试玩反馈与同人创作。
+
+## 独立博客与出版
+- Royal Road | EN · 已验证账号
+- shrib.com | EN · 开放或 API
+- notepin.co | EN · 开放或 API
+- static.md (Static.md Markdown Host) | EN · 开放或 API
+- markdown.bz (markdown共有ツール) | JA · 开放或 API
+- txt.fyi (txt.fyi Minimalist Publisher) | EN · 开放或 API
+- Joomag Digital Media | EN · 编目储备
+- FlipHTML5 | EN · 编目储备
+- AnyFlip | EN · 编目储备
+- PubHTML5 | EN · 编目储备
+- Yumpu Digital Documents | EN · 编目储备
+- Calaméo Publishing | EN · 编目储备
+- Issuu Digital Publishing | EN · 编目储备
+- Flipsnack | EN · 编目储备
+- Payhip Creator Platform | EN · 编目储备
+- Blurb Self-Publishing | EN · 编目储备
+- Lulu Publishing | EN · 编目储备
+- Draft2Digital | EN · 编目储备
+- Smashwords | EN · 编目储备
+- Barnes & Noble Press | EN · 编目储备
+- Kobo Writing Life | EN · 编目储备
+- Buy Me a Coffee | EN · 编目储备
+- Ko-fi Creator Community | EN · 编目储备
+- Gumroad Creator Hub | EN · 编目储备
+- Leanpub Agile Publishing | EN · 编目储备
+- Seeking Alpha Quant | EN · 编目储备
+- Notion Sites / Super.so | EN · 编目储备
+- Bandcamp | EN · 编目储备
+- SoundCloud | EN · 编目储备
+- Castbox | EN · 编目储备
+- Podbean | EN · 编目储备
+- Buttondown Pro | EN · 编目储备
+- Ghost | EN · 编目储备
+- WordPress.com | EN · 已验证账号
+- Blogger | EN · 已验证账号
+- note.com | EN · 已验证账号
+- Medium | EN · 已验证账号
+- mataroa.blog | EN · 已验证账号
+- rant.li | EN · 已验证账号
+- Paper.wf | EN · 已验证账号
+- Buttondown | EN · 已验证账号
+- Matters | EN · 已验证账号
+- Tumblr | EN · 已验证账号
+- Write.as | EN · 开放或 API
+
+## 去中心化与抗审查
+- ntfy.envs.net | EN · 开放或 API
+- offchain.pub | EN · 开放或 API
+- no.str.cr | EN · 开放或 API
+- ntfy.fediverse.radio (Fediverse Radio ntfy) | EN · 开放或 API
+- ntfy.nanoy.fr (Nanoy ntfy) | FR · 开放或 API
+- notify.utilibre.org | EN · 开放或 API
+- ntfy.mzte.de | DE · 开放或 API
+- ntfy.tedomum.fr (TeDomum ntfy) | FR · 开放或 API
+- ntfy.uk | EN · 开放或 API
+- ntfy.private.coffee | EN · 开放或 API
+- ntfy.bsd.cafe | EN · 开放或 API
+- ntfy.nerdvpn.de | EN · 开放或 API
+- ntfy.adminforge.de | EN · 开放或 API
+- Psyverse Omniverse Apex (500终极枢纽) | EN · 编目储备
+- Freqtrade Algorithmic Community | EN · 编目储备
+- Hummingbot Community | EN · 编目储备
+- Free Software Foundation (FSF) | EN · 编目储备
+- Open Source Initiative (OSI) | EN · 编目储备
+- Psyverse Multi-Modal Nexus | EN · 编目储备
+- Nostr Sovereign Profile (Listr.lol) | EN · 已验证账号
+- Nostr Sovereign Profile (Badges.page) | EN · 已验证账号
+- Nostr Sovereign Profile (Nostr Directory) | EN · 已验证账号
+- Nostr Sovereign Profile (Wherostr) | EN · 已验证账号
+- Nostr Sovereign Profile (ZapLife) | EN · 已验证账号
+- Nostr Sovereign Profile (NostrCheck) | EN · 已验证账号
+- Nostr Sovereign Profile (Yakihonne) | EN · 已验证账号
+- Nostr Sovereign Profile (Coracle) | EN · 已验证账号
+- Nostr Sovereign Profile (Zap.stream) | EN · 已验证账号
+- Nostr Sovereign Profile (Highlighter) | EN · 已验证账号
+- Nostr Sovereign Profile (Lumina) | EN · 已验证账号
+- Nostr Sovereign Profile (Yondar) | EN · 已验证账号
+- Nostr Sovereign Profile (Jumble) | EN · 已验证账号
+- Nostr Sovereign Profile (Nostter) | EN · 已验证账号
+- Nostr Sovereign Profile (Iris) | EN · 已验证账号
+- Nostr Sovereign Profile (Snort) | EN · 已验证账号
+- Nostr Sovereign Profile (Primal) | EN · 已验证账号
+- Nostr Sovereign Profile (Nostr.at) | EN · 已验证账号
+- Lumina Rocks Nostr Client | EN · 已验证账号
+- Nostr.at Gateway | EN · 已验证账号
+- Yondar Nostr Web Client | EN · 已验证账号
+- Nostr Nos.today Gateway | AR · 已验证账号
+- Nostr Zap.stream Client | EN · 已验证账号
+- Nostr Highlighter Client | EN · 已验证账号
+- Surge.sh Dispatch Node | EL · 已验证账号
+- Surge.sh Atlas Node | AR · 已验证账号
+- Nostr Noogle Gateway | YO · 已验证账号
+- Nostr Hamstr Client | EN · 已验证账号
+- Nostr Jumble Client | EN · 已验证账号
+- YakiHonne Web3 Publishing | EN · 已验证账号
+- Nostr Iris Client (iris.to) | EN · 已验证账号
+- Nostr Coracle Client | EN · 已验证账号
+- Bluesky WhiteWind | EN · 已验证账号
+- Nostr Habla.news | EN · 编目储备
+- Mirror.xyz / Paragraph | EN · 编目储备
+- Snapshot Governance | EN · 编目储备
+- Ethereum Magicians | EN · 编目储备
+- TradingView Ideas | EN · 编目储备
+- CoinMarketCap Community | EN · 编目储备
+- Zealy | EN · 编目储备
+- Galxe Community | EN · 编目储备
+- Damus / Nostr (njump.me) | EN · 已验证账号
+- DeBank Stream | EN · 编目储备
+- Lens Protocol / Hey | EN · 编目储备
+- Farcaster / Warpcast | EN · 编目储备
+- Bluesky | EN · 已验证账号
+- Nostr NIP-23 长文 | EN · 已验证账号
+- Mastodon defcon.social | EN · 已验证账号
+- Nostr primal.net | EN · 已验证账号
+- Nostr nostter.app | EN · 已验证账号
+- Nostr snort.social | EN · 已验证账号
+- Friendica inne.city | EN · 已验证账号
+- Friendica world | EN · 已验证账号
+- toot.wales | EN · 已验证账号
+- Mastodon mastodon.bida.im | EN · 已验证账号
+- Mastodon qlub.social | FR · 已验证账号
+- Mastodon 101010.pl | EN · 已验证账号
+- Mastodon mastodon.au | EN · 已验证账号
+- Mastodon social.vivaldi.net | EN · 已验证账号
+- Mastodon glasgow.social | EN · 已验证账号
+- Mastodon mstdn.plus | EN · 已验证账号
+- Mastodon mstdn.party | EN · 已验证账号
+- Mastodon piaille.fr | FR · 已验证账号
+- Mastodon ieji.de | DE · 已验证账号
+- Mastodon tilde.zone | EN · 已验证账号
+- Telegraph (×20语言) | EN · 开放或 API
+
+## 极客代码与分发
+- pastefy.app | EN · 开放或 API
+- zerobin.no | EN · 开放或 API
+- tasty.rocks | EN · 开放或 API
+- paste.rbn.gr | EN · 开放或 API
+- p.kapsi.fi | EN · 开放或 API
+- bin.nixnet.services | EN · 开放或 API
+- bin.mezzo.moe | EN · 开放或 API
+- bin.hbubli.cc | EN · 开放或 API
+- bin.bloat.cat | EN · 开放或 API
+- secrets.bytekrieger.de | DE · 开放或 API
+- bin.0xfc.de | DE · 开放或 API
+- bin.wantguns.dev | EN · 开放或 API
+- privatenotes.canwork.cloud (canWork Cloud PrivateNotes) | EN · 开放或 API
+- pastie.dev (Pastie.dev) | EN · 开放或 API
+- pastebin.ai (Pastebin.ai) | EN · 开放或 API
+- ipasteit.bond (IPasteIt) | EN · 开放或 API
+- paste.squadroom.app (SquadRoom Paste) | EN · 开放或 API
+- markdownpastebin.com (MarkdownPastebin) | EN · 开放或 API
+- logshare.in (LogShare) | EN · 开放或 API
+- www.primenotepad.com/share-text (PrimeNotepad) | EN · 开放或 API
+- basedbin.fly.dev (BasedBin) | EN · 开放或 API
+- txtbin.org (TxtBin PrivateBin) | EN · 开放或 API
+- www.geany.org/p/ (Geany Pastebin) | EN · 开放或 API
+- paste.swordarmor.fr (Paste it §) | FR · 开放或 API
+- pastecn.com (pastecn) | EN · 开放或 API
+- dochost.io (dochost) | EN · 开放或 API
+- haste.prod.getfire.bot (Fire Hastebin) | EN · 开放或 API
+- tutpaste.com (TutPaste) | EN · 开放或 API
+- pasteithere.com (Paste It Here) | EN · 开放或 API
+- n0paste.eu (n0paste.eu Paste) | EN · 开放或 API
+- commie.io (Commie Paste) | EN · 开放或 API
+- pastecode.ru (Pastecode Russia) | RU · 开放或 API
+- xi.pe (xi.pe Plain-Text Paste API) | EN · 开放或 API
+- paste.bea.sh (Bea Paste) | EN · 开放或 API
+- zerobin-legacy.dssr.ch (dSSR ZeroBin 0.20) | DE · 开放或 API
+- bin.jarkon.fi (Jarkon Bin) | EN · 开放或 API
+- hastebin.dev (Hastebin.dev Public Node) | EN · 开放或 API
+- pastes.fmhy.net (Snowbin Pastebin) | EN · 开放或 API
+- beanpaste.fun (BeanPaste) | EN · 开放或 API
+- 235523.xyz (MicroBin Public Node) | EN · 开放或 API
+- bin.bloerg.net (Bloerg Wastebin) | EN · 开放或 API
+- paste.nobaraproject.org (Nobara Project PrivateBin) | EN · 开放或 API
+- paste.milkywan.fr (MilkyWan PrivateBin) | FR · 开放或 API
+- paste.parinux.org (Parinux PrivateBin) | FR · 开放或 API
+- bin.garudalinux.org (Garuda Linux PrivateBin) | EN · 开放或 API
+- yhjf.gumin.cc.cd/ (YHjf PrivateBin) | EN · 开放或 API
+- xkwy2018.com/PrivateBin/ (xkwy2018 PrivateBin) | EN · 开放或 API
+- ktbky.kaaass.net/paste/ (KAAASS PrivateBin) | EN · 开放或 API
+- hoyfamily.tech/private/ (HoyFamily PrivateBin) | EN · 开放或 API
+- photistic.org/paste/ (Photistic PrivateBin) | EN · 开放或 API
+- www.encrypt0r.net/privatebin/ (Encrypt0r PrivateBin) | EN · 开放或 API
+- zerobin.oliverbuda.de (Oliver Buda PrivateBin) | DE · 开放或 API
+- pvnotes.sms-electro.no (SMS Electro PrivateBin) | EN · 开放或 API
+- secure.popien-webdesign.de (Popien Webdesign PrivateBin) | DE · 开放或 API
+- gilles.wittezaele.fr/paste/ (Gilles Wittezaele PrivateBin) | FR · 开放或 API
+- pw.bwv-net.de (BWV-Net PrivateBin) | DE · 开放或 API
+- privatebin.diyarciftci.xyz (DiyarCiftci PrivateBin) | EN · 开放或 API
+- securebin.fastm.de (FastM PrivateData PrivateBin) | DE · 开放或 API
+- privatebin-ext.dnx.lu (DNX Luxembourg PrivateBin) | EN · 开放或 API
+- private.cyclelab.eu (CycleLab EU PrivateBin) | EN · 开放或 API
+- logs.notifiarr.com (Notifiarr PrivateBin) | EN · 开放或 API
+- copypaste.aiagency.now (AI Agency PrivateBin) | EN · 开放或 API
+- private.nowhere.com.au (Nowhere.com.au PrivateBin) | EN · 开放或 API
+- bin.readthedocs.fr (ReadTheDocs Bin) | FR · 开放或 API
+- paste.unit193.net (Unit193 ZeroBin) | EN · 开放或 API
+- privatepastebin.com (Private Paste Bin PrivateBin) | EN · 开放或 API
+- paste.momobako.com (Nanahira's Pastebin PrivateBin) | EN · 开放或 API
+- pastebin.24unix.net (24unix.net PrivateBin) | EN · 开放或 API
+- ponypaste.de (PonyPaste PrivateBin) | DE · 开放或 API
+- privatebin.mbiz.io (Monsieur Biz PrivateBin) | FR · 开放或 API
+- 8n1.org (Nu::Simple Pastebin) | EN · 开放或 API
+- paste.grammicals.com (Grammicals PrivateBin) | EN · 开放或 API
+- ots.pfcloud.io (Pfcloud PrivateBin) | EN · 开放或 API
+- bin.lysator.liu.se (Lysator Wastebin) | EN · 开放或 API
+- bin.chimuc.com (ChiMuc PrivateBin) | VI · 开放或 API
+- paste.tech-port.de (Tech-Port Paste PrivateBin) | DE · 开放或 API
+- bin.vdx.sh (VDX Bin PrivateBin) | EN · 开放或 API
+- pb.fly.dev (Fly.dev PrivateBin) | EN · 开放或 API
+- lukisko.eu/privbin/ (MyBin PrivateBin) | EN · 开放或 API
+- secure.superior.nl/paste/ (Superior B.V. PrivateBin) | NL · 开放或 API
+- bin.habedieeh.re (EhrenBin PrivateBin) | DE · 开放或 API
+- paste.helkor.eu (Helkor.eu PrivateBin) | EN · 开放或 API
+- privatebin.zebandt.dev (Zebandt PrivateBin) | EN · 开放或 API
+- bin.jmayr.de (JMayr PrivateBin) | DE · 开放或 API
+- paste.i2pd.xyz (PurpleI2P PrivateBin) | EN · 开放或 API
+- privatebin.freinetz.ch (Freinetz CH PrivateBin) | DE · 开放或 API
+- paste.tecff.de (TecFF PrivateBin) | DE · 开放或 API
+- privatebin.unige.ch (UNIGE PrivateBin) | FR · 开放或 API
+- privatebin.is (PrivateBin.is) | EN · 开放或 API
+- zbin.io (zbin.io PrivateBin) | EN · 开放或 API
+- notas.gatooscuro.xyz (Notas Gato Oscuro PrivateBin) | ES · 开放或 API
+- p.dousse.eu (DousseBin PrivateBin) | FR · 开放或 API
+- ots.ip-projects.de (IPP PrivateBin) | DE · 开放或 API
+- secrets.janjaapvandijk.nl (Janjaap van Dijk Secrets PrivateBin) | NL · 开放或 API
+- bin.2255.me (Roki's PrivateBin) | EN · 开放或 API
+- ots.kocsar.com (Kocsar PrivateBin) | EN · 开放或 API
+- paste.captain.webhop.org (Captain Webhop PrivateBin) | EN · 开放或 API
+- privatebin.kilya.net (Kilya PrivateBin) | EN · 开放或 API
+- pb.fbin.in (FBin PrivateBin) | EN · 开放或 API
+- hot.phat.wales (Hot Phat Wales PrivateBin) | EN · 开放或 API
+- vadian.cc (Vadian.cc PrivateBin) | EN · 开放或 API
+- paste.linxx.net (Linxx PrivateBin) | EN · 开放或 API
+- paste.apphoster.cc (AppHoster PrivateBin) | EN · 开放或 API
+- private.keokee.com (Keokee PrivateBin) | EN · 开放或 API
+- paste.encrypt.co.il (Encrypted Pastes PrivateBin) | EN · 开放或 API
+- pbin.app.nyara.cloud (Nyara.cloud PrivateBin) | EN · 开放或 API
+- bin.graveyard.sh (Graveyard.sh PrivateBin) | EN · 开放或 API
+- pastebin.kelsoncraft.net (Kelsoncraft PrivateBin) | EN · 开放或 API
+- bin.outv.im (Outv.im PrivateBin) | EN · 开放或 API
+- enjoys.rocks (RockBin PrivateBin) | EN · 开放或 API
+- privatebin.lol (PrivateBin.lol) | EN · 开放或 API
+- paste.plus (Paste.plus PrivateBin) | EN · 开放或 API
+- pastie.io (Pastie.io) | EN · 开放或 API
+- paste.eccologic.net (Eccologic PrivateBin) | EN · 开放或 API
+- paste.fckswg.de (fckswgPaste PrivateBin) | DE · 开放或 API
+- paste.gstd.eu (gstd.eu PrivateBin) | EN · 开放或 API
+- paste.coalserver.de (Coalbin PrivateBin) | DE · 开放或 API
+- bin.6600.fyi (6600.fyi PrivateBin) | EN · 开放或 API
+- textbin.quick-space.de (Quick-Space TextBin) | DE · 开放或 API
+- 03c.de (03c.de PrivateBin) | DE · 开放或 API
+- passwords.gestionalda.com (Alda Passwords PrivateBin) | ES · 开放或 API
+- defuse.ca (Defuse Security Encrypted Pastebin) | EN · 开放或 API
+- tools.beardic.cn/paste/ (Beardic PrivateBin) | ZH · 开放或 API
+- privatebin.seattlematrix.org (Seattle Matrix PrivateBin) | EN · 开放或 API
+- snip.dssr.ch (DSSR PrivateBin) | DE · 开放或 API
+- paste.nz (Paste.nz PrivateBin) | EN · 开放或 API
+- safepad.pagnozzi.info (SafePAD PrivateBin) | IT · 开放或 API
+- pastebin.hot-chilli.net (Hot-Chilli PrivateBin) | EN · 开放或 API
+- bin.senofo.de (Senofo PrivateBin) | DE · 开放或 API
+- paste.vonar.ch (Paste | EN · 开放或 API
+- paste.elyday.net (Elyday MyPaste PrivateBin) | DE · 开放或 API
+- paste.webevolutions.ch (WebEvolutions PrivateBin) | FR · 开放或 API
+- paste.ethernia.net (Ethernia PrivateBin) | EN · 开放或 API
+- cpaste.org (CPaste PrivateBin) | EN · 开放或 API
+- notizen.freifunk-ba.de (Freifunk BA PrivateBin) | DE · 开放或 API
+- paste.omnios.org (OmniOS PrivateBin) | EN · 开放或 API
+- 0bin.xyz (Papyrus Paste) | EN · 开放或 API
+- anonpaste.org (AnonPaste PrivateBin) | EN · 开放或 API
+- nopaste.net (pcopy REST Clipboard) | EN · 开放或 API
+- privatebin.cc (PrivateBin.cc) | EN · 开放或 API
+- geheimvandesmit.nl (SMIT PrivateBin) | NL · 开放或 API
+- privatebin.devol.it (Devol PrivateBin) | IT · 开放或 API
+- paste.myconan.net (MyConan Zeropaste) | EN · 开放或 API
+- pb.jaska.cc (Jaska PrivateBin) | EN · 开放或 API
+- privatebin.vaclavek.cloud (Vaclavek PrivateBin) | EN · 开放或 API
+- otp.media-kontor.com (Media-Kontor PrivateBin) | DE · 开放或 API
+- privatebin.app (Binero PrivateBin) | EN · 开放或 API
+- paste.mayhem.academy (Mayhem PrivateBin) | FR · 开放或 API
+- paste.lugons.org (LUGONS PrivateBin) | EN · 开放或 API
+- 0bin.ch (Swiss 0bin PrivateBin) | DE · 开放或 API
+- paste.opendev.org (OpenDev LodgeIt) | EN · 开放或 API
+- paste.dvotx.org (dvotx PrivateBin) | EN · 开放或 API
+- privatebin.ch (Swiss PrivateBin) | EN · 开放或 API
+- bin.idrix.fr (IDRIX PrivateBin) | FR · 开放或 API
+- paste.tr (Turkish Pastebin) | TR · 开放或 API
+- paste.coagul.org (COAGUL Goploader) | FR · 开放或 API
+- paste.fhrnet.eu (FHRNet Paste) | EN · 开放或 API
+- paste.org.cn (代码便利贴) | ZH · 开放或 API
+- paste.cat (Paste.cat) | EN · 开放或 API
+- mocki.io (Public Mock API) | EN · 开放或 API
+- paste.in.ua (piu Pastebin) | EN · 开放或 API
+- haste.rys.pw (Rys Hastebin) | EN · 开放或 API
+- paste.labymod.net (LabyMod Paste) | EN · 开放或 API
+- qu.ax | EN · 开放或 API
+- paste.fyi | EN · 开放或 API
+- paste.gentoozh.org (Gentoo-zh Paste) | EN · 开放或 API
+- wastebin.zip | EN · 开放或 API
+- freepastebin.com (FreePastebin) | EN · 开放或 API
+- nullpaste.org (NullPaste) | EN · 开放或 API
+- ptsv3.com (PTSV3) | EN · 开放或 API
+- tmpfiles.org (/tmp/files) | EN · 开放或 API
+- pastebin.cz (Pastebin.cz) | EN · 开放或 API
+- webhook.site | EN · 开放或 API
+- paste.pm | EN · 开放或 API
+- paste.jvnv.net (JVnV Pastebin) | EN · 开放或 API
+- copyandpaste.at | EN · 开放或 API
+- api.restful-api.dev | EN · 开放或 API
+- haste.potat.app | EN · 开放或 API
+- paste.trom.tf | EN · 开放或 API
+- p.ip.fi | EN · 开放或 API
+- paste.laravel.io | EN · 开放或 API
+- jsonkeeper.com | EN · 开放或 API
+- hastebin.de | DE · 开放或 API
+- snippet.host | EN · 开放或 API
+- p.iotek.org | EN · 开放或 API
+- haste.unbelievaboat.com | EN · 开放或 API
+- batbin.me | EN · 开放或 API
+- paste.enginehub.org | EN · 开放或 API
+- katb.in | EN · 开放或 API
+- paste.gentoo.zip | EN · 开放或 API
+- hst.sh | EN · 开放或 API
+- paste.osmc.tv | EN · 开放或 API
+- bin.birdflop.com | EN · 开放或 API
+- mclo.gs | EN · 开放或 API
+- pastes.dev | EN · 开放或 API
+- paste.gg | EN · 开放或 API
+- ShaderToy | EN · 编目储备
+- Raw Multilingual KO CDN | KO · 开放或 API
+- Raw Multilingual JA CDN | JA · 开放或 API
+- Raw Multilingual ES CDN | ES · 开放或 API
+- Raw Multilingual DE CDN | DE · 开放或 API
+- Raw Multilingual FR CDN | FR · 开放或 API
+- GCore jsDelivr Manifest | EN · 开放或 API
+- Fastly jsDelivr Manifest | EN · 开放或 API
+- Statically Silicon CDN | EN · 开放或 API
+- Statically Manifest CDN | EN · 开放或 API
+- jsDelivr Silicon Mirror | EN · 开放或 API
+- jsDelivr Manifest Mirror | EN · 开放或 API
+- Raw Silicon CDN | EN · 开放或 API
+- Raw Manifest CDN | EN · 开放或 API
+- Statically CDN | EN · 开放或 API
+- Paste.rs Rust Code & Text Drop | EN · 开放或 API
+- CachyOS Paste | RU · 开放或 API
+- Paste2.org | RU · 开放或 API
+- Raw GitHub | EN · 开放或 API
+- jsDelivr Global Open CDN | EN · 开放或 API
+- paste.helpch.at | EN · 开放或 API
+- hastebin (zneix) | EN · 开放或 API
+- paste.openstack.org | EN · 开放或 API
+- paste.centos.org | EN · 开放或 API
+- paste.debian.net | EN · 开放或 API
+- pastemyst | EN · 开放或 API
+- cl1p.net | EN · 开放或 API
+- paste.sh | EN · 开放或 API
+- paste.c-net.org | EN · 开放或 API
+- dpaste.com | EN · 开放或 API
+- rentry.co | EN · 开放或 API
+- paste.rs | EN · 开放或 API
+
+## 开源协同 Etherpad
+- hedgedoc.c3d2.de | DE · 开放或 API
+- pad.ini.hu-berlin.de | DE · 开放或 API
+- pad.queerweg.de | DE · 开放或 API
+- pad.godot.foundation | EN · 开放或 API
+- pad.yeswiki.net | EN · 开放或 API
+- pad.apps.mzclp.de | DE · 开放或 API
+- ep.mafiasi.de | DE · 开放或 API
+- pad.wechange.de | DE · 开放或 API
+- pad.technikkultur-erfurt.de | DE · 开放或 API
+- pad.ghlm.fr | FR · 开放或 API
+- etherpad.bildung-rp.de | DE · 开放或 API
+- inetpad.informatik.htw-dresden.de | DE · 开放或 API
+- pad.philipphinz.eu | EN · 开放或 API
+- epad-1rz.itmz.hs-rm.de | DE · 开放或 API
+- pad.dresi.wtf | EN · 开放或 API
+- pad.quarterm.de | DE · 开放或 API
+- ipad.informatik.htw-dresden.de | DE · 开放或 API
+- pad-test.someserver.de | DE · 开放或 API
+- pad.rpi-virtuell.de | DE · 开放或 API
+- etherpad.servus.at | DE · 开放或 API
+- pad.parley.be | EN · 开放或 API
+- etherpad.studiumdigitale.uni-frankfurt.de | DE · 开放或 API
+- etherpad.eloc-www.uni-wuppertal.de | DE · 开放或 API
+- pad.workshopproject.wiki | EN · 开放或 API
+- pad.pnpde.social | EN · 开放或 API
+- pad.yauter.net | EN · 开放或 API
+- etherpad.i0.tf | EN · 开放或 API
+- pad.tyk.nu | EN · 开放或 API
+- pad.fs-et.de | DE · 开放或 API
+- etherpad.in2p3.fr | FR · 开放或 API
+- planning.allisrael.news | EN · 开放或 API
+- lw-pad.hosting.uni-hildesheim.de | DE · 开放或 API
+- etherpad.ibn.ie | EN · 开放或 API
+- etherpad.janun.de | DE · 开放或 API
+- etherpad-7wlje-u40674.vm.elestio.app | EN · 开放或 API
+- pad.elumeo.com | EN · 开放或 API
+- etherpad.blablalinux.be | EN · 开放或 API
+- coolguycolin.duckdns.org | EN · 开放或 API
+- etherpad.biz-suite.io | EN · 开放或 API
+- notes.openmrs.org | EN · 开放或 API
+- etherpad.ecedon.uni-oldenburg.de | DE · 开放或 API
+- etherpad.canvas.sfu.ca | EN · 开放或 API
+- giapad.dev.mur.at | DE · 开放或 API
+- etherpad-new.its.sfu.ca | EN · 开放或 API
+- pad.r010.space | EN · 开放或 API
+- etherpad.mnag.ch | EN · 开放或 API
+- pads.relearn.be | EN · 开放或 API
+- pad.gfsc.community (Geeks for Social Change HedgeDoc) | EN · 开放或 API
+- etherpad.coachzone.info (CoachZone Etherpad) | DE · 开放或 API
+- pad.lenfant.eu (L'Enfant Etherpad) | FR · 开放或 API
+- ether.kp-idvs.de (Ko-Pad Etherpad) | DE · 开放或 API
+- pad.ea.rkmuc.de (Rotes Kreuz München Etherpad) | DE · 开放或 API
+- pad.ffdus.de (Freifunk Düsseldorf Etherpad) | DE · 开放或 API
+- pad.webconex.io (Webconex Pad Etherpad) | FR · 开放或 API
+- etherpad.studicloud.uni-rostock.de (Uni Rostock StudiCloud Etherpad) | DE · 开放或 API
+- epad.hs-rm.de (HS RheinMain Etherpad) | DE · 开放或 API
+- pad.kmz-hok.de (KMZ Hohenlohekreis Etherpad) | DE · 开放或 API
+- pad.kolleegium.ch (Kolleegium Schweiz Etherpad) | DE · 开放或 API
+- pad.opentechstrategies.com (Open Tech Strategies Etherpad) | EN · 开放或 API
+- pad.paul.zhdk.ch (ZHdK Etherpad Paul) | DE · 开放或 API
+- pad.gym-hartberg.ac.at (GymPad Hartberg) | DE · 开放或 API
+- pad.leiden.digital (Leiden Digital Etherpad) | NL · 开放或 API
+- e-learning.iww.thm.de (THM Etherpad) | DE · 开放或 API
+- pad.sesamath.net (Sésamath Etherpad) | FR · 开放或 API
+- pad.inf.re (Inf.re Etherpad) | FR · 开放或 API
+- pad.drk-education.de (DRK Education Etherpad) | DE · 开放或 API
+- etherpad.avf-works.de (AVF Works Etherpad) | DE · 开放或 API
+- etherpad.ag-technik.de (AG-Technik Etherpad) | DE · 开放或 API
+- etherpad.spracheninstitut.eu (Spracheninstitut Etherpad) | DE · 开放或 API
+- etherpad.hawk.de (HAWK Hochschule Etherpad) | DE · 开放或 API
+- etherpad.dialogueperspectives.org (Dialogue Perspectives Etherpad) | EN · 开放或 API
+- ep.ilias.aekwl.de (ÄKWL ILIAS Etherpad) | DE · 开放或 API
+- ieddocs.ethz.ch (ETH Zürich IED Etherpad) | DE · 开放或 API
+- etherpad.lernplattform.fah.nrw.de (FAH NRW Etherpad) | DE · 开放或 API
+- pad.schmid-translations.com (Schriftdolmetschpad) | DE · 开放或 API
+- pad.elearningdienst.de (elearningdienst.de Etherpad) | DE · 开放或 API
+- etherpad.develop-modular.com (think modular Etherpad) | EN · 开放或 API
+- pad.ppdelft.nl (Piratenpartij Delft Pad) | NL · 开放或 API
+- etherpad.specerijen.space (Specerijen Etherpad) | NL · 开放或 API
+- abc.daten-sauer.de (Daten-Sauer Etherpad) | DE · 开放或 API
+- pad-legacy.someserver.de (Someserver Legacy Etherpad) | DE · 开放或 API
+- pad.mikjaer.com (Mikjaer Etherpad) | EN · 开放或 API
+- doc.oro-soft.com (Oro-soft Etherpad) | EN · 开放或 API
+- etherpad.meier-tkn.de (Meier-TKN Etherpad) | DE · 开放或 API
+- etherpad.core.boruapps.com (BoruApps Etherpad) | EN · 开放或 API
+- etherpad.immersyv.com (FPOV Immersyv Etherpad) | EN · 开放或 API
+- collab.csslabdev.com (CSSLabDev Etherpad) | EN · 开放或 API
+- pad.resecurity.com (ReSecurity ThePad Etherpad) | EN · 开放或 API
+- pad.eja-aalen.de (EJA-Etherpad Evangelisches Jugendwerk Bezirk Aalen) | DE · 开放或 API
+- etherpad.debalance.de (Debalance.de Etherpad) | DE · 开放或 API
+- pad.cryptler.com (Cryptler Pads Etherpad) | EN · 开放或 API
+- pad.confederationpaysanne.fr (Confédération Paysanne Etherpad) | FR · 开放或 API
+- pad.void.gr (Voidpad Etherpad) | EL · 开放或 API
+- pad.mikutano.co.tz (eMikutano-Pad Tanzania Etherpad) | SW · 开放或 API
+- etherpad.lkcamp.dev (LKCAMP Brazil Etherpad) | PT · 开放或 API
+- pad.demokratische-ki.de (Demokratische KI Etherpad) | DE · 开放或 API
+- etherpad.hackersanddesigners.nl (Hackers & Designers Etherpad) | NL · 开放或 API
+- pad.jnnk.uber.space (Jnnk Uberspace Etherpad) | DE · 开放或 API
+- tinycolab.com (Tiny Colab Etherpad) | EN · 开放或 API
+- pad.netuk.org (NetUK Etherpad) | EN · 开放或 API
+- e.opnxng.com (Opnxng Notes Etherpad) | EN · 开放或 API
+- pad.pirateparty.gr (Pirate Party Greece Etherpad) | EL · 开放或 API
+- pads.gi.de (Gesellschaft für Informatik Etherpad) | DE · 开放或 API
+- pad.finf.uni-hannover.de (Uni Hannover HedgeDoc) | DE · 开放或 API
+- pad.htugraz.at (HTU Graz Etherpad) | DE · 开放或 API
+- etherpad.uni-due.de (Universität Duisburg-Essen Etherpad) | DE · 开放或 API
+- gms-sulzbach.cc (GMS Sulzbach Etherpad) | DE · 开放或 API
+- search.2gdigital.com (2G Digital Etherpad) | EN · 开放或 API
+- pad.vistream.online (ViStreamPad Etherpad) | DE · 开放或 API
+- etherpad.futurecampus.eu (FutureCampus EU Etherpad) | EN · 开放或 API
+- digitalhomesteading.net (Digital Homesteading Etherpad) | EN · 开放或 API
+- btrvx174.rz.uni-bayreuth.de (Universität Bayreuth Etherpad) | DE · 开放或 API
+- etherpad.uni-wuppertal.de (Universität Wuppertal Etherpad) | DE · 开放或 API
+- write.udk-berlin.de (UdK Berlin Etherpad) | DE · 开放或 API
+- 543976.xyz (My Etherpad Server) | EN · 开放或 API
+- ether.migula.net (Migula.net Etherpad) | EN · 开放或 API
+- etherpad.rs-kru.de (RS-Kru Etherpad) | DE · 开放或 API
+- etherpad.greylightprojects.org (Greylight Projects Etherpad) | EN · 开放或 API
+- etherpad.apps.itanord.de (ITAnord Etherpad) | DE · 开放或 API
+- etherpad.nvltt.eu (NVLTT EU Etherpad) | EN · 开放或 API
+- etherpad.beginnen.org (Angepasste Computertechnik Etherpad) | DE · 开放或 API
+- etherpad.apps.in-ulm.de (IN-ULM e.V. Etherpad) | DE · 开放或 API
+- etherpad.unredacted.org (Unredacted.org Etherpad) | EN · 开放或 API
+- etherpad.gemeinschaftsredaktion.de (Gemeinschaftsredaktion Etherpad) | DE · 开放或 API
+- notes.dw.tools (Datawrapper Notes Etherpad) | EN · 开放或 API
+- pad.schovat.net (Schovat.net Etherpad) | EN · 开放或 API
+- etherpad.juhokusti.fi (Horghpad Etherpad) | EN · 开放或 API
+- pad.xes.cat (XES Catalunya Etherpad) | ES · 开放或 API
+- etherpad.thesharez.one (TheSharez Etherpad) | EN · 开放或 API
+- etherpad.indieweb.org (IndieWeb Etherpad) | EN · 开放或 API
+- epad.schule.social (schule.social Etherpad) | DE · 开放或 API
+- etherpad.visio.core-us.fr (Core-US France Etherpad) | FR · 开放或 API
+- etherpad.systeme-e.de (Evangelische Medienarbeit Etherpad) | DE · 开放或 API
+- etherpad.n33.eu (n33.eu Etherpad) | DE · 开放或 API
+- pad.gerade.org (Gerade.org Etherpad) | DE · 开放或 API
+- etherpad.uschool.vn (uSchool Vietnam Etherpad) | VI · 开放或 API
+- pad.energie-partagee.org (Énergie Partagée Etherpad) | FR · 开放或 API
+- ether.infho.eu (InfHo Etherpad) | DE · 开放或 API
+- pad.fsfw-dresden.de (FSFW Dresden Etherpad) | DE · 开放或 API
+- pad.anjara.eu (Anjara Etherpad) | FR · 开放或 API
+- pad.redcubesummer.de (RedCubeSummer Etherpad) | DE · 开放或 API
+- pad.i2e.fsr.haw-hamburg.de (HAW Hamburg FSR I2E Etherpad) | DE · 开放或 API
+- pad.die-linke.cloud (Die Linke Cloud Etherpad) | DE · 开放或 API
+- etherpad.geschwinder.net (Geschwinder Etherpad) | DE · 开放或 API
+- pad.computhings.be (Computhings Etherpad) | FR · 开放或 API
+- devpad.moodle.org (Moodle DevPad Etherpad) | EN · 开放或 API
+- pad.jel.gay (Jel.gay Etherpad) | EN · 开放或 API
+- pad.paulstefan.de (PaulStefan Etherpad) | DE · 开放或 API
+- pads.osp.kitchen (OSP's Etherpad) | EN · 开放或 API
+- etherpad.gorans.org (Goran's Etherpad) | EN · 开放或 API
+- etherpad.ops.uvlists.org (UVlists.org Etherpad) | EN · 开放或 API
+- pad.fablab-neuenstadt.de (FabLab Neuenstadt Etherpad) | DE · 开放或 API
+- pad.filai.re (Filai Réunion Etherpad) | FR · 开放或 API
+- notes.ohie.org (OpenHIE Notes Etherpad) | EN · 开放或 API
+- notes.sh0rt.si (Sh0rt.si Notes Etherpad) | EN · 开放或 API
+- pad.telepono.info (Telepono Etherpad) | EN · 开放或 API
+- pad.lfavole.fr (Lfavole France Etherpad) | FR · 开放或 API
+- etherpad.its.sfu.ca (SFU ITS Etherpad) | EN · 开放或 API
+- etherpad.bastli.ethz.ch (Bastli ETH Zürich Etherpad) | DE · 开放或 API
+- pads.univ-grenoble-alpes.fr (Etherpad UGA) | FR · 开放或 API
+- pad.kmz-emmendingen.de (KMZ Emmendingen Etherpad) | DE · 开放或 API
+- pads.congresodelospueblos.net (El Etherpad del C d P) | ES · 开放或 API
+- pad.solidaires35.fr (Pads Solidaires 35 Etherpad) | FR · 开放或 API
+- etherpad.communitydata.science (Community Data Science Etherpad) | EN · 开放或 API
+- pad.gattini.ninja (Gattini Ninja Etherpad) | EN · 开放或 API
+- etherpad.osuosl.org (OSUOSL Etherpad) | EN · 开放或 API
+- pad.efn.no (EFN Norway Etherpad) | EN · 开放或 API
+- hedgedoc.ffmuc.net (FFMUC HedgeDoc) | DE · 开放或 API
+- pad.etherpad.org (Etherpad Official) | EN · 开放或 API
+- etherpad.lfnetworking.org (LFN Etherpad) | EN · 开放或 API
+- tourbe.es (Tourbe.es Etherpad) | ES · 开放或 API
+- pad.labjor.unicamp.br (Labjor Unicamp) | PT · 开放或 API
+- pad.lassul.us (lassul.us HedgeDoc) | EN · 开放或 API
+- md.ccc-mannheim.de (CCC Mannheim) | DE · 开放或 API
+- md.warpzone.ms (Warpzone Münster) | DE · 开放或 API
+- md.darmstadt.ccc.de (CCC Darmstadt) | DE · 开放或 API
+- md.coredump.ch (Coredump Hackerspace) | DE · 开放或 API
+- pad.allmende.io (Allmende Pads) | DE · 开放或 API
+- pad.mittelab.org (Mittelab Trieste) | IT · 开放或 API
+- pad.unistra.fr (Université de Strasbourg) | FR · 开放或 API
+- etherpad.fsmpi.rwth-aachen.de (RWTH Aachen FSMPI) | DE · 开放或 API
+- pad.crans.org (Crans ENS Paris-Saclay) | FR · 开放或 API
+- etherpad.asta.rwth-aachen.de (RWTH Aachen AStA) | DE · 开放或 API
+- pad.attraktor.org (Attraktor Hamburg) | DE · 开放或 API
+- pad.fablab-nuernberg.de (FabLab Nürnberg) | DE · 开放或 API
+- pad.k-space.ee (k-space.ee Tallinn) | EN · 开放或 API
+- pad.bitlair.nl (Bitlair Amersfoort) | NL · 开放或 API
+- pad.techinc.nl (TechInc Amsterdam) | NL · 开放或 API
+- pad.fixme.ch (Fixme Hackerspace) | FR · 开放或 API
+- pad.toolbox-bodensee.de (Toolbox Bodensee e.V.) | DE · 开放或 API
+- pad.in-berlin.de (IN-Berlin e.V.) | DE · 开放或 API
+- pad.kbu.freifunk.net (Freifunk KBU) | DE · 开放或 API
+- pad.un-hack-bar.de (UN-Hack-Bar) | DE · 开放或 API
+- pad.hacksaar.de (HackSaar) | DE · 开放或 API
+- pad.freeshell.de | DE · 开放或 API
+- pad.milkywan.fr (MilkyPad) | FR · 开放或 API
+- pads.aliens-lyon.fr (AliENS ENS Lyon) | FR · 开放或 API
+- pad.asta.uni-luebeck.de | DE · 开放或 API
+- pad.kmz-tbb.de | DE · 开放或 API
+- pad.adminforge.de | DE · 开放或 API
+- pad.ubports.com | EN · 开放或 API
+- etherpad.opendev.org | EN · 开放或 API
+- pad.fachschaften.org | DE · 开放或 API
+- etherpad.opensuse.org | EN · 开放或 API
+- pad.freifunk-stuttgart.de | DE · 开放或 API
+- pad.sindominio.net | ES · 开放或 API
+- etherpad.pp-international.net | EN · 开放或 API
+- pad.piratenpartei.at | DE · 开放或 API
+- pad.puscii.nl | NL · 开放或 API
+- pad.parinux.org | FR · 开放或 API
+- pad.coagul.org | FR · 开放或 API
+- pad.libre-service.eu | FR · 开放或 API
+- pad.tetalab.org | FR · 开放或 API
+- pad.stratum0.org | DE · 开放或 API
+- pad.kaz.bzh | FR · 开放或 API
+- pad.picasoft.net | FR · 开放或 API
+- pad.infini.fr | FR · 开放或 API
+- pad.sans-nuage.fr | FR · 开放或 API
+- pad.lqdn.fr | FR · 开放或 API
+- pad.colibris-outilslibres.org | FR · 开放或 API
+- pad.gresille.org | FR · 开放或 API
+- pad.tetaneutral.net | FR · 开放或 API
+- annuel.framapad.org | FR · 开放或 API
+- pad.chapril.org | FR · 开放或 API
+- board.net | EN · 开放或 API
+- pad.disroot.org | EN · 开放或 API
+- pad.systemli.org | EN · 开放或 API
+- etherpad.wikimedia.org | EN · 开放或 API
+- pad.riseup.net | EN · 开放或 API
+
+## 顶级开发者生态
+- mongoplayground.net (Mongo Playground) | EN · 开放或 API
+- sagecell.sagemath.org (SageMathCell) | EN · 开放或 API
+- play.sqlc.dev (sqlc Playground) | EN · 开放或 API
+- play.kotlinlang.org (Kotlin Playground) | EN · 开放或 API
+- try.jsoup.org (jsoup Tryout) | EN · 开放或 API
+- db-fiddle.com (DB Fiddle) | EN · 开放或 API
+- try.haxe.org (Try Haxe) | EN · 开放或 API
+- cppinsights.io (C++ Insights) | EN · 开放或 API
+- play.jqlang.org (jq Playground) | EN · 开放或 API
+- sqlize.online (SQLize Online) | EN · 开放或 API
+- ellie-app.com (Ellie Elm Playground) | EN · 开放或 API
+- fiddle.skia.org (Skia Fiddle) | EN · 开放或 API
+- fiddle.clickhouse.com (ClickHouse Fiddle) | EN · 开放或 API
+- play.tailwindcss.com (Tailwind Play) | EN · 开放或 API
+- play.haskell.org (Haskell Playground) | EN · 开放或 API
+- coliru.stacked-crooked.com (Coliru C++ Sandbox) | EN · 开放或 API
+- carc.in (Carcin Sandbox) | EN · 开放或 API
+- wandbox.org (Wandbox) | EN · 开放或 API
+- godbolt.org (Compiler Explorer) | EN · 开放或 API
+- play.rust-lang.org (Rust Playground) | EN · 开放或 API
+- go.dev/play (Go Playground) | EN · 开放或 API
+- Overclock3D (OC3D 英国硬件论坛) | EN · 编目储备
+- Level1Techs Forums (欧美Linux与硬件) | EN · 编目储备
+- Hardware Canucks (加拿大顶级硬件) | EN · 编目储备
+- PyAlgoTrade Community | EN · 编目储备
+- Lean Engine Community | EN · 编目储备
+- Zipline Quant Community | EN · 编目储备
+- Backtrader Community | EN · 编目储备
+- CCXT Algorithmic Library | EN · 编目储备
+- TradingView Indicators & Scripts | EN · 编目储备
+- MQL4 Trading Community | EN · 编目储备
+- MQL5 Algorithmic Community | EN · 编目储备
+- QuantNet Community | EN · 编目储备
+- QuantStart Community | EN · 编目储备
+- QuantConnect Community | EN · 编目储备
+- ModDB | EN · 编目储备
+- IndieDB | EN · 编目储备
+- WebGPU Community | EN · 编目储备
+- OpenXR Community | EN · 编目储备
+- Inkscape Forum | EN · 编目储备
+- Krita Artists Community | EN · 编目储备
+- Blender Development Forum | EN · 编目储备
+- Cesium Community | EN · 编目储备
+- Three.js Discourse | EN · 编目储备
+- Babylon.js Community | EN · 编目储备
+- MonoGame Community | EN · 编目储备
+- Bevy Engine Community | EN · 编目储备
+- Defold Community Forum | EN · 编目储备
+- SDL Development Community | EN · 编目储备
+- Raylib Community | EN · 编目储备
+- Ogre3D Forums | EN · 编目储备
+- CryEngine Community | EN · 编目储备
+- GameDev.net | EN · 编目储备
+- OpenCV Developer Community | EN · 编目储备
+- Khronos Group Forums | EN · 编目储备
+- Godot Engine Community | EN · 编目储备
+- Unity Discussions | EN · 编目储备
+- Unreal Engine Developer Community | EN · 编目储备
+- SerenityOS Community | EN · 编目储备
+- Haiku OS Community | EN · 编目储备
+- OpenIndiana Community | EN · 编目储备
+- Illumos Community | EN · 编目储备
+- NetBSD Community | EN · 编目储备
+- OpenBSD Mail Lists | EN · 编目储备
+- FreeBSD Forums | EN · 编目储备
+- GNU Guix Community | EN · 编目储备
+- NixOS Discourse | EN · 编目储备
+- Alpine Linux Community | EN · 编目储备
+- Fedora Discussions | EN · 编目储备
+- Gentoo Linux Forums | EN · 编目储备
+- Arch Linux Forums | EN · 编目储备
+- Debian Developer Lists | EN · 编目储备
+- KDE Community | EN · 编目储备
+- GNOME Community | EN · 编目储备
+- Eclipse Foundation | EN · 编目储备
+- OpenSSF (开源安全基金会) | EN · 编目储备
+- IETF Datatracker & RFCs | EN · 编目储备
+- W3C Community Groups | EN · 编目储备
+- Cloud Native Computing Foundation (CNCF) | EN · 编目储备
+- Linux Foundation (LF) | EN · 编目储备
+- Apache Software Foundation (ASF) | EN · 编目储备
+- ArtStation Case Studies | EN · 编目储备
+- GitHub Manifest Commits Stream | EN · 已验证账号
+- GitHub Silicon Commits Stream | EN · 已验证账号
+- GitHub Silicon Blame Tracker | EN · 已验证账号
+- Surge.sh Andromeda Node | EN · 已验证账号
+- Surge.sh Orion Node | EN · 已验证账号
+- Surge.sh Supernova Node | EN · 已验证账号
+- Surge.sh Quasar Node | EN · 已验证账号
+- Surge.sh Pulsar Node | EN · 已验证账号
+- GitHub Blame Manifest | EN · 已验证账号
+- GitHub Commits Stream | EN · 已验证账号
+- GitHub Compare View | EN · 已验证账号
+- GitHub Dependencies Graph | EN · 已验证账号
+- GitHub Actions CI/CD | EN · 已验证账号
+- Surge.sh Valhalla Node | EN · 已验证账号
+- Surge.sh Titan Node | EN · 已验证账号
+- Surge.sh Polaris Node | EN · 已验证账号
+- Surge.sh Nebula Node | EN · 已验证账号
+- Surge.sh Solaris Node | EN · 已验证账号
+- GitHub Silicon View | EN · 已验证账号
+- GitHub Manifest View | EN · 已验证账号
+- GitHub Tree Explorer | EN · 已验证账号
+- GitHub Releases Portal | EN · 已验证账号
+- GitHub Commits Atom Feed | EN · 已验证账号
+- GitHub Tags Atom Feed | EN · 已验证账号
+- GitHub File Commits | EN · 已验证账号
+- GitHub Blame Tracker | EN · 已验证账号
+- GitHub Blob Renderer | EN · 已验证账号
+- Surge.sh Elysium Node | EN · 已验证账号
+- Surge.sh Chronos Node | EN · 已验证账号
+- Surge.sh Singularity Node | EN · 已验证账号
+- Surge.sh Vector Node | EN · 已验证账号
+- Surge.sh Zenith Node | EN · 已验证账号
+- GitHub Branches Portal | EN · 已验证账号
+- GitHub Milestones | EN · 已验证账号
+- GitHub Labels Taxonomy | EN · 已验证账号
+- GitHub Issues Portal | EN · 已验证账号
+- GitHub Pulls Portal | EN · 已验证账号
+- GitHub Activity Stream | EN · 已验证账号
+- GitHub Network Members | EN · 已验证账号
+- Psyverse Planetary Registry | EN · 已验证账号
+- TabNews (Brasil) | PT · 编目储备
+- Psyverse Sovereign Hub | EN · 已验证账号
+- Surge.sh Matrix Node | EN · 已验证账号
+- Raw GitHub Gist (CDN 镜像) | EN · 开放或 API
+- GitHub Branch & Tree (Git 原生分支) | EN · 已验证账号
+- YunoHost Paste (paste.yunohost.org) | EN · 开放或 API
+- Wastebin (wastebin.fly.dev) | EN · 开放或 API
+- Kodi Paste (paste.kodi.tv) | EN · 开放或 API
+- MicroBin (paste.tchncs.de) | EN · 开放或 API
+- Daily.dev Squads | EN · 编目储备
+- Stack Overflow Discussions | EN · 编目储备
+- Hashnode Teams | EN · 编目储备
+- Dev.to (Forem) | EN · 编目储备
+- Readme.io | EN · 编目储备
+- GitBook | EN · 编目储备
+- BleepingComputer | EN · 编目储备
+- XDA Developers | EN · 编目储备
+- SitePoint Community | EN · 编目储备
+- CodeProject | EN · 编目储备
+- FreeCodeCamp Community | EN · 编目储备
+- Kaggle Discussions | EN · 编目储备
+- Hugging Face Hub | EN · 编目储备
+- DZone | EN · 编目储备
+- Slashdot | EN · 编目储备
+- Lobste.rs | EN · 编目储备
+- GitHub PR Reviews | EN · 已验证账号
+- GitHub Issue Comments | EN · 已验证账号
+- GitHub Release Assets | EN · 已验证账号
+- GitHub Pages 独立站 | EN · 已验证账号
+- GitHub Pull Requests | EN · 已验证账号
+- GitHub Issues | EN · 已验证账号
+- GitHub Releases | EN · 已验证账号
+- Netlify Drop | EN · 已验证账号
+- Product Hunt | EN · 已验证账号
+- GitHub Discussions | EN · 已验证账号
+- CodePen | EN · 已验证账号
+- Read the Docs | EN · 已验证账号
+- Vercel | EN · 开放或 API
+- surge.sh | EN · 已验证账号
+- GitHub Pages | EN · 已验证账号
+- GitHub Gist | EN · 已验证账号
+- velog.io | EN · 已验证账号
+- Zenn | EN · 已验证账号
+- Qiita | EN · 已验证账号
+- CSDN | ZH · 已验证账号
+- Viblo | EN · 已验证账号
+- dev.to | EN · 已验证账号
+
+## 东亚本土高流量
+- 今日头条 (头条号「戈文波」) | ZH · 已验证账号
+- LIHKG 连登 (数码与硬件台) | ZH · 编目储备
+- 香港高登讨论区 (HKGolden 电脑台) | ZH · 编目储备
+- 香港讨论区 (Discuss.com.hk 电脑版) | ZH · 编目储备
+- 伊莉讨论区 (EyNY 港台老牌) | ZH · 编目储备
+- 极客工坊创客论坛 | ZH · 编目储备
+- 极客范 (GeekFan) | ZH · 编目储备
+- 硬创邦硬件创客社区 | ZH · 编目储备
+- 21ic 中国电子网技术论坛 | ZH · 编目储备
+- 电子发烧友论坛 (Elecfans) | ZH · 编目储备
+- 博客园 (CNBlogs) | ZH · 编目储备
+- 开源中国 (OSCHINA) | ZH · 编目储备
+- 思否 (SegmentFault) | ZH · 编目储备
+- 稀土掘金技术社区 | ZH · 编目储备
+- 极客时间技术社区 | ZH · 编目储备
+- OpenHarmony 开源鸿蒙社区 | ZH · 编目储备
+- RT-Thread 嵌入式开源社区 | ZH · 编目储备
+- OpenAnolis 龙蜥操作系统社区 | ZH · 编目储备
+- openEuler 欧拉开源社区 | ZH · 编目储备
+- 优麒麟社区 (Ubuntu Kylin) | ZH · 编目储备
+- 深度科技论坛 (Deepin Linux) | ZH · 编目储备
+- 威锋网 (Feng.com 苹果极客) | ZH · 编目储备
+- 精易论坛 (125.la 自动化开发) | ZH · 编目储备
+- 吾爱破解 (52Pojie 逆向脱壳) | ZH · 编目储备
+- 少数派 (SSPAI 高效工作流) | ZH · 编目储备
+- 充电头网 (Chongdiantou) | ZH · 编目储备
+- 酷安 (Coolapk 极客玩机) | ZH · 编目储备
+- 远景论坛 (PCBeta) | ZH · 编目储备
+- 恩山无线论坛 (Right.com.cn) | ZH · 编目储备
+- Chiphell (超频与工业设计) | ZH · 编目储备
+- GitHub Multilingual KO | KO · 已验证账号
+- GitHub Multilingual JA | JA · 已验证账号
+- Pantip | TH · 编目储备
+- Kaskus | ID · 编目储备
+- LowYat.net | EN · 编目储备
+- 巴哈姆特 Bahamut | ZH · 编目储备
+- Mobile01 | ZH · 编目储备
+- Dcard | ZH · 编目储备
+- PTT 批踢踢实业坊 | ZH · 编目储备
+- DC Inside | KO · 编目储备
+- Naver Blog | KO · 编目储备
+- Brunch Story | KO · 编目储备
+- Velog 技术博客 | KO · 编目储备
+- Yahoo! 知恵袋 | JA · 编目储备
+- note.com 创作池 | JA · 编目储备
+- Hatena Bookmark | JA · 编目储备
+- Zenn 开发者社区 | JA · 编目储备
+- Qiita 专栏 | JA · 编目储备
+
+## 欧洲与西语社区
+- Igor's Lab (德国硬件超频实验室) | DE · 编目储备
+- Tom's Hardware Italia | IT · 编目储备
+- Tom's Hardware France | FR · 编目储备
+- Genbeta (西语开源与开发生态) | ES · 编目储备
+- Xataka (西语世界第一科技门户) | ES · 编目储备
+- 01net (法国第一软件科技门户) | FR · 编目储备
+- Clubic (法国权威数码科技社区) | FR · 编目储备
+- Overclockers.ru (俄罗斯超频论坛) | RU · 编目储备
+- PurePC.pl (波兰顶尖硬件) | PL · 编目储备
+- 4PDA (东欧/俄语区固件论坛) | RU · 编目储备
+- Diskusjon.no (挪威第一论坛) | EN · 编目储备
+- GitHub Multilingual NL | NL · 已验证账号
+- GitHub Multilingual RU | RU · 已验证账号
+- GitHub Multilingual ES | ES · 已验证账号
+- GitHub Multilingual DE | DE · 已验证账号
+- GitHub Multilingual FR | FR · 已验证账号
+- Hardwareluxx | DE · 编目储备
+- SweClockers | EN · 编目储备
+- Tweakers.net | NL · 编目储备
+- Jeuxvideo.com Forums | FR · 编目储备
+- Golem.de | DE · 编目储备
+- Heise Online / Telepolis | DE · 编目储备
+- Wykop.pl | EN · 编目储备
+- Taringa! | ES · 编目储备
+- ForoCoches | ES · 编目储备
+- Menéame | ES · 编目储备
+- Pikabu | RU · 编目储备
+- Habr | RU · 编目储备
+
+## 全球社交与论坛
+- GeekTime (以色列硬核科技创投) | HE · 编目储备
+- Bogleheads Investment Community | EN · 编目储备
+- StockTwits | EN · 编目储备
+- Trade2Win | EN · 编目储备
+- Futures.io (原 Big Mike) | EN · 编目储备
+- Elite Trader | EN · 编目储备
+- MacRumors Forums | EN · 编目储备
+- Linus Tech Tips Forum | EN · 编目储备
+- Reddit | EN · 已验证账号
+- Quora | EN · 已验证账号
+- DeviantArt | EN · 已验证账号
+- Hacker News | EN · 已验证账号
+- Plurk | EN · 已验证账号
+- 知乎 (笑天笑) | ZH · 已验证账号
+- Twitter / X | EN · 已验证账号
+
+## AI与产品首发
+- Lemon Squeezy | EN · 编目储备
+- Itch.io Community | EN · 编目储备
+- Indie Hackers Community | EN · 编目储备
+- There is An AI For That | EN · 编目储备
+- MicroLaunch | EN · 编目储备
+- LaunchingNext | EN · 编目储备
+- Uneed.best | EN · 编目储备
+- BetaList | EN · 编目储备
+- SaaSHub | EN · 编目储备
+- AlternativeTo | EN · 编目储备
+- Futurepedia | EN · 编目储备
+- Toolify.ai | EN · 编目储备
+- Product Hunt (Launch) | EN · 编目储备
+
+## 认知科学与前沿研究
+- Wilmott Quantitative Forums | EN · 编目储备
+- OpenReview Discussions | EN · 编目储备
+- Papers with Code | EN · 编目储备
+- PhilPapers | EN · 编目储备
+- Academia.edu | EN · 编目储备
+- ResearchGate | EN · 编目储备
+- Effective Altruism Forum | EN · 编目储备
+- Alignment Forum | EN · 编目储备
+
+## 云原生与边缘计算
+- Surge.sh Genesis Node | EN · 已验证账号
+- Surge.sh Hyperion Node | EN · 已验证账号
+- Surge.sh Aurora Node | EN · 已验证账号
+- Surge.sh Sentinel Node | EN · 已验证账号
+- Surge.sh Vortex Node | EN · 已验证账号
+- Surge.sh Prism Node | EN · 已验证账号
+- Surge.sh Synapse Node | EN · 已验证账号
+- Surge.sh Quantum Node | EN · 已验证账号
+- Surge.sh Radar Node | EN · 已验证账号
+- Surge.sh Orbit Node | EN · 已验证账号
+- Surge.sh Pulse Node | EN · 已验证账号
+- Surge.sh Core Node | EN · 已验证账号
+- Surge.sh Archive Node | EN · 已验证账号
+- Surge.sh Beacon Node | EN · 已验证账号
+- Surge.sh Nexus Node | EN · 已验证账号
+- Surge.sh Sovereign Node | EN · 已验证账号
+- Surge.sh Chronicle Node | EN · 已验证账号
+- Surge.sh Gateway Node | EN · 已验证账号
+- Surge.sh Relay Node | EN · 已验证账号
+
+## 代码与版本托管
+- GitHub Code Frequency Insights | EN · 已验证账号
+- GitHub Contributors Insights & Graph | EN · 已验证账号
+- GitHub Announcements Category Forum | EN · 已验证账号
+- GitHub Discussions Main Community Portal | EN · 已验证账号
+- GitHub Security Policy Spec | EN · 已验证账号
+- GitHub Security Advisory & Policy Hub | EN · 已验证账号
+- GitHub Commit Activity Graph Matrix | EN · 已验证账号
+- GitHub Repository Pulse Timeline | EN · 已验证账号
+- GitHub Latest Release Permanent Landing | EN · 已验证账号
+- GitHub Releases Global Directory | EN · 已验证账号
+- Cloudflare jsDelivr Edge Accelerator | EN · 开放或 API
+- GCore jsDelivr Edge Accelerator | EN · 开放或 API
+- Fastly jsDelivr Edge Accelerator | EN · 开放或 API
+- GitHub Tag Commits History View | EN · 已验证账号
+- GitHub Branch Comparison & Diff View | EN · 已验证账号
+- GitHub Branches Activity Tracker View | EN · 已验证账号
+- GitHub Tags Release Registry View | EN · 已验证账号
+- GitHub Main Tree Snapshot | EN · 已验证账号
+- jsDelivr Release Tag CDN Mirror | EN · 开放或 API
+- Raw GitHub Release Tag Spec | EN · 开放或 API
+- Raw GitHub Gist Plaintext | EN · 开放或 API
+- GitHub Release Archive Zipball | EN · 开放或 API
+- GitHub Release Archive Tarball | EN · 开放或 API
+- GitHub PR Git Patch | EN · 开放或 API
+- GitHub PR Git Diff | EN · 开放或 API
+- GitHub PR Files Changed | EN · 已验证账号
+- GitHub PR Commits View | EN · 已验证账号
+- jsDelivr Main Branch CDN | EN · 开放或 API
+- Raw GitHub Main Branch File | EN · 开放或 API
+- GitHub Commits Atom Feed | EN · 开放或 API
+- GitHub Releases Atom Feed | EN · 开放或 API
+- GitHub Commit Diff | EN · 开放或 API
+- GitHub Gist Comment | EN · 已验证账号
+- GitHub Discussion Comment | EN · 已验证账号
+- jsDelivr Commit CDN | EN · 开放或 API
+- Raw GitHub Commit Snapshot | EN · 开放或 API
+- GitHub Commit Tree Snapshot | EN · 已验证账号
+- GitHub Commit Git Patch | EN · 开放或 API
+- GitHub Commit Web View | EN · 已验证账号
+- GitHub Gist Revisions History | EN · 已验证账号
+- GitHub Release Zipball CDN | EN · 开放或 API
+- GitHub Issue Comment | EN · 已验证账号
+
+## 开发工具与通讯
+- Armbian Paste (paste.armbian.com) | EN · 开放或 API
+- Uguu.se File & Code Drop | EN · 开放或 API
+
+## 开源协同
+- jsDelivr Branch CDN | EN · 开放或 API
+- Raw GitHub Branch File | EN · 开放或 API
+- GitHub PR Review Comment | SW · 已验证账号
+- GitHub Pull Request #18 | HE · 已验证账号
+- GitHub Discussions #17 | IT · 已验证账号
+- GitHub Issue #16 | PL · 已验证账号
+- GitHub Release Asset CDN (Tarball) | HI · 开放或 API
+- GitHub Commits Web | BN · 已验证账号
+- GitHub Tags Tree (v1.7.0) | TR · 已验证账号
+- GitHub Release v1.7.0 | VI · 已验证账号
+
+## 开源协同与自治网络
+- pad.okfn.de (OKFN 德国开放知识 Etherpad) | DE · 开放或 API

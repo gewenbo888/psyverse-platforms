@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://platforms.psyverse.fun/sitemap.xml
