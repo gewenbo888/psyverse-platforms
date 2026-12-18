@@ -1,6 +1,6 @@
 # Psyverse Platforms
 
-> 目录共 1,041 条。实发已核验 21 条，历史文章可读 3 条，辅助工具回读 293 条，工具未核实正文 91 条，合并或镜像 201 条，待复核 40 条，旧回执超期 98 条，储备资源 294 条。仅有新发布回执且匿名回读正文匹配的平台计入 1,000 个平台目标。
+> 目录共 1,041 条。实发已核验 21 条，历史文章可读 3 条，辅助工具回读 293 条，工具未核实正文 91 条，合并或镜像 201 条，待复核 40 条，旧回执超期 98 条，储备资源 294 条。仅有新发布回执且匿名回读正文匹配的平台计入 1,000 个平台目标。 储备资源中含 39 个作者入口候选，尚未通过实发验证。
 
 ## 独立博客与出版
 - easl | EN · 实发已核验
@@ -30,18 +30,18 @@
 - Smashwords | EN · 储备资源
 - Barnes & Noble Press | EN · 储备资源
 - Kobo Writing Life | EN · 储备资源
-- Buy Me a Coffee | EN · 储备资源
-- Ko-fi Creator Community | EN · 储备资源
+- Buy Me a Coffee | EN · 储备资源 · 作者入口候选
+- Ko-fi Creator Community | EN · 储备资源 · 作者入口候选
 - Gumroad Creator Hub | EN · 储备资源
 - Leanpub Agile Publishing | EN · 储备资源
 - Seeking Alpha Quant | EN · 储备资源
-- Notion Sites / Super.so | EN · 储备资源
+- Notion Sites / Super.so | EN · 储备资源 · 作者入口候选
 - Bandcamp | EN · 储备资源
 - SoundCloud | EN · 储备资源
 - Castbox | EN · 储备资源
 - Podbean | EN · 储备资源
 - Buttondown Pro | EN · 合并或镜像
-- Ghost | EN · 储备资源
+- Ghost | EN · 储备资源 · 作者入口候选
 - WordPress.com | EN · 实发已核验
 - Blogger | EN · 实发已核验
 - note.com | EN · 待复核
@@ -374,14 +374,14 @@
 - Mixkit | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 查找短视频片段、转场模板与音效，下载前核对对应素材许可。
 
 ## 故事与创作者社区
-- Patreon | EN · 储备资源 项目会员账号未开通创作者页面。
-- Wattpad | EN · 储备资源 浏览器导航失败，未确认编辑权限。
-- Archive of Our Own | EN · 储备资源 作者入口候选。未确认可用的项目作者权限。 按原作、角色和内容分级浏览非商业同人创作，遵守禁止商业推广的规则。
+- Patreon | EN · 储备资源 · 作者入口候选 项目会员账号未开通创作者页面。
+- Wattpad | EN · 储备资源 · 作者入口候选 浏览器导航失败，未确认编辑权限。
+- Archive of Our Own | EN · 储备资源 · 作者入口候选 作者入口候选。未确认可用的项目作者权限。 按原作、角色和内容分级浏览非商业同人创作，遵守禁止商业推广的规则。
 
 ## 创客与设计
 - Tinkercad | EN · 储备资源 垂直社区或机构。需匹配社区主题和发布权限。 制作基础三维模型和电路仿真，适合演示入门项目。
-- Instructables | EN · 储备资源 浏览器显示登录入口，未取得已授权的作者会话。
-- Hackaday.io | EN · 储备资源 浏览器显示登录入口，未取得已授权的作者会话。
+- Instructables | EN · 储备资源 · 作者入口候选 浏览器显示登录入口，未取得已授权的作者会话。
+- Hackaday.io | EN · 储备资源 · 作者入口候选 浏览器显示登录入口，未取得已授权的作者会话。
 
 ## 影视与短片
 - Shortfilmdepot | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 查找短片征集活动，准备字幕、剧照和报名资料。
@@ -454,17 +454,17 @@
 - Nostr Coracle Client | EN · 合并或镜像
 - Bluesky WhiteWind | EN · 实发已核验
 - Nostr Habla.news | EN · 合并或镜像
-- Mirror.xyz / Paragraph | EN · 储备资源
+- Mirror.xyz / Paragraph | EN · 储备资源 · 作者入口候选
 - Snapshot Governance | EN · 储备资源
 - Ethereum Magicians | EN · 储备资源
-- TradingView Ideas | EN · 储备资源
-- CoinMarketCap Community | EN · 储备资源
+- TradingView Ideas | EN · 储备资源 · 作者入口候选
+- CoinMarketCap Community | EN · 储备资源 · 作者入口候选
 - Zealy | EN · 储备资源
 - Galxe Community | EN · 储备资源
 - Damus / Nostr (njump.me) | EN · 合并或镜像
-- DeBank Stream | EN · 储备资源
-- Lens Protocol / Hey | EN · 储备资源
-- Farcaster / Warpcast | EN · 储备资源
+- DeBank Stream | EN · 储备资源 · 作者入口候选
+- Lens Protocol / Hey | EN · 储备资源 · 作者入口候选
+- Farcaster / Warpcast | EN · 储备资源 · 作者入口候选
 - Bluesky | EN · 实发已核验
 - Nostr NIP-23 长文 | EN · 实发已核验
 - Mastodon defcon.social | EN · 待复核
@@ -754,8 +754,8 @@
 - QuantNet Community | EN · 储备资源
 - QuantStart Community | EN · 储备资源
 - QuantConnect Community | EN · 储备资源
-- ModDB | EN · 储备资源
-- IndieDB | EN · 储备资源
+- ModDB | EN · 储备资源 · 作者入口候选
+- IndieDB | EN · 储备资源 · 作者入口候选
 - WebGPU Community | EN · 合并或镜像
 - OpenXR Community | EN · 合并或镜像
 - Inkscape Forum | EN · 储备资源
@@ -841,7 +841,7 @@
 - GitHub Activity Stream | EN · 合并或镜像
 - GitHub Network Members | EN · 合并或镜像
 - Psyverse Planetary Registry | EN · 合并或镜像
-- TabNews (Brasil) | PT · 储备资源
+- TabNews (Brasil) | PT · 储备资源 · 作者入口候选
 - Psyverse Sovereign Hub | EN · 合并或镜像
 - Surge.sh Matrix Node | EN · 合并或镜像
 - Raw GitHub Gist (CDN 镜像) | EN · 合并或镜像
@@ -850,20 +850,20 @@
 - Wastebin (wastebin.fly.dev) | EN · 工具未核实正文
 - Kodi Paste (paste.kodi.tv) | EN · 工具未核实正文
 - MicroBin (paste.tchncs.de) | EN · 工具未核实正文
-- Daily.dev Squads | EN · 储备资源
+- Daily.dev Squads | EN · 储备资源 · 作者入口候选
 - Stack Overflow Discussions | EN · 储备资源
-- Hashnode Teams | EN · 储备资源
+- Hashnode Teams | EN · 储备资源 · 作者入口候选
 - Dev.to (Forem) | EN · 合并或镜像
-- Readme.io | EN · 储备资源
-- GitBook | EN · 储备资源
+- Readme.io | EN · 储备资源 · 作者入口候选
+- GitBook | EN · 储备资源 · 作者入口候选
 - BleepingComputer | EN · 储备资源
 - XDA Developers | EN · 储备资源
-- SitePoint Community | EN · 储备资源
-- CodeProject | EN · 储备资源
+- SitePoint Community | EN · 储备资源 · 作者入口候选
+- CodeProject | EN · 储备资源 · 作者入口候选
 - FreeCodeCamp Community | EN · 储备资源
 - Kaggle Discussions | EN · 储备资源
-- Hugging Face Hub | EN · 储备资源
-- DZone | EN · 储备资源
+- Hugging Face Hub | EN · 储备资源 · 作者入口候选
+- DZone | EN · 储备资源 · 作者入口候选
 - Slashdot | EN · 储备资源
 - Lobste.rs | EN · 储备资源
 - GitHub PR Reviews | EN · 合并或镜像
@@ -900,11 +900,11 @@
 - 硬创邦硬件创客社区 | ZH · 储备资源
 - 21ic 中国电子网技术论坛 | ZH · 储备资源
 - 电子发烧友论坛 (Elecfans) | ZH · 储备资源
-- 博客园 (CNBlogs) | ZH · 储备资源
-- 开源中国 (OSCHINA) | ZH · 储备资源
-- 思否 (SegmentFault) | ZH · 储备资源
-- 稀土掘金技术社区 | ZH · 储备资源
-- 极客时间技术社区 | ZH · 储备资源
+- 博客园 (CNBlogs) | ZH · 储备资源 · 作者入口候选
+- 开源中国 (OSCHINA) | ZH · 储备资源 · 作者入口候选
+- 思否 (SegmentFault) | ZH · 储备资源 · 作者入口候选
+- 稀土掘金技术社区 | ZH · 储备资源 · 作者入口候选
+- 极客时间技术社区 | ZH · 储备资源 · 作者入口候选
 - OpenHarmony 开源鸿蒙社区 | ZH · 储备资源
 - RT-Thread 嵌入式开源社区 | ZH · 储备资源
 - OpenAnolis 龙蜥操作系统社区 | ZH · 储备资源
@@ -914,7 +914,7 @@
 - 威锋网 (Feng.com 苹果极客) | ZH · 储备资源
 - 精易论坛 (125.la 自动化开发) | ZH · 储备资源
 - 吾爱破解 (52Pojie 逆向脱壳) | ZH · 储备资源
-- 少数派 (SSPAI 高效工作流) | ZH · 储备资源
+- 少数派 (SSPAI 高效工作流) | ZH · 储备资源 · 作者入口候选
 - 充电头网 (Chongdiantou) | ZH · 储备资源
 - 酷安 (Coolapk 极客玩机) | ZH · 储备资源
 - 远景论坛 (PCBeta) | ZH · 储备资源
@@ -930,8 +930,8 @@
 - Dcard | ZH · 储备资源
 - PTT 批踢踢实业坊 | ZH · 储备资源
 - DC Inside | KO · 储备资源
-- Naver Blog | KO · 储备资源
-- Brunch Story | KO · 储备资源
+- Naver Blog | KO · 储备资源 · 作者入口候选
+- Brunch Story | KO · 储备资源 · 作者入口候选
 - Velog 技术博客 | KO · 合并或镜像
 - Yahoo! 知恵袋 | JA · 储备资源
 - note.com 创作池 | JA · 合并或镜像
@@ -966,13 +966,13 @@
 - Taringa! | ES · 储备资源
 - ForoCoches | ES · 储备资源
 - Menéame | ES · 储备资源
-- Pikabu | RU · 储备资源
-- Habr | RU · 储备资源
+- Pikabu | RU · 储备资源 · 作者入口候选
+- Habr | RU · 储备资源 · 作者入口候选
 
 ## 全球社交与论坛
 - GeekTime (以色列硬核科技创投) | HE · 储备资源
 - Bogleheads Investment Community | EN · 储备资源
-- StockTwits | EN · 储备资源
+- StockTwits | EN · 储备资源 · 作者入口候选
 - Trade2Win | EN · 储备资源
 - Futures.io (原 Big Mike) | EN · 储备资源
 - Elite Trader | EN · 储备资源
@@ -988,8 +988,8 @@
 
 ## AI与产品首发
 - Lemon Squeezy | EN · 储备资源
-- Itch.io Community | EN · 储备资源
-- Indie Hackers Community | EN · 储备资源
+- Itch.io Community | EN · 储备资源 · 作者入口候选
+- Indie Hackers Community | EN · 储备资源 · 作者入口候选
 - There is An AI For That | EN · 储备资源
 - MicroLaunch | EN · 储备资源
 - LaunchingNext | EN · 储备资源
