@@ -1,6 +1,6 @@
 # Psyverse Platforms
 
-> 目录共 1,075 条。实发已核验 55 条，历史文章可读 3 条，辅助工具回读 293 条，工具未核实正文 91 条，合并或镜像 201 条，待复核 40 条，旧回执超期 98 条，储备资源 294 条。仅有新发布回执且匿名回读正文匹配的平台计入 1,000 个平台目标。 储备资源中含 39 个作者入口候选，尚未通过实发验证。
+> 目录共 1,078 条。实发已核验 58 条，历史文章可读 3 条，辅助工具回读 293 条，工具未核实正文 91 条，合并或镜像 201 条，待复核 40 条，旧回执超期 98 条，储备资源 294 条。仅有新发布回执且匿名回读正文匹配的平台计入 1,000 个平台目标。 储备资源中含 39 个作者入口候选，尚未通过实发验证。
 
 ## 目录
 - [核验标准与回执](https://platforms.psyverse.fun/verification.html)
@@ -9,7 +9,7 @@
 - [完整文本目录](https://platforms.psyverse.fun/llms-full.txt)
 
 ## 分类
-- [独立博客与出版 (84)](https://platforms.psyverse.fun/directory.html#group-0)
+- [独立博客与出版 (87)](https://platforms.psyverse.fun/directory.html#group-0)
 - [极客代码与分发 (233)](https://platforms.psyverse.fun/directory.html#group-1)
 - [文化与文献 (8)](https://platforms.psyverse.fun/directory.html#group-2)
 - [音乐与声音 (17)](https://platforms.psyverse.fun/directory.html#group-3)
