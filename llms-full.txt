@@ -1,40 +1,20 @@
 # Psyverse Platforms
 
-> 全球内容分发平台与创作者社区目录。截至 2026-12-22 21:45，目录共 1,158 条，分为 28 类。其中 129 条有新发布回执，且未登录时读到的正文与发布内容一致。
+> 全球内容分发平台与创作者社区目录。截至 2026-12-23 01:13，目录共 1,161 条，分为 28 类。其中 132 条有新发布回执，且未登录时读到的正文与发布内容一致。
 
 按发布渠道计数。不同站点托管的协作工具可分别核验，同一入口的镜像不重复计数。实发是累计记录，投稿权限和链接有效期可能变化。
 
-实发已核验 129 条，历史文章可读 3 条，辅助工具回读 293 条，工具未核实正文 100 条，合并或镜像 201 条，待复核 42 条，旧回执超期 98 条，储备资源 292 条。储备中含 39 个作者入口候选，尚未通过实发验证。
+实发已核验 132 条，历史文章可读 3 条，辅助工具回读 293 条，工具未核实正文 100 条，合并或镜像 201 条，待复核 42 条，旧回执超期 98 条，储备资源 292 条。储备中含 39 个作者入口候选，尚未通过实发验证。
 
 ## 查询与核验
 - [核验标准与历史回执](https://platforms.psyverse.fun/verification.html)
 - [平台搜索与筛选](https://platforms.psyverse.fun/)
 
-## 全球社交与论坛
-
-共 16 条，实发已核验 0 条
-
-- [Mastodon · nrw.social（德国北威州）](https://platforms.psyverse.fun/directory.html#entry-1158) | DE · 待复核
-- [GeekTime (以色列硬核科技创投)](https://platforms.psyverse.fun/directory.html#entry-484) | HE · 储备资源
-- [Bogleheads Investment Community](https://platforms.psyverse.fun/directory.html#entry-435) | EN · 储备资源
-- [StockTwits](https://platforms.psyverse.fun/directory.html#entry-433) | EN · 储备资源 · 作者入口候选
-- [Trade2Win](https://platforms.psyverse.fun/directory.html#entry-420) | EN · 储备资源
-- [Futures.io (原 Big Mike)](https://platforms.psyverse.fun/directory.html#entry-419) | EN · 储备资源
-- [Elite Trader](https://platforms.psyverse.fun/directory.html#entry-418) | EN · 储备资源
-- [MacRumors Forums](https://platforms.psyverse.fun/directory.html#entry-122) | EN · 储备资源
-- [Linus Tech Tips Forum](https://platforms.psyverse.fun/directory.html#entry-121) | EN · 储备资源
-- [Reddit](https://platforms.psyverse.fun/directory.html#entry-58) | EN · 待复核
-- [Quora](https://platforms.psyverse.fun/directory.html#entry-48) | EN · 待复核
-- [DeviantArt](https://platforms.psyverse.fun/directory.html#entry-27) | EN · 待复核
-- [Hacker News](https://platforms.psyverse.fun/directory.html#entry-11) | EN · 待复核
-- [Plurk](https://platforms.psyverse.fun/directory.html#entry-7) | EN · 待复核
-- [知乎 (笑天笑)](https://platforms.psyverse.fun/directory.html#entry-4) | ZH · 待复核
-- [Twitter / X](https://platforms.psyverse.fun/directory.html#entry-2) | EN · 待复核
-
 ## 开源协同 Etherpad
 
-共 238 条，实发已核验 9 条
+共 239 条，实发已核验 10 条
 
+- [Etherpad · pad.o-e-r.de](https://platforms.psyverse.fun/directory.html#entry-1161) | DE · 实发已核验
 - [Etherpad · pad.indie.host](https://platforms.psyverse.fun/directory.html#entry-1157) | FR · 实发已核验
 - [Etherpad · pad.eigenlab.org](https://platforms.psyverse.fun/directory.html#entry-1156) | EN · 实发已核验
 - [Etherpad · pads.brainstore.com](https://platforms.psyverse.fun/directory.html#entry-1154) | EN · 实发已核验
@@ -274,65 +254,12 @@
 - [etherpad.wikimedia.org](https://platforms.psyverse.fun/directory.html#entry-67) | EN · 工具未核实正文
 - [pad.riseup.net](https://platforms.psyverse.fun/directory.html#entry-66) | EN · 工具未核实正文
 
-## 欧洲协作节点
-
-共 50 条，实发已核验 50 条
-
-- [CodiMD · codimd.pirati.cz（Czech Pirate Party）](https://platforms.psyverse.fun/directory.html#entry-1155) | EN · 实发已核验
-- [HedgeDoc · md.cccgoe.de（CCC Göttingen）](https://platforms.psyverse.fun/directory.html#entry-1148) | DE · 实发已核验
-- [CodiMD · pad.p2p.legal](https://platforms.psyverse.fun/directory.html#entry-1147) | EN · 实发已核验
-- [HedgeDoc · md.chaosdorf.de（混沌村黑客空间）](https://platforms.psyverse.fun/directory.html#entry-1145) | DE · 实发已核验
-- [Etherpad · etherpad.virginie-mournetas.ovh](https://platforms.psyverse.fun/directory.html#entry-1135) | FR · 实发已核验
-- [Etherpad · punk.hostim.name](https://platforms.psyverse.fun/directory.html#entry-1131) | EN · 实发已核验
-- [Etherpad · pad.yanapak.org](https://platforms.psyverse.fun/directory.html#entry-1130) | EN · 实发已核验
-- [Etherpad · pad.xpub.nl](https://platforms.psyverse.fun/directory.html#entry-1129) | NL · 实发已核验
-- [Etherpad · pad.sysdream.com](https://platforms.psyverse.fun/directory.html#entry-1128) | EN · 实发已核验
-- [Etherpad · pad.snailbox.de](https://platforms.psyverse.fun/directory.html#entry-1127) | DE · 实发已核验
-- [Etherpad · pad.portal.fzs.de](https://platforms.psyverse.fun/directory.html#entry-1126) | DE · 实发已核验
-- [Etherpad · pad.snowdrift.coop](https://platforms.psyverse.fun/directory.html#entry-1125) | EN · 实发已核验
-- [Etherpad · pad.pirateparty.org.au](https://platforms.psyverse.fun/directory.html#entry-1124) | EN · 实发已核验
-- [Etherpad · pad.schule-bw.de](https://platforms.psyverse.fun/directory.html#entry-1123) | DE · 实发已核验
-- [Etherpad · pad.numericloud.eu](https://platforms.psyverse.fun/directory.html#entry-1122) | EN · 实发已核验
-- [Etherpad · pad.odoo.com](https://platforms.psyverse.fun/directory.html#entry-1121) | EN · 实发已核验
-- [Etherpad · pad.netzguerilla.net](https://platforms.psyverse.fun/directory.html#entry-1120) | EN · 实发已核验
-- [Etherpad · pad.hannes-exner.solutions](https://platforms.psyverse.fun/directory.html#entry-1119) | EN · 实发已核验
-- [Etherpad · pad.ker-redon.fr](https://platforms.psyverse.fun/directory.html#entry-1118) | FR · 实发已核验
-- [Etherpad · pad.maydayrooms.org](https://platforms.psyverse.fun/directory.html#entry-1117) | EN · 实发已核验
-- [Etherpad · pad.dsble.de](https://platforms.psyverse.fun/directory.html#entry-1116) | DE · 实发已核验
-- [Etherpad · pad.it-projects.info](https://platforms.psyverse.fun/directory.html#entry-1115) | EN · 实发已核验
-- [Etherpad · pad.entropy.fi](https://platforms.psyverse.fun/directory.html#entry-1114) | EN · 实发已核验
-- [Etherpad · pad.asta.ostfalia.de](https://platforms.psyverse.fun/directory.html#entry-1113) | DE · 实发已核验
-- [Etherpad · pad.dfjc.ch](https://platforms.psyverse.fun/directory.html#entry-1112) | DE · 实发已核验
-- [Etherpad · pad.defvd.ch](https://platforms.psyverse.fun/directory.html#entry-1111) | DE · 实发已核验
-- [Etherpad · pad-em.inweb.de](https://platforms.psyverse.fun/directory.html#entry-1110) | DE · 实发已核验
-- [Etherpad · pad.arts.ac.uk](https://platforms.psyverse.fun/directory.html#entry-1109) | EN · 实发已核验
-- [Etherpad · pad-public.etsi.org](https://platforms.psyverse.fun/directory.html#entry-1108) | EN · 实发已核验
-- [Etherpad · pad.aktivistisch.de](https://platforms.psyverse.fun/directory.html#entry-1107) | DE · 实发已核验
-- [Etherpad · p.p-node.org](https://platforms.psyverse.fun/directory.html#entry-1106) | EN · 实发已核验
-- [Etherpad · hil-etherpad-01.hawk.de](https://platforms.psyverse.fun/directory.html#entry-1105) | DE · 实发已核验
-- [Etherpad · etherpad.th-brandenburg.de](https://platforms.psyverse.fun/directory.html#entry-1104) | DE · 实发已核验
-- [Etherpad · fb.forma2plus.com](https://platforms.psyverse.fun/directory.html#entry-1103) | EN · 实发已核验
-- [Etherpad · etherpad02.univie.ac.at](https://platforms.psyverse.fun/directory.html#entry-1102) | DE · 实发已核验
-- [Etherpad · etherpad.qbfreak.net](https://platforms.psyverse.fun/directory.html#entry-1101) | EN · 实发已核验
-- [Etherpad · etherpad.teetak.gr](https://platforms.psyverse.fun/directory.html#entry-1100) | EN · 实发已核验
-- [Etherpad · etherpad.production.teamflowhq.com](https://platforms.psyverse.fun/directory.html#entry-1099) | EN · 实发已核验
-- [Etherpad · etherpad.oerdek.com](https://platforms.psyverse.fun/directory.html#entry-1098) | EN · 实发已核验
-- [Etherpad · etherpad.phdarts.eu](https://platforms.psyverse.fun/directory.html#entry-1097) | EN · 实发已核验
-- [Etherpad · etherpad.mur.at](https://platforms.psyverse.fun/directory.html#entry-1096) | DE · 实发已核验
-- [Etherpad · etherpad.p2pu.org](https://platforms.psyverse.fun/directory.html#entry-1095) | EN · 实发已核验
-- [Etherpad · etherpad.k2-jugend.de](https://platforms.psyverse.fun/directory.html#entry-1094) | DE · 实发已核验
-- [Etherpad · etherpad.khsb-berlin.de](https://platforms.psyverse.fun/directory.html#entry-1093) | DE · 实发已核验
-- [Etherpad · etherpad.mtcloud.org](https://platforms.psyverse.fun/directory.html#entry-1092) | EN · 实发已核验
-- [Etherpad · etherpad.intelec.uni-passau.de](https://platforms.psyverse.fun/directory.html#entry-1091) | DE · 实发已核验
-- [Etherpad · etherpad.fachschaften.rwth-aachen.de](https://platforms.psyverse.fun/directory.html#entry-1090) | DE · 实发已核验
-- [Etherpad · etherpad.jr286.net](https://platforms.psyverse.fun/directory.html#entry-1089) | EN · 实发已核验
-- [Etherpad · etherpad.europa-uni.de](https://platforms.psyverse.fun/directory.html#entry-1088) | DE · 实发已核验
-- [Etherpad · bstest-rmq.biz-suite.de](https://platforms.psyverse.fun/directory.html#entry-1087) | DE · 实发已核验
-
 ## 独立博客与出版
 
-共 98 条，实发已核验 60 条
+共 100 条，实发已核验 62 条
 
+- [PasteMD (pastemd.com)](https://platforms.psyverse.fun/directory.html#entry-1160) | EN · 实发已核验
+- [Unmarkdown (unmarkdown.com)](https://platforms.psyverse.fun/directory.html#entry-1159) | EN · 实发已核验
 - [Dropadraft (dropadraft.com)](https://platforms.psyverse.fun/directory.html#entry-1149) | EN · 实发已核验
 - [readm3 (readm3.com)](https://platforms.psyverse.fun/directory.html#entry-1146) | EN · 实发已核验
 - [VoidPaste (voidpaste.com)](https://platforms.psyverse.fun/directory.html#entry-1132) | EN · 实发已核验
@@ -431,6 +358,82 @@
 - [Matters](https://platforms.psyverse.fun/directory.html#entry-12) | EN · 待复核
 - [Tumblr](https://platforms.psyverse.fun/directory.html#entry-10) | EN · 待复核
 - [Write.as](https://platforms.psyverse.fun/directory.html#entry-6) | EN · 历史文章可读
+
+## 全球社交与论坛
+
+共 16 条，实发已核验 0 条
+
+- [Mastodon · nrw.social（德国北威州）](https://platforms.psyverse.fun/directory.html#entry-1158) | DE · 待复核
+- [GeekTime (以色列硬核科技创投)](https://platforms.psyverse.fun/directory.html#entry-484) | HE · 储备资源
+- [Bogleheads Investment Community](https://platforms.psyverse.fun/directory.html#entry-435) | EN · 储备资源
+- [StockTwits](https://platforms.psyverse.fun/directory.html#entry-433) | EN · 储备资源 · 作者入口候选
+- [Trade2Win](https://platforms.psyverse.fun/directory.html#entry-420) | EN · 储备资源
+- [Futures.io (原 Big Mike)](https://platforms.psyverse.fun/directory.html#entry-419) | EN · 储备资源
+- [Elite Trader](https://platforms.psyverse.fun/directory.html#entry-418) | EN · 储备资源
+- [MacRumors Forums](https://platforms.psyverse.fun/directory.html#entry-122) | EN · 储备资源
+- [Linus Tech Tips Forum](https://platforms.psyverse.fun/directory.html#entry-121) | EN · 储备资源
+- [Reddit](https://platforms.psyverse.fun/directory.html#entry-58) | EN · 待复核
+- [Quora](https://platforms.psyverse.fun/directory.html#entry-48) | EN · 待复核
+- [DeviantArt](https://platforms.psyverse.fun/directory.html#entry-27) | EN · 待复核
+- [Hacker News](https://platforms.psyverse.fun/directory.html#entry-11) | EN · 待复核
+- [Plurk](https://platforms.psyverse.fun/directory.html#entry-7) | EN · 待复核
+- [知乎 (笑天笑)](https://platforms.psyverse.fun/directory.html#entry-4) | ZH · 待复核
+- [Twitter / X](https://platforms.psyverse.fun/directory.html#entry-2) | EN · 待复核
+
+## 欧洲协作节点
+
+共 50 条，实发已核验 50 条
+
+- [CodiMD · codimd.pirati.cz（Czech Pirate Party）](https://platforms.psyverse.fun/directory.html#entry-1155) | EN · 实发已核验
+- [HedgeDoc · md.cccgoe.de（CCC Göttingen）](https://platforms.psyverse.fun/directory.html#entry-1148) | DE · 实发已核验
+- [CodiMD · pad.p2p.legal](https://platforms.psyverse.fun/directory.html#entry-1147) | EN · 实发已核验
+- [HedgeDoc · md.chaosdorf.de（混沌村黑客空间）](https://platforms.psyverse.fun/directory.html#entry-1145) | DE · 实发已核验
+- [Etherpad · etherpad.virginie-mournetas.ovh](https://platforms.psyverse.fun/directory.html#entry-1135) | FR · 实发已核验
+- [Etherpad · punk.hostim.name](https://platforms.psyverse.fun/directory.html#entry-1131) | EN · 实发已核验
+- [Etherpad · pad.yanapak.org](https://platforms.psyverse.fun/directory.html#entry-1130) | EN · 实发已核验
+- [Etherpad · pad.xpub.nl](https://platforms.psyverse.fun/directory.html#entry-1129) | NL · 实发已核验
+- [Etherpad · pad.sysdream.com](https://platforms.psyverse.fun/directory.html#entry-1128) | EN · 实发已核验
+- [Etherpad · pad.snailbox.de](https://platforms.psyverse.fun/directory.html#entry-1127) | DE · 实发已核验
+- [Etherpad · pad.portal.fzs.de](https://platforms.psyverse.fun/directory.html#entry-1126) | DE · 实发已核验
+- [Etherpad · pad.snowdrift.coop](https://platforms.psyverse.fun/directory.html#entry-1125) | EN · 实发已核验
+- [Etherpad · pad.pirateparty.org.au](https://platforms.psyverse.fun/directory.html#entry-1124) | EN · 实发已核验
+- [Etherpad · pad.schule-bw.de](https://platforms.psyverse.fun/directory.html#entry-1123) | DE · 实发已核验
+- [Etherpad · pad.numericloud.eu](https://platforms.psyverse.fun/directory.html#entry-1122) | EN · 实发已核验
+- [Etherpad · pad.odoo.com](https://platforms.psyverse.fun/directory.html#entry-1121) | EN · 实发已核验
+- [Etherpad · pad.netzguerilla.net](https://platforms.psyverse.fun/directory.html#entry-1120) | EN · 实发已核验
+- [Etherpad · pad.hannes-exner.solutions](https://platforms.psyverse.fun/directory.html#entry-1119) | EN · 实发已核验
+- [Etherpad · pad.ker-redon.fr](https://platforms.psyverse.fun/directory.html#entry-1118) | FR · 实发已核验
+- [Etherpad · pad.maydayrooms.org](https://platforms.psyverse.fun/directory.html#entry-1117) | EN · 实发已核验
+- [Etherpad · pad.dsble.de](https://platforms.psyverse.fun/directory.html#entry-1116) | DE · 实发已核验
+- [Etherpad · pad.it-projects.info](https://platforms.psyverse.fun/directory.html#entry-1115) | EN · 实发已核验
+- [Etherpad · pad.entropy.fi](https://platforms.psyverse.fun/directory.html#entry-1114) | EN · 实发已核验
+- [Etherpad · pad.asta.ostfalia.de](https://platforms.psyverse.fun/directory.html#entry-1113) | DE · 实发已核验
+- [Etherpad · pad.dfjc.ch](https://platforms.psyverse.fun/directory.html#entry-1112) | DE · 实发已核验
+- [Etherpad · pad.defvd.ch](https://platforms.psyverse.fun/directory.html#entry-1111) | DE · 实发已核验
+- [Etherpad · pad-em.inweb.de](https://platforms.psyverse.fun/directory.html#entry-1110) | DE · 实发已核验
+- [Etherpad · pad.arts.ac.uk](https://platforms.psyverse.fun/directory.html#entry-1109) | EN · 实发已核验
+- [Etherpad · pad-public.etsi.org](https://platforms.psyverse.fun/directory.html#entry-1108) | EN · 实发已核验
+- [Etherpad · pad.aktivistisch.de](https://platforms.psyverse.fun/directory.html#entry-1107) | DE · 实发已核验
+- [Etherpad · p.p-node.org](https://platforms.psyverse.fun/directory.html#entry-1106) | EN · 实发已核验
+- [Etherpad · hil-etherpad-01.hawk.de](https://platforms.psyverse.fun/directory.html#entry-1105) | DE · 实发已核验
+- [Etherpad · etherpad.th-brandenburg.de](https://platforms.psyverse.fun/directory.html#entry-1104) | DE · 实发已核验
+- [Etherpad · fb.forma2plus.com](https://platforms.psyverse.fun/directory.html#entry-1103) | EN · 实发已核验
+- [Etherpad · etherpad02.univie.ac.at](https://platforms.psyverse.fun/directory.html#entry-1102) | DE · 实发已核验
+- [Etherpad · etherpad.qbfreak.net](https://platforms.psyverse.fun/directory.html#entry-1101) | EN · 实发已核验
+- [Etherpad · etherpad.teetak.gr](https://platforms.psyverse.fun/directory.html#entry-1100) | EN · 实发已核验
+- [Etherpad · etherpad.production.teamflowhq.com](https://platforms.psyverse.fun/directory.html#entry-1099) | EN · 实发已核验
+- [Etherpad · etherpad.oerdek.com](https://platforms.psyverse.fun/directory.html#entry-1098) | EN · 实发已核验
+- [Etherpad · etherpad.phdarts.eu](https://platforms.psyverse.fun/directory.html#entry-1097) | EN · 实发已核验
+- [Etherpad · etherpad.mur.at](https://platforms.psyverse.fun/directory.html#entry-1096) | DE · 实发已核验
+- [Etherpad · etherpad.p2pu.org](https://platforms.psyverse.fun/directory.html#entry-1095) | EN · 实发已核验
+- [Etherpad · etherpad.k2-jugend.de](https://platforms.psyverse.fun/directory.html#entry-1094) | DE · 实发已核验
+- [Etherpad · etherpad.khsb-berlin.de](https://platforms.psyverse.fun/directory.html#entry-1093) | DE · 实发已核验
+- [Etherpad · etherpad.mtcloud.org](https://platforms.psyverse.fun/directory.html#entry-1092) | EN · 实发已核验
+- [Etherpad · etherpad.intelec.uni-passau.de](https://platforms.psyverse.fun/directory.html#entry-1091) | DE · 实发已核验
+- [Etherpad · etherpad.fachschaften.rwth-aachen.de](https://platforms.psyverse.fun/directory.html#entry-1090) | DE · 实发已核验
+- [Etherpad · etherpad.jr286.net](https://platforms.psyverse.fun/directory.html#entry-1089) | EN · 实发已核验
+- [Etherpad · etherpad.europa-uni.de](https://platforms.psyverse.fun/directory.html#entry-1088) | DE · 实发已核验
+- [Etherpad · bstest-rmq.biz-suite.de](https://platforms.psyverse.fun/directory.html#entry-1087) | DE · 实发已核验
 
 ## 加密临时存储
 
