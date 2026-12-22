@@ -1,14 +1,39 @@
 # Psyverse Platforms
 
-> 全球内容分发平台与创作者社区目录。截至 2026-12-23 02:48，目录共 1,172 条，分为 28 类。其中 142 条有新发布回执，且未登录时读到的正文与发布内容一致。
+> 全球内容分发平台与创作者社区目录。截至 2026-12-23 02:48，目录共 1,174 条，分为 28 类。其中 142 条有新发布回执，且未登录时读到的正文与发布内容一致。
 
 按发布渠道计数。不同站点托管的协作工具可分别核验，同一入口的镜像不重复计数。实发是累计记录，投稿权限和链接有效期可能变化。
 
-实发已核验 142 条，历史文章可读 2 条，辅助工具回读 293 条，工具未核实正文 100 条，合并或镜像 201 条，待复核 44 条，旧回执超期 98 条，储备资源 292 条。储备中含 39 个作者入口候选，尚未通过实发验证。
+实发已核验 142 条，历史文章可读 2 条，辅助工具回读 293 条，工具未核实正文 100 条，合并或镜像 201 条，待复核 46 条，旧回执超期 98 条，储备资源 292 条。储备中含 39 个作者入口候选，尚未通过实发验证。
 
 ## 查询与核验
 - [核验标准与历史回执](https://platforms.psyverse.fun/verification.html)
 - [平台搜索与筛选](https://platforms.psyverse.fun/)
+
+## 全球社交与论坛
+
+共 20 条，实发已核验 0 条
+
+- [Mastodon · shelter.moe（法语区）](https://platforms.psyverse.fun/directory.html#entry-1174) | FR · 待复核
+- [Mastodon · mastodon.vlaanderen（比利时荷语区）](https://platforms.psyverse.fun/directory.html#entry-1173) | NL · 待复核
+- [Mastodon · gardenstate.social（新泽西）](https://platforms.psyverse.fun/directory.html#entry-1166) | EN · 待复核
+- [Mastodon · tkz.one（西语游戏社区）](https://platforms.psyverse.fun/directory.html#entry-1165) | ES · 待复核
+- [Mastodon · nrw.social（德国北威州）](https://platforms.psyverse.fun/directory.html#entry-1158) | DE · 待复核
+- [GeekTime (以色列硬核科技创投)](https://platforms.psyverse.fun/directory.html#entry-484) | HE · 储备资源
+- [Bogleheads Investment Community](https://platforms.psyverse.fun/directory.html#entry-435) | EN · 储备资源
+- [StockTwits](https://platforms.psyverse.fun/directory.html#entry-433) | EN · 储备资源 · 作者入口候选
+- [Trade2Win](https://platforms.psyverse.fun/directory.html#entry-420) | EN · 储备资源
+- [Futures.io (原 Big Mike)](https://platforms.psyverse.fun/directory.html#entry-419) | EN · 储备资源
+- [Elite Trader](https://platforms.psyverse.fun/directory.html#entry-418) | EN · 储备资源
+- [MacRumors Forums](https://platforms.psyverse.fun/directory.html#entry-122) | EN · 储备资源
+- [Linus Tech Tips Forum](https://platforms.psyverse.fun/directory.html#entry-121) | EN · 储备资源
+- [Reddit](https://platforms.psyverse.fun/directory.html#entry-58) | EN · 待复核
+- [Quora](https://platforms.psyverse.fun/directory.html#entry-48) | EN · 待复核
+- [DeviantArt](https://platforms.psyverse.fun/directory.html#entry-27) | EN · 待复核
+- [Hacker News](https://platforms.psyverse.fun/directory.html#entry-11) | EN · 待复核
+- [Plurk](https://platforms.psyverse.fun/directory.html#entry-7) | EN · 待复核
+- [知乎 (笑天笑)](https://platforms.psyverse.fun/directory.html#entry-4) | ZH · 待复核
+- [Twitter / X](https://platforms.psyverse.fun/directory.html#entry-2) | EN · 待复核
 
 ## 独立博客与出版
 
@@ -367,29 +392,6 @@
 - [pad.systemli.org](https://platforms.psyverse.fun/directory.html#entry-68) | EN · 工具未核实正文
 - [etherpad.wikimedia.org](https://platforms.psyverse.fun/directory.html#entry-67) | EN · 工具未核实正文
 - [pad.riseup.net](https://platforms.psyverse.fun/directory.html#entry-66) | EN · 工具未核实正文
-
-## 全球社交与论坛
-
-共 18 条，实发已核验 0 条
-
-- [Mastodon · gardenstate.social（新泽西）](https://platforms.psyverse.fun/directory.html#entry-1166) | EN · 待复核
-- [Mastodon · tkz.one（西语游戏社区）](https://platforms.psyverse.fun/directory.html#entry-1165) | ES · 待复核
-- [Mastodon · nrw.social（德国北威州）](https://platforms.psyverse.fun/directory.html#entry-1158) | DE · 待复核
-- [GeekTime (以色列硬核科技创投)](https://platforms.psyverse.fun/directory.html#entry-484) | HE · 储备资源
-- [Bogleheads Investment Community](https://platforms.psyverse.fun/directory.html#entry-435) | EN · 储备资源
-- [StockTwits](https://platforms.psyverse.fun/directory.html#entry-433) | EN · 储备资源 · 作者入口候选
-- [Trade2Win](https://platforms.psyverse.fun/directory.html#entry-420) | EN · 储备资源
-- [Futures.io (原 Big Mike)](https://platforms.psyverse.fun/directory.html#entry-419) | EN · 储备资源
-- [Elite Trader](https://platforms.psyverse.fun/directory.html#entry-418) | EN · 储备资源
-- [MacRumors Forums](https://platforms.psyverse.fun/directory.html#entry-122) | EN · 储备资源
-- [Linus Tech Tips Forum](https://platforms.psyverse.fun/directory.html#entry-121) | EN · 储备资源
-- [Reddit](https://platforms.psyverse.fun/directory.html#entry-58) | EN · 待复核
-- [Quora](https://platforms.psyverse.fun/directory.html#entry-48) | EN · 待复核
-- [DeviantArt](https://platforms.psyverse.fun/directory.html#entry-27) | EN · 待复核
-- [Hacker News](https://platforms.psyverse.fun/directory.html#entry-11) | EN · 待复核
-- [Plurk](https://platforms.psyverse.fun/directory.html#entry-7) | EN · 待复核
-- [知乎 (笑天笑)](https://platforms.psyverse.fun/directory.html#entry-4) | ZH · 待复核
-- [Twitter / X](https://platforms.psyverse.fun/directory.html#entry-2) | EN · 待复核
 
 ## 欧洲协作节点
 
