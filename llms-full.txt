@@ -1,19 +1,9 @@
 # Psyverse Platforms
 
-> 目录共 1,144 条。实发已核验 115 条，历史文章可读 3 条，辅助工具回读 293 条，工具未核实正文 100 条，合并或镜像 201 条，待复核 40 条，旧回执超期 98 条，储备资源 294 条。仅有新发布回执且匿名回读正文匹配的平台计入 1,000 个平台目标。 储备资源中含 39 个作者入口候选，尚未通过实发验证。
-
-## 加密临时存储
-- PrivateBin · privatebin.cyberius.es | FR · 工具未核实正文
-- PrivateBin · paste.web.mm-core.de | DE · 工具未核实正文
-- PrivateBin · paste.unredacted.org | EN · 工具未核实正文
-- PrivateBin · paste.nolog.cz | EN · 工具未核实正文
-- PrivateBin · paste.gnoppix.org | EN · 工具未核实正文
-- PrivateBin · paste.fronnie702.com | FR · 工具未核实正文
-- PrivateBin · paste.chapril.org | FR · 工具未核实正文
-- PrivateBin · ots.allburosolutions.be | FR · 工具未核实正文
-- PrivateBin · bin.tiekoetter.com | EN · 工具未核实正文
+> 目录共 1,145 条。实发已核验 116 条，历史文章可读 3 条，辅助工具回读 293 条，工具未核实正文 100 条，合并或镜像 201 条，待复核 40 条，旧回执超期 98 条，储备资源 294 条。仅有新发布回执且匿名回读正文匹配的平台计入 1,000 个平台目标。 储备资源中含 39 个作者入口候选，尚未通过实发验证。
 
 ## 欧洲协作节点
+- HedgeDoc · md.chaosdorf.de（混沌村黑客空间） | DE · 实发已核验
 - Etherpad · etherpad.virginie-mournetas.ovh | FR · 实发已核验
 - Etherpad · punk.hostim.name | EN · 实发已核验
 - Etherpad · pad.yanapak.org | EN · 实发已核验
@@ -60,6 +50,17 @@
 - Etherpad · etherpad.jr286.net | EN · 实发已核验
 - Etherpad · etherpad.europa-uni.de | DE · 实发已核验
 - Etherpad · bstest-rmq.biz-suite.de | DE · 实发已核验
+
+## 加密临时存储
+- PrivateBin · privatebin.cyberius.es | FR · 工具未核实正文
+- PrivateBin · paste.web.mm-core.de | DE · 工具未核实正文
+- PrivateBin · paste.unredacted.org | EN · 工具未核实正文
+- PrivateBin · paste.nolog.cz | EN · 工具未核实正文
+- PrivateBin · paste.gnoppix.org | EN · 工具未核实正文
+- PrivateBin · paste.fronnie702.com | FR · 工具未核实正文
+- PrivateBin · paste.chapril.org | FR · 工具未核实正文
+- PrivateBin · ots.allburosolutions.be | FR · 工具未核实正文
+- PrivateBin · bin.tiekoetter.com | EN · 工具未核实正文
 
 ## 开源协同 Etherpad
 - Etherpad · pad.churchx.de | DE · 实发已核验
