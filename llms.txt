@@ -1,11 +1,15 @@
 # Psyverse Platforms
 
-> 目录共 1,157 条。实发已核验 128 条，历史文章可读 3 条，辅助工具回读 293 条，工具未核实正文 100 条，合并或镜像 201 条，待复核 40 条，旧回执超期 98 条，储备资源 294 条。仅有新发布回执且匿名回读正文匹配的平台计入 1,000 个平台目标。 储备资源中含 39 个作者入口候选，尚未通过实发验证。
+> 全球内容分发平台与创作者社区目录。截至 2026-12-22 21:45，目录共 1,157 条，分为 28 类。其中 128 条有新发布回执，且未登录时读到的正文与发布内容一致。
 
-## 目录
-- [核验标准与回执](https://platforms.psyverse.fun/verification.html)
+按发布渠道计数。不同站点托管的协作工具可分别核验，同一入口的镜像不重复计数。实发是累计记录，投稿权限和链接有效期可能变化。
+
+实发已核验 128 条，历史文章可读 3 条，辅助工具回读 293 条，工具未核实正文 100 条，合并或镜像 201 条，待复核 40 条，旧回执超期 98 条，储备资源 294 条。储备中含 39 个作者入口候选，尚未通过实发验证。
+
+## 查询与核验
+- [核验标准与历史回执](https://platforms.psyverse.fun/verification.html)
 - [平台搜索与筛选](https://platforms.psyverse.fun/)
-- [分类索引](https://platforms.psyverse.fun/directory.html)
+- [分类索引与统计](https://platforms.psyverse.fun/directory.html#coverage)
 - [完整文本目录](https://platforms.psyverse.fun/llms-full.txt)
 
 ## 分类
