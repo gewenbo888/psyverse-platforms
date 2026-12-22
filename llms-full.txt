@@ -1,10 +1,10 @@
 # Psyverse Platforms
 
-> 全球内容分发平台与创作者社区目录。截至 2026-12-23 01:13，目录共 1,161 条，分为 28 类。其中 132 条有新发布回执，且未登录时读到的正文与发布内容一致。
+> 全球内容分发平台与创作者社区目录。截至 2026-12-23 01:43，目录共 1,164 条，分为 28 类。其中 135 条有新发布回执，且未登录时读到的正文与发布内容一致。
 
 按发布渠道计数。不同站点托管的协作工具可分别核验，同一入口的镜像不重复计数。实发是累计记录，投稿权限和链接有效期可能变化。
 
-实发已核验 132 条，历史文章可读 3 条，辅助工具回读 293 条，工具未核实正文 100 条，合并或镜像 201 条，待复核 42 条，旧回执超期 98 条，储备资源 292 条。储备中含 39 个作者入口候选，尚未通过实发验证。
+实发已核验 135 条，历史文章可读 3 条，辅助工具回读 293 条，工具未核实正文 100 条，合并或镜像 201 条，待复核 42 条，旧回执超期 98 条，储备资源 292 条。储备中含 39 个作者入口候选，尚未通过实发验证。
 
 ## 查询与核验
 - [核验标准与历史回执](https://platforms.psyverse.fun/verification.html)
@@ -12,8 +12,10 @@
 
 ## 开源协同 Etherpad
 
-共 239 条，实发已核验 10 条
+共 241 条，实发已核验 12 条
 
+- [Etherpad · Padding Piratensommer (pad.piratensommer.de)](https://platforms.psyverse.fun/directory.html#entry-1164) | DE · 实发已核验
+- [Etherpad · ButterPad (pad.buttercontent.com)](https://platforms.psyverse.fun/directory.html#entry-1163) | EN · 实发已核验
 - [Etherpad · pad.o-e-r.de](https://platforms.psyverse.fun/directory.html#entry-1161) | DE · 实发已核验
 - [Etherpad · pad.indie.host](https://platforms.psyverse.fun/directory.html#entry-1157) | FR · 实发已核验
 - [Etherpad · pad.eigenlab.org](https://platforms.psyverse.fun/directory.html#entry-1156) | EN · 实发已核验
@@ -256,8 +258,9 @@
 
 ## 独立博客与出版
 
-共 100 条，实发已核验 62 条
+共 101 条，实发已核验 63 条
 
+- [mdshare (md.gimeno.dev)](https://platforms.psyverse.fun/directory.html#entry-1162) | EN · 实发已核验
 - [PasteMD (pastemd.com)](https://platforms.psyverse.fun/directory.html#entry-1160) | EN · 实发已核验
 - [Unmarkdown (unmarkdown.com)](https://platforms.psyverse.fun/directory.html#entry-1159) | EN · 实发已核验
 - [Dropadraft (dropadraft.com)](https://platforms.psyverse.fun/directory.html#entry-1149) | EN · 实发已核验
