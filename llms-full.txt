@@ -1,8 +1,10 @@
 # Psyverse Platforms
 
-> 目录共 1,154 条。实发已核验 125 条，历史文章可读 3 条，辅助工具回读 293 条，工具未核实正文 100 条，合并或镜像 201 条，待复核 40 条，旧回执超期 98 条，储备资源 294 条。仅有新发布回执且匿名回读正文匹配的平台计入 1,000 个平台目标。 储备资源中含 39 个作者入口候选，尚未通过实发验证。
+> 目录共 1,157 条。实发已核验 128 条，历史文章可读 3 条，辅助工具回读 293 条，工具未核实正文 100 条，合并或镜像 201 条，待复核 40 条，旧回执超期 98 条，储备资源 294 条。仅有新发布回执且匿名回读正文匹配的平台计入 1,000 个平台目标。 储备资源中含 39 个作者入口候选，尚未通过实发验证。
 
 ## 开源协同 Etherpad
+- Etherpad · pad.indie.host | FR · 实发已核验
+- Etherpad · pad.eigenlab.org | EN · 实发已核验
 - Etherpad · pads.brainstore.com | EN · 实发已核验
 - Etherpad · pad.die-partei.net | DE · 实发已核验
 - Etherpad · unserpad.de | DE · 实发已核验
@@ -240,6 +242,58 @@
 - etherpad.wikimedia.org | EN · 工具未核实正文
 - pad.riseup.net | EN · 工具未核实正文
 
+## 欧洲协作节点
+- CodiMD · codimd.pirati.cz（Czech Pirate Party） | EN · 实发已核验
+- HedgeDoc · md.cccgoe.de（CCC Göttingen） | DE · 实发已核验
+- CodiMD · pad.p2p.legal | EN · 实发已核验
+- HedgeDoc · md.chaosdorf.de（混沌村黑客空间） | DE · 实发已核验
+- Etherpad · etherpad.virginie-mournetas.ovh | FR · 实发已核验
+- Etherpad · punk.hostim.name | EN · 实发已核验
+- Etherpad · pad.yanapak.org | EN · 实发已核验
+- Etherpad · pad.xpub.nl | NL · 实发已核验
+- Etherpad · pad.sysdream.com | EN · 实发已核验
+- Etherpad · pad.snailbox.de | DE · 实发已核验
+- Etherpad · pad.portal.fzs.de | DE · 实发已核验
+- Etherpad · pad.snowdrift.coop | EN · 实发已核验
+- Etherpad · pad.pirateparty.org.au | EN · 实发已核验
+- Etherpad · pad.schule-bw.de | DE · 实发已核验
+- Etherpad · pad.numericloud.eu | EN · 实发已核验
+- Etherpad · pad.odoo.com | EN · 实发已核验
+- Etherpad · pad.netzguerilla.net | EN · 实发已核验
+- Etherpad · pad.hannes-exner.solutions | EN · 实发已核验
+- Etherpad · pad.ker-redon.fr | FR · 实发已核验
+- Etherpad · pad.maydayrooms.org | EN · 实发已核验
+- Etherpad · pad.dsble.de | DE · 实发已核验
+- Etherpad · pad.it-projects.info | EN · 实发已核验
+- Etherpad · pad.entropy.fi | EN · 实发已核验
+- Etherpad · pad.asta.ostfalia.de | DE · 实发已核验
+- Etherpad · pad.dfjc.ch | DE · 实发已核验
+- Etherpad · pad.defvd.ch | DE · 实发已核验
+- Etherpad · pad-em.inweb.de | DE · 实发已核验
+- Etherpad · pad.arts.ac.uk | EN · 实发已核验
+- Etherpad · pad-public.etsi.org | EN · 实发已核验
+- Etherpad · pad.aktivistisch.de | DE · 实发已核验
+- Etherpad · p.p-node.org | EN · 实发已核验
+- Etherpad · hil-etherpad-01.hawk.de | DE · 实发已核验
+- Etherpad · etherpad.th-brandenburg.de | DE · 实发已核验
+- Etherpad · fb.forma2plus.com | EN · 实发已核验
+- Etherpad · etherpad02.univie.ac.at | DE · 实发已核验
+- Etherpad · etherpad.qbfreak.net | EN · 实发已核验
+- Etherpad · etherpad.teetak.gr | EN · 实发已核验
+- Etherpad · etherpad.production.teamflowhq.com | EN · 实发已核验
+- Etherpad · etherpad.oerdek.com | EN · 实发已核验
+- Etherpad · etherpad.phdarts.eu | EN · 实发已核验
+- Etherpad · etherpad.mur.at | DE · 实发已核验
+- Etherpad · etherpad.p2pu.org | EN · 实发已核验
+- Etherpad · etherpad.k2-jugend.de | DE · 实发已核验
+- Etherpad · etherpad.khsb-berlin.de | DE · 实发已核验
+- Etherpad · etherpad.mtcloud.org | EN · 实发已核验
+- Etherpad · etherpad.intelec.uni-passau.de | DE · 实发已核验
+- Etherpad · etherpad.fachschaften.rwth-aachen.de | DE · 实发已核验
+- Etherpad · etherpad.jr286.net | EN · 实发已核验
+- Etherpad · etherpad.europa-uni.de | DE · 实发已核验
+- Etherpad · bstest-rmq.biz-suite.de | DE · 实发已核验
+
 ## 独立博客与出版
 - Dropadraft (dropadraft.com) | EN · 实发已核验
 - readm3 (readm3.com) | EN · 实发已核验
@@ -339,57 +393,6 @@
 - Matters | EN · 待复核
 - Tumblr | EN · 待复核
 - Write.as | EN · 历史文章可读
-
-## 欧洲协作节点
-- HedgeDoc · md.cccgoe.de（CCC Göttingen） | DE · 实发已核验
-- CodiMD · pad.p2p.legal | EN · 实发已核验
-- HedgeDoc · md.chaosdorf.de（混沌村黑客空间） | DE · 实发已核验
-- Etherpad · etherpad.virginie-mournetas.ovh | FR · 实发已核验
-- Etherpad · punk.hostim.name | EN · 实发已核验
-- Etherpad · pad.yanapak.org | EN · 实发已核验
-- Etherpad · pad.xpub.nl | NL · 实发已核验
-- Etherpad · pad.sysdream.com | EN · 实发已核验
-- Etherpad · pad.snailbox.de | DE · 实发已核验
-- Etherpad · pad.portal.fzs.de | DE · 实发已核验
-- Etherpad · pad.snowdrift.coop | EN · 实发已核验
-- Etherpad · pad.pirateparty.org.au | EN · 实发已核验
-- Etherpad · pad.schule-bw.de | DE · 实发已核验
-- Etherpad · pad.numericloud.eu | EN · 实发已核验
-- Etherpad · pad.odoo.com | EN · 实发已核验
-- Etherpad · pad.netzguerilla.net | EN · 实发已核验
-- Etherpad · pad.hannes-exner.solutions | EN · 实发已核验
-- Etherpad · pad.ker-redon.fr | FR · 实发已核验
-- Etherpad · pad.maydayrooms.org | EN · 实发已核验
-- Etherpad · pad.dsble.de | DE · 实发已核验
-- Etherpad · pad.it-projects.info | EN · 实发已核验
-- Etherpad · pad.entropy.fi | EN · 实发已核验
-- Etherpad · pad.asta.ostfalia.de | DE · 实发已核验
-- Etherpad · pad.dfjc.ch | DE · 实发已核验
-- Etherpad · pad.defvd.ch | DE · 实发已核验
-- Etherpad · pad-em.inweb.de | DE · 实发已核验
-- Etherpad · pad.arts.ac.uk | EN · 实发已核验
-- Etherpad · pad-public.etsi.org | EN · 实发已核验
-- Etherpad · pad.aktivistisch.de | DE · 实发已核验
-- Etherpad · p.p-node.org | EN · 实发已核验
-- Etherpad · hil-etherpad-01.hawk.de | DE · 实发已核验
-- Etherpad · etherpad.th-brandenburg.de | DE · 实发已核验
-- Etherpad · fb.forma2plus.com | EN · 实发已核验
-- Etherpad · etherpad02.univie.ac.at | DE · 实发已核验
-- Etherpad · etherpad.qbfreak.net | EN · 实发已核验
-- Etherpad · etherpad.teetak.gr | EN · 实发已核验
-- Etherpad · etherpad.production.teamflowhq.com | EN · 实发已核验
-- Etherpad · etherpad.oerdek.com | EN · 实发已核验
-- Etherpad · etherpad.phdarts.eu | EN · 实发已核验
-- Etherpad · etherpad.mur.at | DE · 实发已核验
-- Etherpad · etherpad.p2pu.org | EN · 实发已核验
-- Etherpad · etherpad.k2-jugend.de | DE · 实发已核验
-- Etherpad · etherpad.khsb-berlin.de | DE · 实发已核验
-- Etherpad · etherpad.mtcloud.org | EN · 实发已核验
-- Etherpad · etherpad.intelec.uni-passau.de | DE · 实发已核验
-- Etherpad · etherpad.fachschaften.rwth-aachen.de | DE · 实发已核验
-- Etherpad · etherpad.jr286.net | EN · 实发已核验
-- Etherpad · etherpad.europa-uni.de | DE · 实发已核验
-- Etherpad · bstest-rmq.biz-suite.de | DE · 实发已核验
 
 ## 加密临时存储
 - PrivateBin · privatebin.cyberius.es | FR · 工具未核实正文
