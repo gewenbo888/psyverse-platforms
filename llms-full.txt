@@ -1,55 +1,242 @@
 # Psyverse Platforms
 
-> 目录共 1,131 条。实发已核验 111 条，历史文章可读 3 条，辅助工具回读 293 条，工具未核实正文 91 条，合并或镜像 201 条，待复核 40 条，旧回执超期 98 条，储备资源 294 条。仅有新发布回执且匿名回读正文匹配的平台计入 1,000 个平台目标。 储备资源中含 39 个作者入口候选，尚未通过实发验证。
+> 目录共 1,134 条。实发已核验 114 条，历史文章可读 3 条，辅助工具回读 293 条，工具未核实正文 91 条，合并或镜像 201 条，待复核 40 条，旧回执超期 98 条，储备资源 294 条。仅有新发布回执且匿名回读正文匹配的平台计入 1,000 个平台目标。 储备资源中含 39 个作者入口候选，尚未通过实发验证。
 
-## 欧洲协作节点
-- Etherpad · punk.hostim.name | EN · 实发已核验
-- Etherpad · pad.yanapak.org | EN · 实发已核验
-- Etherpad · pad.xpub.nl | NL · 实发已核验
-- Etherpad · pad.sysdream.com | EN · 实发已核验
-- Etherpad · pad.snailbox.de | DE · 实发已核验
-- Etherpad · pad.portal.fzs.de | DE · 实发已核验
-- Etherpad · pad.snowdrift.coop | EN · 实发已核验
-- Etherpad · pad.pirateparty.org.au | EN · 实发已核验
-- Etherpad · pad.schule-bw.de | DE · 实发已核验
-- Etherpad · pad.numericloud.eu | EN · 实发已核验
-- Etherpad · pad.odoo.com | EN · 实发已核验
-- Etherpad · pad.netzguerilla.net | EN · 实发已核验
-- Etherpad · pad.hannes-exner.solutions | EN · 实发已核验
-- Etherpad · pad.ker-redon.fr | FR · 实发已核验
-- Etherpad · pad.maydayrooms.org | EN · 实发已核验
-- Etherpad · pad.dsble.de | DE · 实发已核验
-- Etherpad · pad.it-projects.info | EN · 实发已核验
-- Etherpad · pad.entropy.fi | EN · 实发已核验
-- Etherpad · pad.asta.ostfalia.de | DE · 实发已核验
-- Etherpad · pad.dfjc.ch | DE · 实发已核验
-- Etherpad · pad.defvd.ch | DE · 实发已核验
-- Etherpad · pad-em.inweb.de | DE · 实发已核验
-- Etherpad · pad.arts.ac.uk | EN · 实发已核验
-- Etherpad · pad-public.etsi.org | EN · 实发已核验
-- Etherpad · pad.aktivistisch.de | DE · 实发已核验
-- Etherpad · p.p-node.org | EN · 实发已核验
-- Etherpad · hil-etherpad-01.hawk.de | DE · 实发已核验
-- Etherpad · etherpad.th-brandenburg.de | DE · 实发已核验
-- Etherpad · fb.forma2plus.com | EN · 实发已核验
-- Etherpad · etherpad02.univie.ac.at | DE · 实发已核验
-- Etherpad · etherpad.qbfreak.net | EN · 实发已核验
-- Etherpad · etherpad.teetak.gr | EN · 实发已核验
-- Etherpad · etherpad.production.teamflowhq.com | EN · 实发已核验
-- Etherpad · etherpad.oerdek.com | EN · 实发已核验
-- Etherpad · etherpad.phdarts.eu | EN · 实发已核验
-- Etherpad · etherpad.mur.at | DE · 实发已核验
-- Etherpad · etherpad.p2pu.org | EN · 实发已核验
-- Etherpad · etherpad.k2-jugend.de | DE · 实发已核验
-- Etherpad · etherpad.khsb-berlin.de | DE · 实发已核验
-- Etherpad · etherpad.mtcloud.org | EN · 实发已核验
-- Etherpad · etherpad.intelec.uni-passau.de | DE · 实发已核验
-- Etherpad · etherpad.fachschaften.rwth-aachen.de | DE · 实发已核验
-- Etherpad · etherpad.jr286.net | EN · 实发已核验
-- Etherpad · etherpad.europa-uni.de | DE · 实发已核验
-- Etherpad · bstest-rmq.biz-suite.de | DE · 实发已核验
+## 开源协同 Etherpad
+- Etherpad · pad.churchx.de | DE · 实发已核验
+- Etherpad · pad.michalon.eu | FR · 实发已核验
+- hedgedoc.c3d2.de | DE · 工具未核实正文
+- pad.ini.hu-berlin.de | DE · 辅助工具回读
+- pad.queerweg.de | DE · 辅助工具回读
+- pad.godot.foundation | EN · 辅助工具回读
+- pad.yeswiki.net | EN · 辅助工具回读
+- pad.apps.mzclp.de | DE · 辅助工具回读
+- ep.mafiasi.de | DE · 辅助工具回读
+- pad.wechange.de | DE · 辅助工具回读
+- pad.technikkultur-erfurt.de | DE · 辅助工具回读
+- pad.ghlm.fr | FR · 辅助工具回读
+- etherpad.bildung-rp.de | DE · 辅助工具回读
+- inetpad.informatik.htw-dresden.de | DE · 辅助工具回读
+- pad.philipphinz.eu | EN · 辅助工具回读
+- epad-1rz.itmz.hs-rm.de | DE · 辅助工具回读
+- pad.dresi.wtf | EN · 辅助工具回读
+- pad.quarterm.de | DE · 辅助工具回读
+- ipad.informatik.htw-dresden.de | DE · 辅助工具回读
+- pad-test.someserver.de | DE · 辅助工具回读
+- pad.rpi-virtuell.de | DE · 辅助工具回读
+- etherpad.servus.at | DE · 辅助工具回读
+- pad.parley.be | EN · 辅助工具回读
+- etherpad.studiumdigitale.uni-frankfurt.de | DE · 辅助工具回读
+- etherpad.eloc-www.uni-wuppertal.de | DE · 辅助工具回读
+- pad.workshopproject.wiki | EN · 辅助工具回读
+- pad.pnpde.social | EN · 辅助工具回读
+- pad.yauter.net | EN · 辅助工具回读
+- etherpad.i0.tf | EN · 辅助工具回读
+- pad.tyk.nu | EN · 辅助工具回读
+- pad.fs-et.de | DE · 辅助工具回读
+- etherpad.in2p3.fr | FR · 辅助工具回读
+- planning.allisrael.news | EN · 辅助工具回读
+- lw-pad.hosting.uni-hildesheim.de | DE · 辅助工具回读
+- etherpad.ibn.ie | EN · 辅助工具回读
+- etherpad.janun.de | DE · 辅助工具回读
+- etherpad-7wlje-u40674.vm.elestio.app | EN · 辅助工具回读
+- pad.elumeo.com | EN · 辅助工具回读
+- etherpad.blablalinux.be | EN · 工具未核实正文
+- coolguycolin.duckdns.org | EN · 辅助工具回读
+- etherpad.biz-suite.io | EN · 辅助工具回读
+- notes.openmrs.org | EN · 辅助工具回读
+- etherpad.ecedon.uni-oldenburg.de | DE · 辅助工具回读
+- etherpad.canvas.sfu.ca | EN · 辅助工具回读
+- giapad.dev.mur.at | DE · 辅助工具回读
+- etherpad-new.its.sfu.ca | EN · 辅助工具回读
+- pad.r010.space | EN · 辅助工具回读
+- etherpad.mnag.ch | EN · 辅助工具回读
+- pads.relearn.be | EN · 辅助工具回读
+- pad.gfsc.community (Geeks for Social Change HedgeDoc) | EN · 辅助工具回读
+- etherpad.coachzone.info (CoachZone Etherpad) | DE · 辅助工具回读
+- pad.lenfant.eu (L'Enfant Etherpad) | FR · 辅助工具回读
+- ether.kp-idvs.de (Ko-Pad Etherpad) | DE · 辅助工具回读
+- pad.ea.rkmuc.de (Rotes Kreuz München Etherpad) | DE · 辅助工具回读
+- pad.ffdus.de (Freifunk Düsseldorf Etherpad) | DE · 辅助工具回读
+- pad.webconex.io (Webconex Pad Etherpad) | FR · 辅助工具回读
+- etherpad.studicloud.uni-rostock.de (Uni Rostock StudiCloud Etherpad) | DE · 辅助工具回读
+- epad.hs-rm.de (HS RheinMain Etherpad) | DE · 辅助工具回读
+- pad.kmz-hok.de (KMZ Hohenlohekreis Etherpad) | DE · 辅助工具回读
+- pad.kolleegium.ch (Kolleegium Schweiz Etherpad) | DE · 辅助工具回读
+- pad.opentechstrategies.com (Open Tech Strategies Etherpad) | EN · 工具未核实正文
+- pad.paul.zhdk.ch (ZHdK Etherpad Paul) | DE · 辅助工具回读
+- pad.gym-hartberg.ac.at (GymPad Hartberg) | DE · 辅助工具回读
+- pad.leiden.digital (Leiden Digital Etherpad) | NL · 辅助工具回读
+- e-learning.iww.thm.de (THM Etherpad) | DE · 辅助工具回读
+- pad.sesamath.net (Sésamath Etherpad) | FR · 辅助工具回读
+- pad.inf.re (Inf.re Etherpad) | FR · 辅助工具回读
+- pad.drk-education.de (DRK Education Etherpad) | DE · 辅助工具回读
+- etherpad.avf-works.de (AVF Works Etherpad) | DE · 辅助工具回读
+- etherpad.ag-technik.de (AG-Technik Etherpad) | DE · 辅助工具回读
+- etherpad.spracheninstitut.eu (Spracheninstitut Etherpad) | DE · 辅助工具回读
+- etherpad.hawk.de (HAWK Hochschule Etherpad) | DE · 辅助工具回读
+- etherpad.dialogueperspectives.org (Dialogue Perspectives Etherpad) | EN · 辅助工具回读
+- ep.ilias.aekwl.de (ÄKWL ILIAS Etherpad) | DE · 辅助工具回读
+- ieddocs.ethz.ch (ETH Zürich IED Etherpad) | DE · 辅助工具回读
+- etherpad.lernplattform.fah.nrw.de (FAH NRW Etherpad) | DE · 辅助工具回读
+- pad.schmid-translations.com (Schriftdolmetschpad) | DE · 辅助工具回读
+- pad.elearningdienst.de (elearningdienst.de Etherpad) | DE · 辅助工具回读
+- etherpad.develop-modular.com (think modular Etherpad) | EN · 辅助工具回读
+- pad.ppdelft.nl (Piratenpartij Delft Pad) | NL · 辅助工具回读
+- etherpad.specerijen.space (Specerijen Etherpad) | NL · 辅助工具回读
+- abc.daten-sauer.de (Daten-Sauer Etherpad) | DE · 辅助工具回读
+- pad-legacy.someserver.de (Someserver Legacy Etherpad) | DE · 辅助工具回读
+- pad.mikjaer.com (Mikjaer Etherpad) | EN · 辅助工具回读
+- doc.oro-soft.com (Oro-soft Etherpad) | EN · 辅助工具回读
+- etherpad.meier-tkn.de (Meier-TKN Etherpad) | DE · 辅助工具回读
+- etherpad.core.boruapps.com (BoruApps Etherpad) | EN · 辅助工具回读
+- etherpad.immersyv.com (FPOV Immersyv Etherpad) | EN · 辅助工具回读
+- collab.csslabdev.com (CSSLabDev Etherpad) | EN · 辅助工具回读
+- pad.resecurity.com (ReSecurity ThePad Etherpad) | EN · 辅助工具回读
+- pad.eja-aalen.de (EJA-Etherpad Evangelisches Jugendwerk Bezirk Aalen) | DE · 辅助工具回读
+- etherpad.debalance.de (Debalance.de Etherpad) | DE · 辅助工具回读
+- pad.cryptler.com (Cryptler Pads Etherpad) | EN · 辅助工具回读
+- pad.confederationpaysanne.fr (Confédération Paysanne Etherpad) | FR · 辅助工具回读
+- pad.void.gr (Voidpad Etherpad) | EL · 辅助工具回读
+- pad.mikutano.co.tz (eMikutano-Pad Tanzania Etherpad) | SW · 辅助工具回读
+- etherpad.lkcamp.dev (LKCAMP Brazil Etherpad) | PT · 辅助工具回读
+- pad.demokratische-ki.de (Demokratische KI Etherpad) | DE · 辅助工具回读
+- etherpad.hackersanddesigners.nl (Hackers & Designers Etherpad) | NL · 辅助工具回读
+- pad.jnnk.uber.space (Jnnk Uberspace Etherpad) | DE · 辅助工具回读
+- tinycolab.com (Tiny Colab Etherpad) | EN · 辅助工具回读
+- pad.netuk.org (NetUK Etherpad) | EN · 辅助工具回读
+- e.opnxng.com (Opnxng Notes Etherpad) | EN · 辅助工具回读
+- pad.pirateparty.gr (Pirate Party Greece Etherpad) | EL · 辅助工具回读
+- pads.gi.de (Gesellschaft für Informatik Etherpad) | DE · 辅助工具回读
+- pad.finf.uni-hannover.de (Uni Hannover HedgeDoc) | DE · 辅助工具回读
+- pad.htugraz.at (HTU Graz Etherpad) | DE · 辅助工具回读
+- etherpad.uni-due.de (Universität Duisburg-Essen Etherpad) | DE · 辅助工具回读
+- gms-sulzbach.cc (GMS Sulzbach Etherpad) | DE · 辅助工具回读
+- search.2gdigital.com (2G Digital Etherpad) | EN · 辅助工具回读
+- pad.vistream.online (ViStreamPad Etherpad) | DE · 辅助工具回读
+- etherpad.futurecampus.eu (FutureCampus EU Etherpad) | EN · 辅助工具回读
+- digitalhomesteading.net (Digital Homesteading Etherpad) | EN · 辅助工具回读
+- btrvx174.rz.uni-bayreuth.de (Universität Bayreuth Etherpad) | DE · 辅助工具回读
+- etherpad.uni-wuppertal.de (Universität Wuppertal Etherpad) | DE · 辅助工具回读
+- write.udk-berlin.de (UdK Berlin Etherpad) | DE · 辅助工具回读
+- 543976.xyz (My Etherpad Server) | EN · 辅助工具回读
+- ether.migula.net (Migula.net Etherpad) | EN · 辅助工具回读
+- etherpad.rs-kru.de (RS-Kru Etherpad) | DE · 辅助工具回读
+- etherpad.greylightprojects.org (Greylight Projects Etherpad) | EN · 辅助工具回读
+- etherpad.apps.itanord.de (ITAnord Etherpad) | DE · 辅助工具回读
+- etherpad.nvltt.eu (NVLTT EU Etherpad) | EN · 辅助工具回读
+- etherpad.beginnen.org (Angepasste Computertechnik Etherpad) | DE · 辅助工具回读
+- etherpad.apps.in-ulm.de (IN-ULM e.V. Etherpad) | DE · 辅助工具回读
+- etherpad.unredacted.org (Unredacted.org Etherpad) | EN · 辅助工具回读
+- etherpad.gemeinschaftsredaktion.de (Gemeinschaftsredaktion Etherpad) | DE · 辅助工具回读
+- notes.dw.tools (Datawrapper Notes Etherpad) | EN · 辅助工具回读
+- pad.schovat.net (Schovat.net Etherpad) | EN · 辅助工具回读
+- etherpad.juhokusti.fi (Horghpad Etherpad) | EN · 辅助工具回读
+- pad.xes.cat (XES Catalunya Etherpad) | ES · 辅助工具回读
+- etherpad.thesharez.one (TheSharez Etherpad) | EN · 辅助工具回读
+- etherpad.indieweb.org (IndieWeb Etherpad) | EN · 辅助工具回读
+- epad.schule.social (schule.social Etherpad) | DE · 辅助工具回读
+- etherpad.visio.core-us.fr (Core-US France Etherpad) | FR · 辅助工具回读
+- etherpad.systeme-e.de (Evangelische Medienarbeit Etherpad) | DE · 辅助工具回读
+- etherpad.n33.eu (n33.eu Etherpad) | DE · 辅助工具回读
+- pad.gerade.org (Gerade.org Etherpad) | DE · 辅助工具回读
+- etherpad.uschool.vn (uSchool Vietnam Etherpad) | VI · 辅助工具回读
+- pad.energie-partagee.org (Énergie Partagée Etherpad) | FR · 辅助工具回读
+- ether.infho.eu (InfHo Etherpad) | DE · 辅助工具回读
+- pad.fsfw-dresden.de (FSFW Dresden Etherpad) | DE · 辅助工具回读
+- pad.anjara.eu (Anjara Etherpad) | FR · 工具未核实正文
+- pad.redcubesummer.de (RedCubeSummer Etherpad) | DE · 辅助工具回读
+- pad.i2e.fsr.haw-hamburg.de (HAW Hamburg FSR I2E Etherpad) | DE · 辅助工具回读
+- pad.die-linke.cloud (Die Linke Cloud Etherpad) | DE · 辅助工具回读
+- etherpad.geschwinder.net (Geschwinder Etherpad) | DE · 辅助工具回读
+- pad.computhings.be (Computhings Etherpad) | FR · 辅助工具回读
+- devpad.moodle.org (Moodle DevPad Etherpad) | EN · 辅助工具回读
+- pad.jel.gay (Jel.gay Etherpad) | EN · 辅助工具回读
+- pad.paulstefan.de (PaulStefan Etherpad) | DE · 辅助工具回读
+- pads.osp.kitchen (OSP's Etherpad) | EN · 辅助工具回读
+- etherpad.gorans.org (Goran's Etherpad) | EN · 辅助工具回读
+- etherpad.ops.uvlists.org (UVlists.org Etherpad) | EN · 辅助工具回读
+- pad.fablab-neuenstadt.de (FabLab Neuenstadt Etherpad) | DE · 辅助工具回读
+- pad.filai.re (Filai Réunion Etherpad) | FR · 辅助工具回读
+- notes.ohie.org (OpenHIE Notes Etherpad) | EN · 辅助工具回读
+- notes.sh0rt.si (Sh0rt.si Notes Etherpad) | EN · 辅助工具回读
+- pad.telepono.info (Telepono Etherpad) | EN · 辅助工具回读
+- pad.lfavole.fr (Lfavole France Etherpad) | FR · 辅助工具回读
+- etherpad.its.sfu.ca (SFU ITS Etherpad) | EN · 工具未核实正文
+- etherpad.bastli.ethz.ch (Bastli ETH Zürich Etherpad) | DE · 工具未核实正文
+- pads.univ-grenoble-alpes.fr (Etherpad UGA) | FR · 辅助工具回读
+- pad.kmz-emmendingen.de (KMZ Emmendingen Etherpad) | DE · 辅助工具回读
+- pads.congresodelospueblos.net (El Etherpad del C d P) | ES · 辅助工具回读
+- pad.solidaires35.fr (Pads Solidaires 35 Etherpad) | FR · 辅助工具回读
+- etherpad.communitydata.science (Community Data Science Etherpad) | EN · 辅助工具回读
+- pad.gattini.ninja (Gattini Ninja Etherpad) | EN · 辅助工具回读
+- etherpad.osuosl.org (OSUOSL Etherpad) | EN · 辅助工具回读
+- pad.efn.no (EFN Norway Etherpad) | EN · 辅助工具回读
+- hedgedoc.ffmuc.net (FFMUC HedgeDoc) | DE · 辅助工具回读
+- pad.etherpad.org (Etherpad Official) | EN · 辅助工具回读
+- etherpad.lfnetworking.org (LFN Etherpad) | EN · 辅助工具回读
+- tourbe.es (Tourbe.es Etherpad) | ES · 辅助工具回读
+- pad.labjor.unicamp.br (Labjor Unicamp) | PT · 辅助工具回读
+- pad.lassul.us (lassul.us HedgeDoc) | EN · 辅助工具回读
+- md.ccc-mannheim.de (CCC Mannheim) | DE · 辅助工具回读
+- md.warpzone.ms (Warpzone Münster) | DE · 辅助工具回读
+- md.darmstadt.ccc.de (CCC Darmstadt) | DE · 工具未核实正文
+- md.coredump.ch (Coredump Hackerspace) | DE · 辅助工具回读
+- pad.allmende.io (Allmende Pads) | DE · 辅助工具回读
+- pad.mittelab.org (Mittelab Trieste) | IT · 辅助工具回读
+- pad.unistra.fr (Université de Strasbourg) | FR · 辅助工具回读
+- etherpad.fsmpi.rwth-aachen.de (RWTH Aachen FSMPI) | DE · 辅助工具回读
+- pad.crans.org (Crans ENS Paris-Saclay) | FR · 辅助工具回读
+- etherpad.asta.rwth-aachen.de (RWTH Aachen AStA) | DE · 辅助工具回读
+- pad.attraktor.org (Attraktor Hamburg) | DE · 辅助工具回读
+- pad.fablab-nuernberg.de (FabLab Nürnberg) | DE · 辅助工具回读
+- pad.k-space.ee (k-space.ee Tallinn) | EN · 辅助工具回读
+- pad.bitlair.nl (Bitlair Amersfoort) | NL · 辅助工具回读
+- pad.techinc.nl (TechInc Amsterdam) | NL · 辅助工具回读
+- pad.fixme.ch (Fixme Hackerspace) | FR · 辅助工具回读
+- pad.toolbox-bodensee.de (Toolbox Bodensee e.V.) | DE · 辅助工具回读
+- pad.in-berlin.de (IN-Berlin e.V.) | DE · 辅助工具回读
+- pad.kbu.freifunk.net (Freifunk KBU) | DE · 辅助工具回读
+- pad.un-hack-bar.de (UN-Hack-Bar) | DE · 辅助工具回读
+- pad.hacksaar.de (HackSaar) | DE · 辅助工具回读
+- pad.freeshell.de | DE · 辅助工具回读
+- pad.milkywan.fr (MilkyPad) | FR · 辅助工具回读
+- pads.aliens-lyon.fr (AliENS ENS Lyon) | FR · 辅助工具回读
+- pad.asta.uni-luebeck.de | DE · 辅助工具回读
+- pad.kmz-tbb.de | DE · 辅助工具回读
+- pad.adminforge.de | DE · 辅助工具回读
+- pad.ubports.com | EN · 辅助工具回读
+- etherpad.opendev.org | EN · 辅助工具回读
+- pad.fachschaften.org | DE · 辅助工具回读
+- etherpad.opensuse.org | EN · 辅助工具回读
+- pad.freifunk-stuttgart.de | DE · 辅助工具回读
+- pad.sindominio.net | ES · 辅助工具回读
+- etherpad.pp-international.net | EN · 辅助工具回读
+- pad.piratenpartei.at | DE · 辅助工具回读
+- pad.puscii.nl | NL · 工具未核实正文
+- pad.parinux.org | FR · 辅助工具回读
+- pad.coagul.org | FR · 辅助工具回读
+- pad.libre-service.eu | FR · 辅助工具回读
+- pad.tetalab.org | FR · 辅助工具回读
+- pad.stratum0.org | DE · 辅助工具回读
+- pad.kaz.bzh | FR · 辅助工具回读
+- pad.picasoft.net | FR · 辅助工具回读
+- pad.infini.fr | FR · 辅助工具回读
+- pad.sans-nuage.fr | FR · 辅助工具回读
+- pad.lqdn.fr | FR · 辅助工具回读
+- pad.colibris-outilslibres.org | FR · 辅助工具回读
+- pad.gresille.org | FR · 辅助工具回读
+- pad.tetaneutral.net | FR · 辅助工具回读
+- annuel.framapad.org | FR · 辅助工具回读
+- pad.chapril.org | FR · 辅助工具回读
+- board.net | EN · 辅助工具回读
+- pad.disroot.org | EN · 辅助工具回读
+- pad.systemli.org | EN · 工具未核实正文
+- etherpad.wikimedia.org | EN · 工具未核实正文
+- pad.riseup.net | EN · 工具未核实正文
 
 ## 独立博客与出版
+- VoidPaste (voidpaste.com) | EN · 实发已核验
 - Auteng Docs (auteng.ai) | EN · 实发已核验
 - Publish With Chat (publishwith.chat) | EN · 实发已核验
 - Create Web Page (create-web-page.com) | EN · 实发已核验
@@ -145,6 +332,53 @@
 - Matters | EN · 待复核
 - Tumblr | EN · 待复核
 - Write.as | EN · 历史文章可读
+
+## 欧洲协作节点
+- Etherpad · punk.hostim.name | EN · 实发已核验
+- Etherpad · pad.yanapak.org | EN · 实发已核验
+- Etherpad · pad.xpub.nl | NL · 实发已核验
+- Etherpad · pad.sysdream.com | EN · 实发已核验
+- Etherpad · pad.snailbox.de | DE · 实发已核验
+- Etherpad · pad.portal.fzs.de | DE · 实发已核验
+- Etherpad · pad.snowdrift.coop | EN · 实发已核验
+- Etherpad · pad.pirateparty.org.au | EN · 实发已核验
+- Etherpad · pad.schule-bw.de | DE · 实发已核验
+- Etherpad · pad.numericloud.eu | EN · 实发已核验
+- Etherpad · pad.odoo.com | EN · 实发已核验
+- Etherpad · pad.netzguerilla.net | EN · 实发已核验
+- Etherpad · pad.hannes-exner.solutions | EN · 实发已核验
+- Etherpad · pad.ker-redon.fr | FR · 实发已核验
+- Etherpad · pad.maydayrooms.org | EN · 实发已核验
+- Etherpad · pad.dsble.de | DE · 实发已核验
+- Etherpad · pad.it-projects.info | EN · 实发已核验
+- Etherpad · pad.entropy.fi | EN · 实发已核验
+- Etherpad · pad.asta.ostfalia.de | DE · 实发已核验
+- Etherpad · pad.dfjc.ch | DE · 实发已核验
+- Etherpad · pad.defvd.ch | DE · 实发已核验
+- Etherpad · pad-em.inweb.de | DE · 实发已核验
+- Etherpad · pad.arts.ac.uk | EN · 实发已核验
+- Etherpad · pad-public.etsi.org | EN · 实发已核验
+- Etherpad · pad.aktivistisch.de | DE · 实发已核验
+- Etherpad · p.p-node.org | EN · 实发已核验
+- Etherpad · hil-etherpad-01.hawk.de | DE · 实发已核验
+- Etherpad · etherpad.th-brandenburg.de | DE · 实发已核验
+- Etherpad · fb.forma2plus.com | EN · 实发已核验
+- Etherpad · etherpad02.univie.ac.at | DE · 实发已核验
+- Etherpad · etherpad.qbfreak.net | EN · 实发已核验
+- Etherpad · etherpad.teetak.gr | EN · 实发已核验
+- Etherpad · etherpad.production.teamflowhq.com | EN · 实发已核验
+- Etherpad · etherpad.oerdek.com | EN · 实发已核验
+- Etherpad · etherpad.phdarts.eu | EN · 实发已核验
+- Etherpad · etherpad.mur.at | DE · 实发已核验
+- Etherpad · etherpad.p2pu.org | EN · 实发已核验
+- Etherpad · etherpad.k2-jugend.de | DE · 实发已核验
+- Etherpad · etherpad.khsb-berlin.de | DE · 实发已核验
+- Etherpad · etherpad.mtcloud.org | EN · 实发已核验
+- Etherpad · etherpad.intelec.uni-passau.de | DE · 实发已核验
+- Etherpad · etherpad.fachschaften.rwth-aachen.de | DE · 实发已核验
+- Etherpad · etherpad.jr286.net | EN · 实发已核验
+- Etherpad · etherpad.europa-uni.de | DE · 实发已核验
+- Etherpad · bstest-rmq.biz-suite.de | DE · 实发已核验
 
 ## 极客代码与分发
 - TextDB | ZH · 辅助工具回读
@@ -578,237 +812,6 @@
 - Mastodon ieji.de | DE · 待复核
 - Mastodon tilde.zone | EN · 待复核
 - Telegraph (×20语言) | EN · 实发已核验
-
-## 开源协同 Etherpad
-- hedgedoc.c3d2.de | DE · 工具未核实正文
-- pad.ini.hu-berlin.de | DE · 辅助工具回读
-- pad.queerweg.de | DE · 辅助工具回读
-- pad.godot.foundation | EN · 辅助工具回读
-- pad.yeswiki.net | EN · 辅助工具回读
-- pad.apps.mzclp.de | DE · 辅助工具回读
-- ep.mafiasi.de | DE · 辅助工具回读
-- pad.wechange.de | DE · 辅助工具回读
-- pad.technikkultur-erfurt.de | DE · 辅助工具回读
-- pad.ghlm.fr | FR · 辅助工具回读
-- etherpad.bildung-rp.de | DE · 辅助工具回读
-- inetpad.informatik.htw-dresden.de | DE · 辅助工具回读
-- pad.philipphinz.eu | EN · 辅助工具回读
-- epad-1rz.itmz.hs-rm.de | DE · 辅助工具回读
-- pad.dresi.wtf | EN · 辅助工具回读
-- pad.quarterm.de | DE · 辅助工具回读
-- ipad.informatik.htw-dresden.de | DE · 辅助工具回读
-- pad-test.someserver.de | DE · 辅助工具回读
-- pad.rpi-virtuell.de | DE · 辅助工具回读
-- etherpad.servus.at | DE · 辅助工具回读
-- pad.parley.be | EN · 辅助工具回读
-- etherpad.studiumdigitale.uni-frankfurt.de | DE · 辅助工具回读
-- etherpad.eloc-www.uni-wuppertal.de | DE · 辅助工具回读
-- pad.workshopproject.wiki | EN · 辅助工具回读
-- pad.pnpde.social | EN · 辅助工具回读
-- pad.yauter.net | EN · 辅助工具回读
-- etherpad.i0.tf | EN · 辅助工具回读
-- pad.tyk.nu | EN · 辅助工具回读
-- pad.fs-et.de | DE · 辅助工具回读
-- etherpad.in2p3.fr | FR · 辅助工具回读
-- planning.allisrael.news | EN · 辅助工具回读
-- lw-pad.hosting.uni-hildesheim.de | DE · 辅助工具回读
-- etherpad.ibn.ie | EN · 辅助工具回读
-- etherpad.janun.de | DE · 辅助工具回读
-- etherpad-7wlje-u40674.vm.elestio.app | EN · 辅助工具回读
-- pad.elumeo.com | EN · 辅助工具回读
-- etherpad.blablalinux.be | EN · 工具未核实正文
-- coolguycolin.duckdns.org | EN · 辅助工具回读
-- etherpad.biz-suite.io | EN · 辅助工具回读
-- notes.openmrs.org | EN · 辅助工具回读
-- etherpad.ecedon.uni-oldenburg.de | DE · 辅助工具回读
-- etherpad.canvas.sfu.ca | EN · 辅助工具回读
-- giapad.dev.mur.at | DE · 辅助工具回读
-- etherpad-new.its.sfu.ca | EN · 辅助工具回读
-- pad.r010.space | EN · 辅助工具回读
-- etherpad.mnag.ch | EN · 辅助工具回读
-- pads.relearn.be | EN · 辅助工具回读
-- pad.gfsc.community (Geeks for Social Change HedgeDoc) | EN · 辅助工具回读
-- etherpad.coachzone.info (CoachZone Etherpad) | DE · 辅助工具回读
-- pad.lenfant.eu (L'Enfant Etherpad) | FR · 辅助工具回读
-- ether.kp-idvs.de (Ko-Pad Etherpad) | DE · 辅助工具回读
-- pad.ea.rkmuc.de (Rotes Kreuz München Etherpad) | DE · 辅助工具回读
-- pad.ffdus.de (Freifunk Düsseldorf Etherpad) | DE · 辅助工具回读
-- pad.webconex.io (Webconex Pad Etherpad) | FR · 辅助工具回读
-- etherpad.studicloud.uni-rostock.de (Uni Rostock StudiCloud Etherpad) | DE · 辅助工具回读
-- epad.hs-rm.de (HS RheinMain Etherpad) | DE · 辅助工具回读
-- pad.kmz-hok.de (KMZ Hohenlohekreis Etherpad) | DE · 辅助工具回读
-- pad.kolleegium.ch (Kolleegium Schweiz Etherpad) | DE · 辅助工具回读
-- pad.opentechstrategies.com (Open Tech Strategies Etherpad) | EN · 工具未核实正文
-- pad.paul.zhdk.ch (ZHdK Etherpad Paul) | DE · 辅助工具回读
-- pad.gym-hartberg.ac.at (GymPad Hartberg) | DE · 辅助工具回读
-- pad.leiden.digital (Leiden Digital Etherpad) | NL · 辅助工具回读
-- e-learning.iww.thm.de (THM Etherpad) | DE · 辅助工具回读
-- pad.sesamath.net (Sésamath Etherpad) | FR · 辅助工具回读
-- pad.inf.re (Inf.re Etherpad) | FR · 辅助工具回读
-- pad.drk-education.de (DRK Education Etherpad) | DE · 辅助工具回读
-- etherpad.avf-works.de (AVF Works Etherpad) | DE · 辅助工具回读
-- etherpad.ag-technik.de (AG-Technik Etherpad) | DE · 辅助工具回读
-- etherpad.spracheninstitut.eu (Spracheninstitut Etherpad) | DE · 辅助工具回读
-- etherpad.hawk.de (HAWK Hochschule Etherpad) | DE · 辅助工具回读
-- etherpad.dialogueperspectives.org (Dialogue Perspectives Etherpad) | EN · 辅助工具回读
-- ep.ilias.aekwl.de (ÄKWL ILIAS Etherpad) | DE · 辅助工具回读
-- ieddocs.ethz.ch (ETH Zürich IED Etherpad) | DE · 辅助工具回读
-- etherpad.lernplattform.fah.nrw.de (FAH NRW Etherpad) | DE · 辅助工具回读
-- pad.schmid-translations.com (Schriftdolmetschpad) | DE · 辅助工具回读
-- pad.elearningdienst.de (elearningdienst.de Etherpad) | DE · 辅助工具回读
-- etherpad.develop-modular.com (think modular Etherpad) | EN · 辅助工具回读
-- pad.ppdelft.nl (Piratenpartij Delft Pad) | NL · 辅助工具回读
-- etherpad.specerijen.space (Specerijen Etherpad) | NL · 辅助工具回读
-- abc.daten-sauer.de (Daten-Sauer Etherpad) | DE · 辅助工具回读
-- pad-legacy.someserver.de (Someserver Legacy Etherpad) | DE · 辅助工具回读
-- pad.mikjaer.com (Mikjaer Etherpad) | EN · 辅助工具回读
-- doc.oro-soft.com (Oro-soft Etherpad) | EN · 辅助工具回读
-- etherpad.meier-tkn.de (Meier-TKN Etherpad) | DE · 辅助工具回读
-- etherpad.core.boruapps.com (BoruApps Etherpad) | EN · 辅助工具回读
-- etherpad.immersyv.com (FPOV Immersyv Etherpad) | EN · 辅助工具回读
-- collab.csslabdev.com (CSSLabDev Etherpad) | EN · 辅助工具回读
-- pad.resecurity.com (ReSecurity ThePad Etherpad) | EN · 辅助工具回读
-- pad.eja-aalen.de (EJA-Etherpad Evangelisches Jugendwerk Bezirk Aalen) | DE · 辅助工具回读
-- etherpad.debalance.de (Debalance.de Etherpad) | DE · 辅助工具回读
-- pad.cryptler.com (Cryptler Pads Etherpad) | EN · 辅助工具回读
-- pad.confederationpaysanne.fr (Confédération Paysanne Etherpad) | FR · 辅助工具回读
-- pad.void.gr (Voidpad Etherpad) | EL · 辅助工具回读
-- pad.mikutano.co.tz (eMikutano-Pad Tanzania Etherpad) | SW · 辅助工具回读
-- etherpad.lkcamp.dev (LKCAMP Brazil Etherpad) | PT · 辅助工具回读
-- pad.demokratische-ki.de (Demokratische KI Etherpad) | DE · 辅助工具回读
-- etherpad.hackersanddesigners.nl (Hackers & Designers Etherpad) | NL · 辅助工具回读
-- pad.jnnk.uber.space (Jnnk Uberspace Etherpad) | DE · 辅助工具回读
-- tinycolab.com (Tiny Colab Etherpad) | EN · 辅助工具回读
-- pad.netuk.org (NetUK Etherpad) | EN · 辅助工具回读
-- e.opnxng.com (Opnxng Notes Etherpad) | EN · 辅助工具回读
-- pad.pirateparty.gr (Pirate Party Greece Etherpad) | EL · 辅助工具回读
-- pads.gi.de (Gesellschaft für Informatik Etherpad) | DE · 辅助工具回读
-- pad.finf.uni-hannover.de (Uni Hannover HedgeDoc) | DE · 辅助工具回读
-- pad.htugraz.at (HTU Graz Etherpad) | DE · 辅助工具回读
-- etherpad.uni-due.de (Universität Duisburg-Essen Etherpad) | DE · 辅助工具回读
-- gms-sulzbach.cc (GMS Sulzbach Etherpad) | DE · 辅助工具回读
-- search.2gdigital.com (2G Digital Etherpad) | EN · 辅助工具回读
-- pad.vistream.online (ViStreamPad Etherpad) | DE · 辅助工具回读
-- etherpad.futurecampus.eu (FutureCampus EU Etherpad) | EN · 辅助工具回读
-- digitalhomesteading.net (Digital Homesteading Etherpad) | EN · 辅助工具回读
-- btrvx174.rz.uni-bayreuth.de (Universität Bayreuth Etherpad) | DE · 辅助工具回读
-- etherpad.uni-wuppertal.de (Universität Wuppertal Etherpad) | DE · 辅助工具回读
-- write.udk-berlin.de (UdK Berlin Etherpad) | DE · 辅助工具回读
-- 543976.xyz (My Etherpad Server) | EN · 辅助工具回读
-- ether.migula.net (Migula.net Etherpad) | EN · 辅助工具回读
-- etherpad.rs-kru.de (RS-Kru Etherpad) | DE · 辅助工具回读
-- etherpad.greylightprojects.org (Greylight Projects Etherpad) | EN · 辅助工具回读
-- etherpad.apps.itanord.de (ITAnord Etherpad) | DE · 辅助工具回读
-- etherpad.nvltt.eu (NVLTT EU Etherpad) | EN · 辅助工具回读
-- etherpad.beginnen.org (Angepasste Computertechnik Etherpad) | DE · 辅助工具回读
-- etherpad.apps.in-ulm.de (IN-ULM e.V. Etherpad) | DE · 辅助工具回读
-- etherpad.unredacted.org (Unredacted.org Etherpad) | EN · 辅助工具回读
-- etherpad.gemeinschaftsredaktion.de (Gemeinschaftsredaktion Etherpad) | DE · 辅助工具回读
-- notes.dw.tools (Datawrapper Notes Etherpad) | EN · 辅助工具回读
-- pad.schovat.net (Schovat.net Etherpad) | EN · 辅助工具回读
-- etherpad.juhokusti.fi (Horghpad Etherpad) | EN · 辅助工具回读
-- pad.xes.cat (XES Catalunya Etherpad) | ES · 辅助工具回读
-- etherpad.thesharez.one (TheSharez Etherpad) | EN · 辅助工具回读
-- etherpad.indieweb.org (IndieWeb Etherpad) | EN · 辅助工具回读
-- epad.schule.social (schule.social Etherpad) | DE · 辅助工具回读
-- etherpad.visio.core-us.fr (Core-US France Etherpad) | FR · 辅助工具回读
-- etherpad.systeme-e.de (Evangelische Medienarbeit Etherpad) | DE · 辅助工具回读
-- etherpad.n33.eu (n33.eu Etherpad) | DE · 辅助工具回读
-- pad.gerade.org (Gerade.org Etherpad) | DE · 辅助工具回读
-- etherpad.uschool.vn (uSchool Vietnam Etherpad) | VI · 辅助工具回读
-- pad.energie-partagee.org (Énergie Partagée Etherpad) | FR · 辅助工具回读
-- ether.infho.eu (InfHo Etherpad) | DE · 辅助工具回读
-- pad.fsfw-dresden.de (FSFW Dresden Etherpad) | DE · 辅助工具回读
-- pad.anjara.eu (Anjara Etherpad) | FR · 工具未核实正文
-- pad.redcubesummer.de (RedCubeSummer Etherpad) | DE · 辅助工具回读
-- pad.i2e.fsr.haw-hamburg.de (HAW Hamburg FSR I2E Etherpad) | DE · 辅助工具回读
-- pad.die-linke.cloud (Die Linke Cloud Etherpad) | DE · 辅助工具回读
-- etherpad.geschwinder.net (Geschwinder Etherpad) | DE · 辅助工具回读
-- pad.computhings.be (Computhings Etherpad) | FR · 辅助工具回读
-- devpad.moodle.org (Moodle DevPad Etherpad) | EN · 辅助工具回读
-- pad.jel.gay (Jel.gay Etherpad) | EN · 辅助工具回读
-- pad.paulstefan.de (PaulStefan Etherpad) | DE · 辅助工具回读
-- pads.osp.kitchen (OSP's Etherpad) | EN · 辅助工具回读
-- etherpad.gorans.org (Goran's Etherpad) | EN · 辅助工具回读
-- etherpad.ops.uvlists.org (UVlists.org Etherpad) | EN · 辅助工具回读
-- pad.fablab-neuenstadt.de (FabLab Neuenstadt Etherpad) | DE · 辅助工具回读
-- pad.filai.re (Filai Réunion Etherpad) | FR · 辅助工具回读
-- notes.ohie.org (OpenHIE Notes Etherpad) | EN · 辅助工具回读
-- notes.sh0rt.si (Sh0rt.si Notes Etherpad) | EN · 辅助工具回读
-- pad.telepono.info (Telepono Etherpad) | EN · 辅助工具回读
-- pad.lfavole.fr (Lfavole France Etherpad) | FR · 辅助工具回读
-- etherpad.its.sfu.ca (SFU ITS Etherpad) | EN · 工具未核实正文
-- etherpad.bastli.ethz.ch (Bastli ETH Zürich Etherpad) | DE · 工具未核实正文
-- pads.univ-grenoble-alpes.fr (Etherpad UGA) | FR · 辅助工具回读
-- pad.kmz-emmendingen.de (KMZ Emmendingen Etherpad) | DE · 辅助工具回读
-- pads.congresodelospueblos.net (El Etherpad del C d P) | ES · 辅助工具回读
-- pad.solidaires35.fr (Pads Solidaires 35 Etherpad) | FR · 辅助工具回读
-- etherpad.communitydata.science (Community Data Science Etherpad) | EN · 辅助工具回读
-- pad.gattini.ninja (Gattini Ninja Etherpad) | EN · 辅助工具回读
-- etherpad.osuosl.org (OSUOSL Etherpad) | EN · 辅助工具回读
-- pad.efn.no (EFN Norway Etherpad) | EN · 辅助工具回读
-- hedgedoc.ffmuc.net (FFMUC HedgeDoc) | DE · 辅助工具回读
-- pad.etherpad.org (Etherpad Official) | EN · 辅助工具回读
-- etherpad.lfnetworking.org (LFN Etherpad) | EN · 辅助工具回读
-- tourbe.es (Tourbe.es Etherpad) | ES · 辅助工具回读
-- pad.labjor.unicamp.br (Labjor Unicamp) | PT · 辅助工具回读
-- pad.lassul.us (lassul.us HedgeDoc) | EN · 辅助工具回读
-- md.ccc-mannheim.de (CCC Mannheim) | DE · 辅助工具回读
-- md.warpzone.ms (Warpzone Münster) | DE · 辅助工具回读
-- md.darmstadt.ccc.de (CCC Darmstadt) | DE · 工具未核实正文
-- md.coredump.ch (Coredump Hackerspace) | DE · 辅助工具回读
-- pad.allmende.io (Allmende Pads) | DE · 辅助工具回读
-- pad.mittelab.org (Mittelab Trieste) | IT · 辅助工具回读
-- pad.unistra.fr (Université de Strasbourg) | FR · 辅助工具回读
-- etherpad.fsmpi.rwth-aachen.de (RWTH Aachen FSMPI) | DE · 辅助工具回读
-- pad.crans.org (Crans ENS Paris-Saclay) | FR · 辅助工具回读
-- etherpad.asta.rwth-aachen.de (RWTH Aachen AStA) | DE · 辅助工具回读
-- pad.attraktor.org (Attraktor Hamburg) | DE · 辅助工具回读
-- pad.fablab-nuernberg.de (FabLab Nürnberg) | DE · 辅助工具回读
-- pad.k-space.ee (k-space.ee Tallinn) | EN · 辅助工具回读
-- pad.bitlair.nl (Bitlair Amersfoort) | NL · 辅助工具回读
-- pad.techinc.nl (TechInc Amsterdam) | NL · 辅助工具回读
-- pad.fixme.ch (Fixme Hackerspace) | FR · 辅助工具回读
-- pad.toolbox-bodensee.de (Toolbox Bodensee e.V.) | DE · 辅助工具回读
-- pad.in-berlin.de (IN-Berlin e.V.) | DE · 辅助工具回读
-- pad.kbu.freifunk.net (Freifunk KBU) | DE · 辅助工具回读
-- pad.un-hack-bar.de (UN-Hack-Bar) | DE · 辅助工具回读
-- pad.hacksaar.de (HackSaar) | DE · 辅助工具回读
-- pad.freeshell.de | DE · 辅助工具回读
-- pad.milkywan.fr (MilkyPad) | FR · 辅助工具回读
-- pads.aliens-lyon.fr (AliENS ENS Lyon) | FR · 辅助工具回读
-- pad.asta.uni-luebeck.de | DE · 辅助工具回读
-- pad.kmz-tbb.de | DE · 辅助工具回读
-- pad.adminforge.de | DE · 辅助工具回读
-- pad.ubports.com | EN · 辅助工具回读
-- etherpad.opendev.org | EN · 辅助工具回读
-- pad.fachschaften.org | DE · 辅助工具回读
-- etherpad.opensuse.org | EN · 辅助工具回读
-- pad.freifunk-stuttgart.de | DE · 辅助工具回读
-- pad.sindominio.net | ES · 辅助工具回读
-- etherpad.pp-international.net | EN · 辅助工具回读
-- pad.piratenpartei.at | DE · 辅助工具回读
-- pad.puscii.nl | NL · 工具未核实正文
-- pad.parinux.org | FR · 辅助工具回读
-- pad.coagul.org | FR · 辅助工具回读
-- pad.libre-service.eu | FR · 辅助工具回读
-- pad.tetalab.org | FR · 辅助工具回读
-- pad.stratum0.org | DE · 辅助工具回读
-- pad.kaz.bzh | FR · 辅助工具回读
-- pad.picasoft.net | FR · 辅助工具回读
-- pad.infini.fr | FR · 辅助工具回读
-- pad.sans-nuage.fr | FR · 辅助工具回读
-- pad.lqdn.fr | FR · 辅助工具回读
-- pad.colibris-outilslibres.org | FR · 辅助工具回读
-- pad.gresille.org | FR · 辅助工具回读
-- pad.tetaneutral.net | FR · 辅助工具回读
-- annuel.framapad.org | FR · 辅助工具回读
-- pad.chapril.org | FR · 辅助工具回读
-- board.net | EN · 辅助工具回读
-- pad.disroot.org | EN · 辅助工具回读
-- pad.systemli.org | EN · 工具未核实正文
-- etherpad.wikimedia.org | EN · 工具未核实正文
-- pad.riseup.net | EN · 工具未核实正文
 
 ## 顶级开发者生态
 - mongoplayground.net (Mongo Playground) | EN · 辅助工具回读
