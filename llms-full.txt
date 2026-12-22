@@ -1,1216 +1,1308 @@
 # Psyverse Platforms
 
-> 目录共 1,157 条。实发已核验 128 条，历史文章可读 3 条，辅助工具回读 293 条，工具未核实正文 100 条，合并或镜像 201 条，待复核 40 条，旧回执超期 98 条，储备资源 294 条。仅有新发布回执且匿名回读正文匹配的平台计入 1,000 个平台目标。 储备资源中含 39 个作者入口候选，尚未通过实发验证。
+> 全球内容分发平台与创作者社区目录。截至 2026-12-22 21:45，目录共 1,157 条，分为 28 类。其中 128 条有新发布回执，且未登录时读到的正文与发布内容一致。
+
+按发布渠道计数。不同站点托管的协作工具可分别核验，同一入口的镜像不重复计数。实发是累计记录，投稿权限和链接有效期可能变化。
+
+实发已核验 128 条，历史文章可读 3 条，辅助工具回读 293 条，工具未核实正文 100 条，合并或镜像 201 条，待复核 40 条，旧回执超期 98 条，储备资源 294 条。储备中含 39 个作者入口候选，尚未通过实发验证。
+
+## 查询与核验
+- [核验标准与历史回执](https://platforms.psyverse.fun/verification.html)
+- [平台搜索与筛选](https://platforms.psyverse.fun/)
 
 ## 开源协同 Etherpad
-- Etherpad · pad.indie.host | FR · 实发已核验
-- Etherpad · pad.eigenlab.org | EN · 实发已核验
-- Etherpad · pads.brainstore.com | EN · 实发已核验
-- Etherpad · pad.die-partei.net | DE · 实发已核验
-- Etherpad · unserpad.de | DE · 实发已核验
-- Etherpad · scribora.co | EN · 实发已核验
-- Etherpad · pads.ccc-ch.ch | DE · 实发已核验
-- Etherpad · pad.churchx.de | DE · 实发已核验
-- Etherpad · pad.michalon.eu | FR · 实发已核验
-- hedgedoc.c3d2.de | DE · 工具未核实正文
-- pad.ini.hu-berlin.de | DE · 辅助工具回读
-- pad.queerweg.de | DE · 辅助工具回读
-- pad.godot.foundation | EN · 辅助工具回读
-- pad.yeswiki.net | EN · 辅助工具回读
-- pad.apps.mzclp.de | DE · 辅助工具回读
-- ep.mafiasi.de | DE · 辅助工具回读
-- pad.wechange.de | DE · 辅助工具回读
-- pad.technikkultur-erfurt.de | DE · 辅助工具回读
-- pad.ghlm.fr | FR · 辅助工具回读
-- etherpad.bildung-rp.de | DE · 辅助工具回读
-- inetpad.informatik.htw-dresden.de | DE · 辅助工具回读
-- pad.philipphinz.eu | EN · 辅助工具回读
-- epad-1rz.itmz.hs-rm.de | DE · 辅助工具回读
-- pad.dresi.wtf | EN · 辅助工具回读
-- pad.quarterm.de | DE · 辅助工具回读
-- ipad.informatik.htw-dresden.de | DE · 辅助工具回读
-- pad-test.someserver.de | DE · 辅助工具回读
-- pad.rpi-virtuell.de | DE · 辅助工具回读
-- etherpad.servus.at | DE · 辅助工具回读
-- pad.parley.be | EN · 辅助工具回读
-- etherpad.studiumdigitale.uni-frankfurt.de | DE · 辅助工具回读
-- etherpad.eloc-www.uni-wuppertal.de | DE · 辅助工具回读
-- pad.workshopproject.wiki | EN · 辅助工具回读
-- pad.pnpde.social | EN · 辅助工具回读
-- pad.yauter.net | EN · 辅助工具回读
-- etherpad.i0.tf | EN · 辅助工具回读
-- pad.tyk.nu | EN · 辅助工具回读
-- pad.fs-et.de | DE · 辅助工具回读
-- etherpad.in2p3.fr | FR · 辅助工具回读
-- planning.allisrael.news | EN · 辅助工具回读
-- lw-pad.hosting.uni-hildesheim.de | DE · 辅助工具回读
-- etherpad.ibn.ie | EN · 辅助工具回读
-- etherpad.janun.de | DE · 辅助工具回读
-- etherpad-7wlje-u40674.vm.elestio.app | EN · 辅助工具回读
-- pad.elumeo.com | EN · 辅助工具回读
-- etherpad.blablalinux.be | EN · 工具未核实正文
-- coolguycolin.duckdns.org | EN · 辅助工具回读
-- etherpad.biz-suite.io | EN · 辅助工具回读
-- notes.openmrs.org | EN · 辅助工具回读
-- etherpad.ecedon.uni-oldenburg.de | DE · 辅助工具回读
-- etherpad.canvas.sfu.ca | EN · 辅助工具回读
-- giapad.dev.mur.at | DE · 辅助工具回读
-- etherpad-new.its.sfu.ca | EN · 辅助工具回读
-- pad.r010.space | EN · 辅助工具回读
-- etherpad.mnag.ch | EN · 辅助工具回读
-- pads.relearn.be | EN · 辅助工具回读
-- pad.gfsc.community (Geeks for Social Change HedgeDoc) | EN · 辅助工具回读
-- etherpad.coachzone.info (CoachZone Etherpad) | DE · 辅助工具回读
-- pad.lenfant.eu (L'Enfant Etherpad) | FR · 辅助工具回读
-- ether.kp-idvs.de (Ko-Pad Etherpad) | DE · 辅助工具回读
-- pad.ea.rkmuc.de (Rotes Kreuz München Etherpad) | DE · 辅助工具回读
-- pad.ffdus.de (Freifunk Düsseldorf Etherpad) | DE · 辅助工具回读
-- pad.webconex.io (Webconex Pad Etherpad) | FR · 辅助工具回读
-- etherpad.studicloud.uni-rostock.de (Uni Rostock StudiCloud Etherpad) | DE · 辅助工具回读
-- epad.hs-rm.de (HS RheinMain Etherpad) | DE · 辅助工具回读
-- pad.kmz-hok.de (KMZ Hohenlohekreis Etherpad) | DE · 辅助工具回读
-- pad.kolleegium.ch (Kolleegium Schweiz Etherpad) | DE · 辅助工具回读
-- pad.opentechstrategies.com (Open Tech Strategies Etherpad) | EN · 工具未核实正文
-- pad.paul.zhdk.ch (ZHdK Etherpad Paul) | DE · 辅助工具回读
-- pad.gym-hartberg.ac.at (GymPad Hartberg) | DE · 辅助工具回读
-- pad.leiden.digital (Leiden Digital Etherpad) | NL · 辅助工具回读
-- e-learning.iww.thm.de (THM Etherpad) | DE · 辅助工具回读
-- pad.sesamath.net (Sésamath Etherpad) | FR · 辅助工具回读
-- pad.inf.re (Inf.re Etherpad) | FR · 辅助工具回读
-- pad.drk-education.de (DRK Education Etherpad) | DE · 辅助工具回读
-- etherpad.avf-works.de (AVF Works Etherpad) | DE · 辅助工具回读
-- etherpad.ag-technik.de (AG-Technik Etherpad) | DE · 辅助工具回读
-- etherpad.spracheninstitut.eu (Spracheninstitut Etherpad) | DE · 辅助工具回读
-- etherpad.hawk.de (HAWK Hochschule Etherpad) | DE · 辅助工具回读
-- etherpad.dialogueperspectives.org (Dialogue Perspectives Etherpad) | EN · 辅助工具回读
-- ep.ilias.aekwl.de (ÄKWL ILIAS Etherpad) | DE · 辅助工具回读
-- ieddocs.ethz.ch (ETH Zürich IED Etherpad) | DE · 辅助工具回读
-- etherpad.lernplattform.fah.nrw.de (FAH NRW Etherpad) | DE · 辅助工具回读
-- pad.schmid-translations.com (Schriftdolmetschpad) | DE · 辅助工具回读
-- pad.elearningdienst.de (elearningdienst.de Etherpad) | DE · 辅助工具回读
-- etherpad.develop-modular.com (think modular Etherpad) | EN · 辅助工具回读
-- pad.ppdelft.nl (Piratenpartij Delft Pad) | NL · 辅助工具回读
-- etherpad.specerijen.space (Specerijen Etherpad) | NL · 辅助工具回读
-- abc.daten-sauer.de (Daten-Sauer Etherpad) | DE · 辅助工具回读
-- pad-legacy.someserver.de (Someserver Legacy Etherpad) | DE · 辅助工具回读
-- pad.mikjaer.com (Mikjaer Etherpad) | EN · 辅助工具回读
-- doc.oro-soft.com (Oro-soft Etherpad) | EN · 辅助工具回读
-- etherpad.meier-tkn.de (Meier-TKN Etherpad) | DE · 辅助工具回读
-- etherpad.core.boruapps.com (BoruApps Etherpad) | EN · 辅助工具回读
-- etherpad.immersyv.com (FPOV Immersyv Etherpad) | EN · 辅助工具回读
-- collab.csslabdev.com (CSSLabDev Etherpad) | EN · 辅助工具回读
-- pad.resecurity.com (ReSecurity ThePad Etherpad) | EN · 辅助工具回读
-- pad.eja-aalen.de (EJA-Etherpad Evangelisches Jugendwerk Bezirk Aalen) | DE · 辅助工具回读
-- etherpad.debalance.de (Debalance.de Etherpad) | DE · 辅助工具回读
-- pad.cryptler.com (Cryptler Pads Etherpad) | EN · 辅助工具回读
-- pad.confederationpaysanne.fr (Confédération Paysanne Etherpad) | FR · 辅助工具回读
-- pad.void.gr (Voidpad Etherpad) | EL · 辅助工具回读
-- pad.mikutano.co.tz (eMikutano-Pad Tanzania Etherpad) | SW · 辅助工具回读
-- etherpad.lkcamp.dev (LKCAMP Brazil Etherpad) | PT · 辅助工具回读
-- pad.demokratische-ki.de (Demokratische KI Etherpad) | DE · 辅助工具回读
-- etherpad.hackersanddesigners.nl (Hackers & Designers Etherpad) | NL · 辅助工具回读
-- pad.jnnk.uber.space (Jnnk Uberspace Etherpad) | DE · 辅助工具回读
-- tinycolab.com (Tiny Colab Etherpad) | EN · 辅助工具回读
-- pad.netuk.org (NetUK Etherpad) | EN · 辅助工具回读
-- e.opnxng.com (Opnxng Notes Etherpad) | EN · 辅助工具回读
-- pad.pirateparty.gr (Pirate Party Greece Etherpad) | EL · 辅助工具回读
-- pads.gi.de (Gesellschaft für Informatik Etherpad) | DE · 辅助工具回读
-- pad.finf.uni-hannover.de (Uni Hannover HedgeDoc) | DE · 辅助工具回读
-- pad.htugraz.at (HTU Graz Etherpad) | DE · 辅助工具回读
-- etherpad.uni-due.de (Universität Duisburg-Essen Etherpad) | DE · 辅助工具回读
-- gms-sulzbach.cc (GMS Sulzbach Etherpad) | DE · 辅助工具回读
-- search.2gdigital.com (2G Digital Etherpad) | EN · 辅助工具回读
-- pad.vistream.online (ViStreamPad Etherpad) | DE · 辅助工具回读
-- etherpad.futurecampus.eu (FutureCampus EU Etherpad) | EN · 辅助工具回读
-- digitalhomesteading.net (Digital Homesteading Etherpad) | EN · 辅助工具回读
-- btrvx174.rz.uni-bayreuth.de (Universität Bayreuth Etherpad) | DE · 辅助工具回读
-- etherpad.uni-wuppertal.de (Universität Wuppertal Etherpad) | DE · 辅助工具回读
-- write.udk-berlin.de (UdK Berlin Etherpad) | DE · 辅助工具回读
-- 543976.xyz (My Etherpad Server) | EN · 辅助工具回读
-- ether.migula.net (Migula.net Etherpad) | EN · 辅助工具回读
-- etherpad.rs-kru.de (RS-Kru Etherpad) | DE · 辅助工具回读
-- etherpad.greylightprojects.org (Greylight Projects Etherpad) | EN · 辅助工具回读
-- etherpad.apps.itanord.de (ITAnord Etherpad) | DE · 辅助工具回读
-- etherpad.nvltt.eu (NVLTT EU Etherpad) | EN · 辅助工具回读
-- etherpad.beginnen.org (Angepasste Computertechnik Etherpad) | DE · 辅助工具回读
-- etherpad.apps.in-ulm.de (IN-ULM e.V. Etherpad) | DE · 辅助工具回读
-- etherpad.unredacted.org (Unredacted.org Etherpad) | EN · 辅助工具回读
-- etherpad.gemeinschaftsredaktion.de (Gemeinschaftsredaktion Etherpad) | DE · 辅助工具回读
-- notes.dw.tools (Datawrapper Notes Etherpad) | EN · 辅助工具回读
-- pad.schovat.net (Schovat.net Etherpad) | EN · 辅助工具回读
-- etherpad.juhokusti.fi (Horghpad Etherpad) | EN · 辅助工具回读
-- pad.xes.cat (XES Catalunya Etherpad) | ES · 辅助工具回读
-- etherpad.thesharez.one (TheSharez Etherpad) | EN · 辅助工具回读
-- etherpad.indieweb.org (IndieWeb Etherpad) | EN · 辅助工具回读
-- epad.schule.social (schule.social Etherpad) | DE · 辅助工具回读
-- etherpad.visio.core-us.fr (Core-US France Etherpad) | FR · 辅助工具回读
-- etherpad.systeme-e.de (Evangelische Medienarbeit Etherpad) | DE · 辅助工具回读
-- etherpad.n33.eu (n33.eu Etherpad) | DE · 辅助工具回读
-- pad.gerade.org (Gerade.org Etherpad) | DE · 辅助工具回读
-- etherpad.uschool.vn (uSchool Vietnam Etherpad) | VI · 辅助工具回读
-- pad.energie-partagee.org (Énergie Partagée Etherpad) | FR · 辅助工具回读
-- ether.infho.eu (InfHo Etherpad) | DE · 辅助工具回读
-- pad.fsfw-dresden.de (FSFW Dresden Etherpad) | DE · 辅助工具回读
-- pad.anjara.eu (Anjara Etherpad) | FR · 工具未核实正文
-- pad.redcubesummer.de (RedCubeSummer Etherpad) | DE · 辅助工具回读
-- pad.i2e.fsr.haw-hamburg.de (HAW Hamburg FSR I2E Etherpad) | DE · 辅助工具回读
-- pad.die-linke.cloud (Die Linke Cloud Etherpad) | DE · 辅助工具回读
-- etherpad.geschwinder.net (Geschwinder Etherpad) | DE · 辅助工具回读
-- pad.computhings.be (Computhings Etherpad) | FR · 辅助工具回读
-- devpad.moodle.org (Moodle DevPad Etherpad) | EN · 辅助工具回读
-- pad.jel.gay (Jel.gay Etherpad) | EN · 辅助工具回读
-- pad.paulstefan.de (PaulStefan Etherpad) | DE · 辅助工具回读
-- pads.osp.kitchen (OSP's Etherpad) | EN · 辅助工具回读
-- etherpad.gorans.org (Goran's Etherpad) | EN · 辅助工具回读
-- etherpad.ops.uvlists.org (UVlists.org Etherpad) | EN · 辅助工具回读
-- pad.fablab-neuenstadt.de (FabLab Neuenstadt Etherpad) | DE · 辅助工具回读
-- pad.filai.re (Filai Réunion Etherpad) | FR · 辅助工具回读
-- notes.ohie.org (OpenHIE Notes Etherpad) | EN · 辅助工具回读
-- notes.sh0rt.si (Sh0rt.si Notes Etherpad) | EN · 辅助工具回读
-- pad.telepono.info (Telepono Etherpad) | EN · 辅助工具回读
-- pad.lfavole.fr (Lfavole France Etherpad) | FR · 辅助工具回读
-- etherpad.its.sfu.ca (SFU ITS Etherpad) | EN · 工具未核实正文
-- etherpad.bastli.ethz.ch (Bastli ETH Zürich Etherpad) | DE · 工具未核实正文
-- pads.univ-grenoble-alpes.fr (Etherpad UGA) | FR · 辅助工具回读
-- pad.kmz-emmendingen.de (KMZ Emmendingen Etherpad) | DE · 辅助工具回读
-- pads.congresodelospueblos.net (El Etherpad del C d P) | ES · 辅助工具回读
-- pad.solidaires35.fr (Pads Solidaires 35 Etherpad) | FR · 辅助工具回读
-- etherpad.communitydata.science (Community Data Science Etherpad) | EN · 辅助工具回读
-- pad.gattini.ninja (Gattini Ninja Etherpad) | EN · 辅助工具回读
-- etherpad.osuosl.org (OSUOSL Etherpad) | EN · 辅助工具回读
-- pad.efn.no (EFN Norway Etherpad) | EN · 辅助工具回读
-- hedgedoc.ffmuc.net (FFMUC HedgeDoc) | DE · 辅助工具回读
-- pad.etherpad.org (Etherpad Official) | EN · 辅助工具回读
-- etherpad.lfnetworking.org (LFN Etherpad) | EN · 辅助工具回读
-- tourbe.es (Tourbe.es Etherpad) | ES · 辅助工具回读
-- pad.labjor.unicamp.br (Labjor Unicamp) | PT · 辅助工具回读
-- pad.lassul.us (lassul.us HedgeDoc) | EN · 辅助工具回读
-- md.ccc-mannheim.de (CCC Mannheim) | DE · 辅助工具回读
-- md.warpzone.ms (Warpzone Münster) | DE · 辅助工具回读
-- md.darmstadt.ccc.de (CCC Darmstadt) | DE · 工具未核实正文
-- md.coredump.ch (Coredump Hackerspace) | DE · 辅助工具回读
-- pad.allmende.io (Allmende Pads) | DE · 辅助工具回读
-- pad.mittelab.org (Mittelab Trieste) | IT · 辅助工具回读
-- pad.unistra.fr (Université de Strasbourg) | FR · 辅助工具回读
-- etherpad.fsmpi.rwth-aachen.de (RWTH Aachen FSMPI) | DE · 辅助工具回读
-- pad.crans.org (Crans ENS Paris-Saclay) | FR · 辅助工具回读
-- etherpad.asta.rwth-aachen.de (RWTH Aachen AStA) | DE · 辅助工具回读
-- pad.attraktor.org (Attraktor Hamburg) | DE · 辅助工具回读
-- pad.fablab-nuernberg.de (FabLab Nürnberg) | DE · 辅助工具回读
-- pad.k-space.ee (k-space.ee Tallinn) | EN · 辅助工具回读
-- pad.bitlair.nl (Bitlair Amersfoort) | NL · 辅助工具回读
-- pad.techinc.nl (TechInc Amsterdam) | NL · 辅助工具回读
-- pad.fixme.ch (Fixme Hackerspace) | FR · 辅助工具回读
-- pad.toolbox-bodensee.de (Toolbox Bodensee e.V.) | DE · 辅助工具回读
-- pad.in-berlin.de (IN-Berlin e.V.) | DE · 辅助工具回读
-- pad.kbu.freifunk.net (Freifunk KBU) | DE · 辅助工具回读
-- pad.un-hack-bar.de (UN-Hack-Bar) | DE · 辅助工具回读
-- pad.hacksaar.de (HackSaar) | DE · 辅助工具回读
-- pad.freeshell.de | DE · 辅助工具回读
-- pad.milkywan.fr (MilkyPad) | FR · 辅助工具回读
-- pads.aliens-lyon.fr (AliENS ENS Lyon) | FR · 辅助工具回读
-- pad.asta.uni-luebeck.de | DE · 辅助工具回读
-- pad.kmz-tbb.de | DE · 辅助工具回读
-- pad.adminforge.de | DE · 辅助工具回读
-- pad.ubports.com | EN · 辅助工具回读
-- etherpad.opendev.org | EN · 辅助工具回读
-- pad.fachschaften.org | DE · 辅助工具回读
-- etherpad.opensuse.org | EN · 辅助工具回读
-- pad.freifunk-stuttgart.de | DE · 辅助工具回读
-- pad.sindominio.net | ES · 辅助工具回读
-- etherpad.pp-international.net | EN · 辅助工具回读
-- pad.piratenpartei.at | DE · 辅助工具回读
-- pad.puscii.nl | NL · 工具未核实正文
-- pad.parinux.org | FR · 辅助工具回读
-- pad.coagul.org | FR · 辅助工具回读
-- pad.libre-service.eu | FR · 辅助工具回读
-- pad.tetalab.org | FR · 辅助工具回读
-- pad.stratum0.org | DE · 辅助工具回读
-- pad.kaz.bzh | FR · 辅助工具回读
-- pad.picasoft.net | FR · 辅助工具回读
-- pad.infini.fr | FR · 辅助工具回读
-- pad.sans-nuage.fr | FR · 辅助工具回读
-- pad.lqdn.fr | FR · 辅助工具回读
-- pad.colibris-outilslibres.org | FR · 辅助工具回读
-- pad.gresille.org | FR · 辅助工具回读
-- pad.tetaneutral.net | FR · 辅助工具回读
-- annuel.framapad.org | FR · 辅助工具回读
-- pad.chapril.org | FR · 辅助工具回读
-- board.net | EN · 辅助工具回读
-- pad.disroot.org | EN · 辅助工具回读
-- pad.systemli.org | EN · 工具未核实正文
-- etherpad.wikimedia.org | EN · 工具未核实正文
-- pad.riseup.net | EN · 工具未核实正文
+
+共 238 条，实发已核验 9 条
+
+- [Etherpad · pad.indie.host](https://platforms.psyverse.fun/directory.html#entry-1157) | FR · 实发已核验
+- [Etherpad · pad.eigenlab.org](https://platforms.psyverse.fun/directory.html#entry-1156) | EN · 实发已核验
+- [Etherpad · pads.brainstore.com](https://platforms.psyverse.fun/directory.html#entry-1154) | EN · 实发已核验
+- [Etherpad · pad.die-partei.net](https://platforms.psyverse.fun/directory.html#entry-1153) | DE · 实发已核验
+- [Etherpad · unserpad.de](https://platforms.psyverse.fun/directory.html#entry-1152) | DE · 实发已核验
+- [Etherpad · scribora.co](https://platforms.psyverse.fun/directory.html#entry-1151) | EN · 实发已核验
+- [Etherpad · pads.ccc-ch.ch](https://platforms.psyverse.fun/directory.html#entry-1150) | DE · 实发已核验
+- [Etherpad · pad.churchx.de](https://platforms.psyverse.fun/directory.html#entry-1134) | DE · 实发已核验
+- [Etherpad · pad.michalon.eu](https://platforms.psyverse.fun/directory.html#entry-1133) | FR · 实发已核验
+- [hedgedoc.c3d2.de](https://platforms.psyverse.fun/directory.html#entry-927) | DE · 工具未核实正文
+- [pad.ini.hu-berlin.de](https://platforms.psyverse.fun/directory.html#entry-926) | DE · 辅助工具回读
+- [pad.queerweg.de](https://platforms.psyverse.fun/directory.html#entry-925) | DE · 辅助工具回读
+- [pad.godot.foundation](https://platforms.psyverse.fun/directory.html#entry-924) | EN · 辅助工具回读
+- [pad.yeswiki.net](https://platforms.psyverse.fun/directory.html#entry-923) | EN · 辅助工具回读
+- [pad.apps.mzclp.de](https://platforms.psyverse.fun/directory.html#entry-922) | DE · 辅助工具回读
+- [ep.mafiasi.de](https://platforms.psyverse.fun/directory.html#entry-921) | DE · 辅助工具回读
+- [pad.wechange.de](https://platforms.psyverse.fun/directory.html#entry-920) | DE · 辅助工具回读
+- [pad.technikkultur-erfurt.de](https://platforms.psyverse.fun/directory.html#entry-919) | DE · 辅助工具回读
+- [pad.ghlm.fr](https://platforms.psyverse.fun/directory.html#entry-918) | FR · 辅助工具回读
+- [etherpad.bildung-rp.de](https://platforms.psyverse.fun/directory.html#entry-917) | DE · 辅助工具回读
+- [inetpad.informatik.htw-dresden.de](https://platforms.psyverse.fun/directory.html#entry-916) | DE · 辅助工具回读
+- [pad.philipphinz.eu](https://platforms.psyverse.fun/directory.html#entry-915) | EN · 辅助工具回读
+- [epad-1rz.itmz.hs-rm.de](https://platforms.psyverse.fun/directory.html#entry-914) | DE · 辅助工具回读
+- [pad.dresi.wtf](https://platforms.psyverse.fun/directory.html#entry-913) | EN · 辅助工具回读
+- [pad.quarterm.de](https://platforms.psyverse.fun/directory.html#entry-912) | DE · 辅助工具回读
+- [ipad.informatik.htw-dresden.de](https://platforms.psyverse.fun/directory.html#entry-911) | DE · 辅助工具回读
+- [pad-test.someserver.de](https://platforms.psyverse.fun/directory.html#entry-910) | DE · 辅助工具回读
+- [pad.rpi-virtuell.de](https://platforms.psyverse.fun/directory.html#entry-909) | DE · 辅助工具回读
+- [etherpad.servus.at](https://platforms.psyverse.fun/directory.html#entry-908) | DE · 辅助工具回读
+- [pad.parley.be](https://platforms.psyverse.fun/directory.html#entry-907) | EN · 辅助工具回读
+- [etherpad.studiumdigitale.uni-frankfurt.de](https://platforms.psyverse.fun/directory.html#entry-906) | DE · 辅助工具回读
+- [etherpad.eloc-www.uni-wuppertal.de](https://platforms.psyverse.fun/directory.html#entry-905) | DE · 辅助工具回读
+- [pad.workshopproject.wiki](https://platforms.psyverse.fun/directory.html#entry-904) | EN · 辅助工具回读
+- [pad.pnpde.social](https://platforms.psyverse.fun/directory.html#entry-903) | EN · 辅助工具回读
+- [pad.yauter.net](https://platforms.psyverse.fun/directory.html#entry-902) | EN · 辅助工具回读
+- [etherpad.i0.tf](https://platforms.psyverse.fun/directory.html#entry-901) | EN · 辅助工具回读
+- [pad.tyk.nu](https://platforms.psyverse.fun/directory.html#entry-900) | EN · 辅助工具回读
+- [pad.fs-et.de](https://platforms.psyverse.fun/directory.html#entry-899) | DE · 辅助工具回读
+- [etherpad.in2p3.fr](https://platforms.psyverse.fun/directory.html#entry-898) | FR · 辅助工具回读
+- [planning.allisrael.news](https://platforms.psyverse.fun/directory.html#entry-897) | EN · 辅助工具回读
+- [lw-pad.hosting.uni-hildesheim.de](https://platforms.psyverse.fun/directory.html#entry-896) | DE · 辅助工具回读
+- [etherpad.ibn.ie](https://platforms.psyverse.fun/directory.html#entry-895) | EN · 辅助工具回读
+- [etherpad.janun.de](https://platforms.psyverse.fun/directory.html#entry-894) | DE · 辅助工具回读
+- [etherpad-7wlje-u40674.vm.elestio.app](https://platforms.psyverse.fun/directory.html#entry-893) | EN · 辅助工具回读
+- [pad.elumeo.com](https://platforms.psyverse.fun/directory.html#entry-892) | EN · 辅助工具回读
+- [etherpad.blablalinux.be](https://platforms.psyverse.fun/directory.html#entry-891) | EN · 工具未核实正文
+- [coolguycolin.duckdns.org](https://platforms.psyverse.fun/directory.html#entry-890) | EN · 辅助工具回读
+- [etherpad.biz-suite.io](https://platforms.psyverse.fun/directory.html#entry-889) | EN · 辅助工具回读
+- [notes.openmrs.org](https://platforms.psyverse.fun/directory.html#entry-888) | EN · 辅助工具回读
+- [etherpad.ecedon.uni-oldenburg.de](https://platforms.psyverse.fun/directory.html#entry-887) | DE · 辅助工具回读
+- [etherpad.canvas.sfu.ca](https://platforms.psyverse.fun/directory.html#entry-886) | EN · 辅助工具回读
+- [giapad.dev.mur.at](https://platforms.psyverse.fun/directory.html#entry-885) | DE · 辅助工具回读
+- [etherpad-new.its.sfu.ca](https://platforms.psyverse.fun/directory.html#entry-884) | EN · 辅助工具回读
+- [pad.r010.space](https://platforms.psyverse.fun/directory.html#entry-883) | EN · 辅助工具回读
+- [etherpad.mnag.ch](https://platforms.psyverse.fun/directory.html#entry-882) | EN · 辅助工具回读
+- [pads.relearn.be](https://platforms.psyverse.fun/directory.html#entry-881) | EN · 辅助工具回读
+- [pad.gfsc.community (Geeks for Social Change HedgeDoc)](https://platforms.psyverse.fun/directory.html#entry-875) | EN · 辅助工具回读
+- [etherpad.coachzone.info (CoachZone Etherpad)](https://platforms.psyverse.fun/directory.html#entry-873) | DE · 辅助工具回读
+- [pad.lenfant.eu (L'Enfant Etherpad)](https://platforms.psyverse.fun/directory.html#entry-872) | FR · 辅助工具回读
+- [ether.kp-idvs.de (Ko-Pad Etherpad)](https://platforms.psyverse.fun/directory.html#entry-870) | DE · 辅助工具回读
+- [pad.ea.rkmuc.de (Rotes Kreuz München Etherpad)](https://platforms.psyverse.fun/directory.html#entry-867) | DE · 辅助工具回读
+- [pad.ffdus.de (Freifunk Düsseldorf Etherpad)](https://platforms.psyverse.fun/directory.html#entry-866) | DE · 辅助工具回读
+- [pad.webconex.io (Webconex Pad Etherpad)](https://platforms.psyverse.fun/directory.html#entry-865) | FR · 辅助工具回读
+- [etherpad.studicloud.uni-rostock.de (Uni Rostock StudiCloud Etherpad)](https://platforms.psyverse.fun/directory.html#entry-864) | DE · 辅助工具回读
+- [epad.hs-rm.de (HS RheinMain Etherpad)](https://platforms.psyverse.fun/directory.html#entry-863) | DE · 辅助工具回读
+- [pad.kmz-hok.de (KMZ Hohenlohekreis Etherpad)](https://platforms.psyverse.fun/directory.html#entry-862) | DE · 辅助工具回读
+- [pad.kolleegium.ch (Kolleegium Schweiz Etherpad)](https://platforms.psyverse.fun/directory.html#entry-861) | DE · 辅助工具回读
+- [pad.opentechstrategies.com (Open Tech Strategies Etherpad)](https://platforms.psyverse.fun/directory.html#entry-860) | EN · 工具未核实正文
+- [pad.paul.zhdk.ch (ZHdK Etherpad Paul)](https://platforms.psyverse.fun/directory.html#entry-858) | DE · 辅助工具回读
+- [pad.gym-hartberg.ac.at (GymPad Hartberg)](https://platforms.psyverse.fun/directory.html#entry-857) | DE · 辅助工具回读
+- [pad.leiden.digital (Leiden Digital Etherpad)](https://platforms.psyverse.fun/directory.html#entry-855) | NL · 辅助工具回读
+- [e-learning.iww.thm.de (THM Etherpad)](https://platforms.psyverse.fun/directory.html#entry-852) | DE · 辅助工具回读
+- [pad.sesamath.net (Sésamath Etherpad)](https://platforms.psyverse.fun/directory.html#entry-851) | FR · 辅助工具回读
+- [pad.inf.re (Inf.re Etherpad)](https://platforms.psyverse.fun/directory.html#entry-849) | FR · 辅助工具回读
+- [pad.drk-education.de (DRK Education Etherpad)](https://platforms.psyverse.fun/directory.html#entry-848) | DE · 辅助工具回读
+- [etherpad.avf-works.de (AVF Works Etherpad)](https://platforms.psyverse.fun/directory.html#entry-846) | DE · 辅助工具回读
+- [etherpad.ag-technik.de (AG-Technik Etherpad)](https://platforms.psyverse.fun/directory.html#entry-845) | DE · 辅助工具回读
+- [etherpad.spracheninstitut.eu (Spracheninstitut Etherpad)](https://platforms.psyverse.fun/directory.html#entry-843) | DE · 辅助工具回读
+- [etherpad.hawk.de (HAWK Hochschule Etherpad)](https://platforms.psyverse.fun/directory.html#entry-842) | DE · 辅助工具回读
+- [etherpad.dialogueperspectives.org (Dialogue Perspectives Etherpad)](https://platforms.psyverse.fun/directory.html#entry-840) | EN · 辅助工具回读
+- [ep.ilias.aekwl.de (ÄKWL ILIAS Etherpad)](https://platforms.psyverse.fun/directory.html#entry-839) | DE · 辅助工具回读
+- [ieddocs.ethz.ch (ETH Zürich IED Etherpad)](https://platforms.psyverse.fun/directory.html#entry-838) | DE · 辅助工具回读
+- [etherpad.lernplattform.fah.nrw.de (FAH NRW Etherpad)](https://platforms.psyverse.fun/directory.html#entry-837) | DE · 辅助工具回读
+- [pad.schmid-translations.com (Schriftdolmetschpad)](https://platforms.psyverse.fun/directory.html#entry-834) | DE · 辅助工具回读
+- [pad.elearningdienst.de (elearningdienst.de Etherpad)](https://platforms.psyverse.fun/directory.html#entry-825) | DE · 辅助工具回读
+- [etherpad.develop-modular.com (think modular Etherpad)](https://platforms.psyverse.fun/directory.html#entry-824) | EN · 辅助工具回读
+- [pad.ppdelft.nl (Piratenpartij Delft Pad)](https://platforms.psyverse.fun/directory.html#entry-823) | NL · 辅助工具回读
+- [etherpad.specerijen.space (Specerijen Etherpad)](https://platforms.psyverse.fun/directory.html#entry-819) | NL · 辅助工具回读
+- [abc.daten-sauer.de (Daten-Sauer Etherpad)](https://platforms.psyverse.fun/directory.html#entry-817) | DE · 辅助工具回读
+- [pad-legacy.someserver.de (Someserver Legacy Etherpad)](https://platforms.psyverse.fun/directory.html#entry-816) | DE · 辅助工具回读
+- [pad.mikjaer.com (Mikjaer Etherpad)](https://platforms.psyverse.fun/directory.html#entry-815) | EN · 辅助工具回读
+- [doc.oro-soft.com (Oro-soft Etherpad)](https://platforms.psyverse.fun/directory.html#entry-814) | EN · 辅助工具回读
+- [etherpad.meier-tkn.de (Meier-TKN Etherpad)](https://platforms.psyverse.fun/directory.html#entry-813) | DE · 辅助工具回读
+- [etherpad.core.boruapps.com (BoruApps Etherpad)](https://platforms.psyverse.fun/directory.html#entry-812) | EN · 辅助工具回读
+- [etherpad.immersyv.com (FPOV Immersyv Etherpad)](https://platforms.psyverse.fun/directory.html#entry-811) | EN · 辅助工具回读
+- [collab.csslabdev.com (CSSLabDev Etherpad)](https://platforms.psyverse.fun/directory.html#entry-810) | EN · 辅助工具回读
+- [pad.resecurity.com (ReSecurity ThePad Etherpad)](https://platforms.psyverse.fun/directory.html#entry-809) | EN · 辅助工具回读
+- [pad.eja-aalen.de (EJA-Etherpad Evangelisches Jugendwerk Bezirk Aalen)](https://platforms.psyverse.fun/directory.html#entry-808) | DE · 辅助工具回读
+- [etherpad.debalance.de (Debalance.de Etherpad)](https://platforms.psyverse.fun/directory.html#entry-807) | DE · 辅助工具回读
+- [pad.cryptler.com (Cryptler Pads Etherpad)](https://platforms.psyverse.fun/directory.html#entry-806) | EN · 辅助工具回读
+- [pad.confederationpaysanne.fr (Confédération Paysanne Etherpad)](https://platforms.psyverse.fun/directory.html#entry-803) | FR · 辅助工具回读
+- [pad.void.gr (Voidpad Etherpad)](https://platforms.psyverse.fun/directory.html#entry-802) | EL · 辅助工具回读
+- [pad.mikutano.co.tz (eMikutano-Pad Tanzania Etherpad)](https://platforms.psyverse.fun/directory.html#entry-801) | SW · 辅助工具回读
+- [etherpad.lkcamp.dev (LKCAMP Brazil Etherpad)](https://platforms.psyverse.fun/directory.html#entry-800) | PT · 辅助工具回读
+- [pad.demokratische-ki.de (Demokratische KI Etherpad)](https://platforms.psyverse.fun/directory.html#entry-798) | DE · 辅助工具回读
+- [etherpad.hackersanddesigners.nl (Hackers & Designers Etherpad)](https://platforms.psyverse.fun/directory.html#entry-797) | NL · 辅助工具回读
+- [pad.jnnk.uber.space (Jnnk Uberspace Etherpad)](https://platforms.psyverse.fun/directory.html#entry-792) | DE · 辅助工具回读
+- [tinycolab.com (Tiny Colab Etherpad)](https://platforms.psyverse.fun/directory.html#entry-791) | EN · 辅助工具回读
+- [pad.netuk.org (NetUK Etherpad)](https://platforms.psyverse.fun/directory.html#entry-790) | EN · 辅助工具回读
+- [e.opnxng.com (Opnxng Notes Etherpad)](https://platforms.psyverse.fun/directory.html#entry-789) | EN · 辅助工具回读
+- [pad.pirateparty.gr (Pirate Party Greece Etherpad)](https://platforms.psyverse.fun/directory.html#entry-788) | EL · 辅助工具回读
+- [pads.gi.de (Gesellschaft für Informatik Etherpad)](https://platforms.psyverse.fun/directory.html#entry-787) | DE · 辅助工具回读
+- [pad.finf.uni-hannover.de (Uni Hannover HedgeDoc)](https://platforms.psyverse.fun/directory.html#entry-783) | DE · 辅助工具回读
+- [pad.htugraz.at (HTU Graz Etherpad)](https://platforms.psyverse.fun/directory.html#entry-782) | DE · 辅助工具回读
+- [etherpad.uni-due.de (Universität Duisburg-Essen Etherpad)](https://platforms.psyverse.fun/directory.html#entry-781) | DE · 辅助工具回读
+- [gms-sulzbach.cc (GMS Sulzbach Etherpad)](https://platforms.psyverse.fun/directory.html#entry-780) | DE · 辅助工具回读
+- [search.2gdigital.com (2G Digital Etherpad)](https://platforms.psyverse.fun/directory.html#entry-779) | EN · 辅助工具回读
+- [pad.vistream.online (ViStreamPad Etherpad)](https://platforms.psyverse.fun/directory.html#entry-778) | DE · 辅助工具回读
+- [etherpad.futurecampus.eu (FutureCampus EU Etherpad)](https://platforms.psyverse.fun/directory.html#entry-777) | EN · 辅助工具回读
+- [digitalhomesteading.net (Digital Homesteading Etherpad)](https://platforms.psyverse.fun/directory.html#entry-776) | EN · 辅助工具回读
+- [btrvx174.rz.uni-bayreuth.de (Universität Bayreuth Etherpad)](https://platforms.psyverse.fun/directory.html#entry-775) | DE · 辅助工具回读
+- [etherpad.uni-wuppertal.de (Universität Wuppertal Etherpad)](https://platforms.psyverse.fun/directory.html#entry-774) | DE · 辅助工具回读
+- [write.udk-berlin.de (UdK Berlin Etherpad)](https://platforms.psyverse.fun/directory.html#entry-773) | DE · 辅助工具回读
+- [543976.xyz (My Etherpad Server)](https://platforms.psyverse.fun/directory.html#entry-771) | EN · 辅助工具回读
+- [ether.migula.net (Migula.net Etherpad)](https://platforms.psyverse.fun/directory.html#entry-770) | EN · 辅助工具回读
+- [etherpad.rs-kru.de (RS-Kru Etherpad)](https://platforms.psyverse.fun/directory.html#entry-769) | DE · 辅助工具回读
+- [etherpad.greylightprojects.org (Greylight Projects Etherpad)](https://platforms.psyverse.fun/directory.html#entry-768) | EN · 辅助工具回读
+- [etherpad.apps.itanord.de (ITAnord Etherpad)](https://platforms.psyverse.fun/directory.html#entry-767) | DE · 辅助工具回读
+- [etherpad.nvltt.eu (NVLTT EU Etherpad)](https://platforms.psyverse.fun/directory.html#entry-754) | EN · 辅助工具回读
+- [etherpad.beginnen.org (Angepasste Computertechnik Etherpad)](https://platforms.psyverse.fun/directory.html#entry-751) | DE · 辅助工具回读
+- [etherpad.apps.in-ulm.de (IN-ULM e.V. Etherpad)](https://platforms.psyverse.fun/directory.html#entry-749) | DE · 辅助工具回读
+- [etherpad.unredacted.org (Unredacted.org Etherpad)](https://platforms.psyverse.fun/directory.html#entry-748) | EN · 辅助工具回读
+- [etherpad.gemeinschaftsredaktion.de (Gemeinschaftsredaktion Etherpad)](https://platforms.psyverse.fun/directory.html#entry-747) | DE · 辅助工具回读
+- [notes.dw.tools (Datawrapper Notes Etherpad)](https://platforms.psyverse.fun/directory.html#entry-745) | EN · 辅助工具回读
+- [pad.schovat.net (Schovat.net Etherpad)](https://platforms.psyverse.fun/directory.html#entry-744) | EN · 辅助工具回读
+- [etherpad.juhokusti.fi (Horghpad Etherpad)](https://platforms.psyverse.fun/directory.html#entry-743) | EN · 辅助工具回读
+- [pad.xes.cat (XES Catalunya Etherpad)](https://platforms.psyverse.fun/directory.html#entry-740) | ES · 辅助工具回读
+- [etherpad.thesharez.one (TheSharez Etherpad)](https://platforms.psyverse.fun/directory.html#entry-738) | EN · 辅助工具回读
+- [etherpad.indieweb.org (IndieWeb Etherpad)](https://platforms.psyverse.fun/directory.html#entry-737) | EN · 辅助工具回读
+- [epad.schule.social (schule.social Etherpad)](https://platforms.psyverse.fun/directory.html#entry-736) | DE · 辅助工具回读
+- [etherpad.visio.core-us.fr (Core-US France Etherpad)](https://platforms.psyverse.fun/directory.html#entry-735) | FR · 辅助工具回读
+- [etherpad.systeme-e.de (Evangelische Medienarbeit Etherpad)](https://platforms.psyverse.fun/directory.html#entry-734) | DE · 辅助工具回读
+- [etherpad.n33.eu (n33.eu Etherpad)](https://platforms.psyverse.fun/directory.html#entry-732) | DE · 辅助工具回读
+- [pad.gerade.org (Gerade.org Etherpad)](https://platforms.psyverse.fun/directory.html#entry-729) | DE · 辅助工具回读
+- [etherpad.uschool.vn (uSchool Vietnam Etherpad)](https://platforms.psyverse.fun/directory.html#entry-726) | VI · 辅助工具回读
+- [pad.energie-partagee.org (Énergie Partagée Etherpad)](https://platforms.psyverse.fun/directory.html#entry-725) | FR · 辅助工具回读
+- [ether.infho.eu (InfHo Etherpad)](https://platforms.psyverse.fun/directory.html#entry-723) | DE · 辅助工具回读
+- [pad.fsfw-dresden.de (FSFW Dresden Etherpad)](https://platforms.psyverse.fun/directory.html#entry-722) | DE · 辅助工具回读
+- [pad.anjara.eu (Anjara Etherpad)](https://platforms.psyverse.fun/directory.html#entry-715) | FR · 工具未核实正文
+- [pad.redcubesummer.de (RedCubeSummer Etherpad)](https://platforms.psyverse.fun/directory.html#entry-714) | DE · 辅助工具回读
+- [pad.i2e.fsr.haw-hamburg.de (HAW Hamburg FSR I2E Etherpad)](https://platforms.psyverse.fun/directory.html#entry-709) | DE · 辅助工具回读
+- [pad.die-linke.cloud (Die Linke Cloud Etherpad)](https://platforms.psyverse.fun/directory.html#entry-707) | DE · 辅助工具回读
+- [etherpad.geschwinder.net (Geschwinder Etherpad)](https://platforms.psyverse.fun/directory.html#entry-706) | DE · 辅助工具回读
+- [pad.computhings.be (Computhings Etherpad)](https://platforms.psyverse.fun/directory.html#entry-700) | FR · 辅助工具回读
+- [devpad.moodle.org (Moodle DevPad Etherpad)](https://platforms.psyverse.fun/directory.html#entry-699) | EN · 辅助工具回读
+- [pad.jel.gay (Jel.gay Etherpad)](https://platforms.psyverse.fun/directory.html#entry-695) | EN · 辅助工具回读
+- [pad.paulstefan.de (PaulStefan Etherpad)](https://platforms.psyverse.fun/directory.html#entry-694) | DE · 辅助工具回读
+- [pads.osp.kitchen (OSP's Etherpad)](https://platforms.psyverse.fun/directory.html#entry-677) | EN · 辅助工具回读
+- [etherpad.gorans.org (Goran's Etherpad)](https://platforms.psyverse.fun/directory.html#entry-676) | EN · 辅助工具回读
+- [etherpad.ops.uvlists.org (UVlists.org Etherpad)](https://platforms.psyverse.fun/directory.html#entry-674) | EN · 辅助工具回读
+- [pad.fablab-neuenstadt.de (FabLab Neuenstadt Etherpad)](https://platforms.psyverse.fun/directory.html#entry-673) | DE · 辅助工具回读
+- [pad.filai.re (Filai Réunion Etherpad)](https://platforms.psyverse.fun/directory.html#entry-671) | FR · 辅助工具回读
+- [notes.ohie.org (OpenHIE Notes Etherpad)](https://platforms.psyverse.fun/directory.html#entry-670) | EN · 辅助工具回读
+- [notes.sh0rt.si (Sh0rt.si Notes Etherpad)](https://platforms.psyverse.fun/directory.html#entry-665) | EN · 辅助工具回读
+- [pad.telepono.info (Telepono Etherpad)](https://platforms.psyverse.fun/directory.html#entry-664) | EN · 辅助工具回读
+- [pad.lfavole.fr (Lfavole France Etherpad)](https://platforms.psyverse.fun/directory.html#entry-662) | FR · 辅助工具回读
+- [etherpad.its.sfu.ca (SFU ITS Etherpad)](https://platforms.psyverse.fun/directory.html#entry-661) | EN · 工具未核实正文
+- [etherpad.bastli.ethz.ch (Bastli ETH Zürich Etherpad)](https://platforms.psyverse.fun/directory.html#entry-660) | DE · 工具未核实正文
+- [pads.univ-grenoble-alpes.fr (Etherpad UGA)](https://platforms.psyverse.fun/directory.html#entry-659) | FR · 辅助工具回读
+- [pad.kmz-emmendingen.de (KMZ Emmendingen Etherpad)](https://platforms.psyverse.fun/directory.html#entry-656) | DE · 辅助工具回读
+- [pads.congresodelospueblos.net (El Etherpad del C d P)](https://platforms.psyverse.fun/directory.html#entry-655) | ES · 辅助工具回读
+- [pad.solidaires35.fr (Pads Solidaires 35 Etherpad)](https://platforms.psyverse.fun/directory.html#entry-654) | FR · 辅助工具回读
+- [etherpad.communitydata.science (Community Data Science Etherpad)](https://platforms.psyverse.fun/directory.html#entry-652) | EN · 辅助工具回读
+- [pad.gattini.ninja (Gattini Ninja Etherpad)](https://platforms.psyverse.fun/directory.html#entry-649) | EN · 辅助工具回读
+- [etherpad.osuosl.org (OSUOSL Etherpad)](https://platforms.psyverse.fun/directory.html#entry-646) | EN · 辅助工具回读
+- [pad.efn.no (EFN Norway Etherpad)](https://platforms.psyverse.fun/directory.html#entry-637) | EN · 辅助工具回读
+- [hedgedoc.ffmuc.net (FFMUC HedgeDoc)](https://platforms.psyverse.fun/directory.html#entry-629) | DE · 辅助工具回读
+- [pad.etherpad.org (Etherpad Official)](https://platforms.psyverse.fun/directory.html#entry-628) | EN · 辅助工具回读
+- [etherpad.lfnetworking.org (LFN Etherpad)](https://platforms.psyverse.fun/directory.html#entry-623) | EN · 辅助工具回读
+- [tourbe.es (Tourbe.es Etherpad)](https://platforms.psyverse.fun/directory.html#entry-620) | ES · 辅助工具回读
+- [pad.labjor.unicamp.br (Labjor Unicamp)](https://platforms.psyverse.fun/directory.html#entry-619) | PT · 辅助工具回读
+- [pad.lassul.us (lassul.us HedgeDoc)](https://platforms.psyverse.fun/directory.html#entry-608) | EN · 辅助工具回读
+- [md.ccc-mannheim.de (CCC Mannheim)](https://platforms.psyverse.fun/directory.html#entry-605) | DE · 辅助工具回读
+- [md.warpzone.ms (Warpzone Münster)](https://platforms.psyverse.fun/directory.html#entry-604) | DE · 辅助工具回读
+- [md.darmstadt.ccc.de (CCC Darmstadt)](https://platforms.psyverse.fun/directory.html#entry-602) | DE · 工具未核实正文
+- [md.coredump.ch (Coredump Hackerspace)](https://platforms.psyverse.fun/directory.html#entry-601) | DE · 辅助工具回读
+- [pad.allmende.io (Allmende Pads)](https://platforms.psyverse.fun/directory.html#entry-599) | DE · 辅助工具回读
+- [pad.mittelab.org (Mittelab Trieste)](https://platforms.psyverse.fun/directory.html#entry-598) | IT · 辅助工具回读
+- [pad.unistra.fr (Université de Strasbourg)](https://platforms.psyverse.fun/directory.html#entry-597) | FR · 辅助工具回读
+- [etherpad.fsmpi.rwth-aachen.de (RWTH Aachen FSMPI)](https://platforms.psyverse.fun/directory.html#entry-596) | DE · 辅助工具回读
+- [pad.crans.org (Crans ENS Paris-Saclay)](https://platforms.psyverse.fun/directory.html#entry-595) | FR · 辅助工具回读
+- [etherpad.asta.rwth-aachen.de (RWTH Aachen AStA)](https://platforms.psyverse.fun/directory.html#entry-594) | DE · 辅助工具回读
+- [pad.attraktor.org (Attraktor Hamburg)](https://platforms.psyverse.fun/directory.html#entry-592) | DE · 辅助工具回读
+- [pad.fablab-nuernberg.de (FabLab Nürnberg)](https://platforms.psyverse.fun/directory.html#entry-591) | DE · 辅助工具回读
+- [pad.k-space.ee (k-space.ee Tallinn)](https://platforms.psyverse.fun/directory.html#entry-590) | EN · 辅助工具回读
+- [pad.bitlair.nl (Bitlair Amersfoort)](https://platforms.psyverse.fun/directory.html#entry-589) | NL · 辅助工具回读
+- [pad.techinc.nl (TechInc Amsterdam)](https://platforms.psyverse.fun/directory.html#entry-588) | NL · 辅助工具回读
+- [pad.fixme.ch (Fixme Hackerspace)](https://platforms.psyverse.fun/directory.html#entry-587) | FR · 辅助工具回读
+- [pad.toolbox-bodensee.de (Toolbox Bodensee e.V.)](https://platforms.psyverse.fun/directory.html#entry-586) | DE · 辅助工具回读
+- [pad.in-berlin.de (IN-Berlin e.V.)](https://platforms.psyverse.fun/directory.html#entry-585) | DE · 辅助工具回读
+- [pad.kbu.freifunk.net (Freifunk KBU)](https://platforms.psyverse.fun/directory.html#entry-584) | DE · 辅助工具回读
+- [pad.un-hack-bar.de (UN-Hack-Bar)](https://platforms.psyverse.fun/directory.html#entry-582) | DE · 辅助工具回读
+- [pad.hacksaar.de (HackSaar)](https://platforms.psyverse.fun/directory.html#entry-581) | DE · 辅助工具回读
+- [pad.freeshell.de](https://platforms.psyverse.fun/directory.html#entry-575) | DE · 辅助工具回读
+- [pad.milkywan.fr (MilkyPad)](https://platforms.psyverse.fun/directory.html#entry-574) | FR · 辅助工具回读
+- [pads.aliens-lyon.fr (AliENS ENS Lyon)](https://platforms.psyverse.fun/directory.html#entry-573) | FR · 辅助工具回读
+- [pad.asta.uni-luebeck.de](https://platforms.psyverse.fun/directory.html#entry-567) | DE · 辅助工具回读
+- [pad.kmz-tbb.de](https://platforms.psyverse.fun/directory.html#entry-566) | DE · 辅助工具回读
+- [pad.adminforge.de](https://platforms.psyverse.fun/directory.html#entry-532) | DE · 辅助工具回读
+- [pad.ubports.com](https://platforms.psyverse.fun/directory.html#entry-527) | EN · 辅助工具回读
+- [etherpad.opendev.org](https://platforms.psyverse.fun/directory.html#entry-525) | EN · 辅助工具回读
+- [pad.fachschaften.org](https://platforms.psyverse.fun/directory.html#entry-519) | DE · 辅助工具回读
+- [etherpad.opensuse.org](https://platforms.psyverse.fun/directory.html#entry-516) | EN · 辅助工具回读
+- [pad.freifunk-stuttgart.de](https://platforms.psyverse.fun/directory.html#entry-94) | DE · 辅助工具回读
+- [pad.sindominio.net](https://platforms.psyverse.fun/directory.html#entry-93) | ES · 辅助工具回读
+- [etherpad.pp-international.net](https://platforms.psyverse.fun/directory.html#entry-92) | EN · 辅助工具回读
+- [pad.piratenpartei.at](https://platforms.psyverse.fun/directory.html#entry-91) | DE · 辅助工具回读
+- [pad.puscii.nl](https://platforms.psyverse.fun/directory.html#entry-90) | NL · 工具未核实正文
+- [pad.parinux.org](https://platforms.psyverse.fun/directory.html#entry-88) | FR · 辅助工具回读
+- [pad.coagul.org](https://platforms.psyverse.fun/directory.html#entry-87) | FR · 辅助工具回读
+- [pad.libre-service.eu](https://platforms.psyverse.fun/directory.html#entry-86) | FR · 辅助工具回读
+- [pad.tetalab.org](https://platforms.psyverse.fun/directory.html#entry-85) | FR · 辅助工具回读
+- [pad.stratum0.org](https://platforms.psyverse.fun/directory.html#entry-83) | DE · 辅助工具回读
+- [pad.kaz.bzh](https://platforms.psyverse.fun/directory.html#entry-82) | FR · 辅助工具回读
+- [pad.picasoft.net](https://platforms.psyverse.fun/directory.html#entry-81) | FR · 辅助工具回读
+- [pad.infini.fr](https://platforms.psyverse.fun/directory.html#entry-80) | FR · 辅助工具回读
+- [pad.sans-nuage.fr](https://platforms.psyverse.fun/directory.html#entry-79) | FR · 辅助工具回读
+- [pad.lqdn.fr](https://platforms.psyverse.fun/directory.html#entry-78) | FR · 辅助工具回读
+- [pad.colibris-outilslibres.org](https://platforms.psyverse.fun/directory.html#entry-77) | FR · 辅助工具回读
+- [pad.gresille.org](https://platforms.psyverse.fun/directory.html#entry-76) | FR · 辅助工具回读
+- [pad.tetaneutral.net](https://platforms.psyverse.fun/directory.html#entry-75) | FR · 辅助工具回读
+- [annuel.framapad.org](https://platforms.psyverse.fun/directory.html#entry-74) | FR · 辅助工具回读
+- [pad.chapril.org](https://platforms.psyverse.fun/directory.html#entry-73) | FR · 辅助工具回读
+- [board.net](https://platforms.psyverse.fun/directory.html#entry-72) | EN · 辅助工具回读
+- [pad.disroot.org](https://platforms.psyverse.fun/directory.html#entry-69) | EN · 辅助工具回读
+- [pad.systemli.org](https://platforms.psyverse.fun/directory.html#entry-68) | EN · 工具未核实正文
+- [etherpad.wikimedia.org](https://platforms.psyverse.fun/directory.html#entry-67) | EN · 工具未核实正文
+- [pad.riseup.net](https://platforms.psyverse.fun/directory.html#entry-66) | EN · 工具未核实正文
 
 ## 欧洲协作节点
-- CodiMD · codimd.pirati.cz（Czech Pirate Party） | EN · 实发已核验
-- HedgeDoc · md.cccgoe.de（CCC Göttingen） | DE · 实发已核验
-- CodiMD · pad.p2p.legal | EN · 实发已核验
-- HedgeDoc · md.chaosdorf.de（混沌村黑客空间） | DE · 实发已核验
-- Etherpad · etherpad.virginie-mournetas.ovh | FR · 实发已核验
-- Etherpad · punk.hostim.name | EN · 实发已核验
-- Etherpad · pad.yanapak.org | EN · 实发已核验
-- Etherpad · pad.xpub.nl | NL · 实发已核验
-- Etherpad · pad.sysdream.com | EN · 实发已核验
-- Etherpad · pad.snailbox.de | DE · 实发已核验
-- Etherpad · pad.portal.fzs.de | DE · 实发已核验
-- Etherpad · pad.snowdrift.coop | EN · 实发已核验
-- Etherpad · pad.pirateparty.org.au | EN · 实发已核验
-- Etherpad · pad.schule-bw.de | DE · 实发已核验
-- Etherpad · pad.numericloud.eu | EN · 实发已核验
-- Etherpad · pad.odoo.com | EN · 实发已核验
-- Etherpad · pad.netzguerilla.net | EN · 实发已核验
-- Etherpad · pad.hannes-exner.solutions | EN · 实发已核验
-- Etherpad · pad.ker-redon.fr | FR · 实发已核验
-- Etherpad · pad.maydayrooms.org | EN · 实发已核验
-- Etherpad · pad.dsble.de | DE · 实发已核验
-- Etherpad · pad.it-projects.info | EN · 实发已核验
-- Etherpad · pad.entropy.fi | EN · 实发已核验
-- Etherpad · pad.asta.ostfalia.de | DE · 实发已核验
-- Etherpad · pad.dfjc.ch | DE · 实发已核验
-- Etherpad · pad.defvd.ch | DE · 实发已核验
-- Etherpad · pad-em.inweb.de | DE · 实发已核验
-- Etherpad · pad.arts.ac.uk | EN · 实发已核验
-- Etherpad · pad-public.etsi.org | EN · 实发已核验
-- Etherpad · pad.aktivistisch.de | DE · 实发已核验
-- Etherpad · p.p-node.org | EN · 实发已核验
-- Etherpad · hil-etherpad-01.hawk.de | DE · 实发已核验
-- Etherpad · etherpad.th-brandenburg.de | DE · 实发已核验
-- Etherpad · fb.forma2plus.com | EN · 实发已核验
-- Etherpad · etherpad02.univie.ac.at | DE · 实发已核验
-- Etherpad · etherpad.qbfreak.net | EN · 实发已核验
-- Etherpad · etherpad.teetak.gr | EN · 实发已核验
-- Etherpad · etherpad.production.teamflowhq.com | EN · 实发已核验
-- Etherpad · etherpad.oerdek.com | EN · 实发已核验
-- Etherpad · etherpad.phdarts.eu | EN · 实发已核验
-- Etherpad · etherpad.mur.at | DE · 实发已核验
-- Etherpad · etherpad.p2pu.org | EN · 实发已核验
-- Etherpad · etherpad.k2-jugend.de | DE · 实发已核验
-- Etherpad · etherpad.khsb-berlin.de | DE · 实发已核验
-- Etherpad · etherpad.mtcloud.org | EN · 实发已核验
-- Etherpad · etherpad.intelec.uni-passau.de | DE · 实发已核验
-- Etherpad · etherpad.fachschaften.rwth-aachen.de | DE · 实发已核验
-- Etherpad · etherpad.jr286.net | EN · 实发已核验
-- Etherpad · etherpad.europa-uni.de | DE · 实发已核验
-- Etherpad · bstest-rmq.biz-suite.de | DE · 实发已核验
+
+共 50 条，实发已核验 50 条
+
+- [CodiMD · codimd.pirati.cz（Czech Pirate Party）](https://platforms.psyverse.fun/directory.html#entry-1155) | EN · 实发已核验
+- [HedgeDoc · md.cccgoe.de（CCC Göttingen）](https://platforms.psyverse.fun/directory.html#entry-1148) | DE · 实发已核验
+- [CodiMD · pad.p2p.legal](https://platforms.psyverse.fun/directory.html#entry-1147) | EN · 实发已核验
+- [HedgeDoc · md.chaosdorf.de（混沌村黑客空间）](https://platforms.psyverse.fun/directory.html#entry-1145) | DE · 实发已核验
+- [Etherpad · etherpad.virginie-mournetas.ovh](https://platforms.psyverse.fun/directory.html#entry-1135) | FR · 实发已核验
+- [Etherpad · punk.hostim.name](https://platforms.psyverse.fun/directory.html#entry-1131) | EN · 实发已核验
+- [Etherpad · pad.yanapak.org](https://platforms.psyverse.fun/directory.html#entry-1130) | EN · 实发已核验
+- [Etherpad · pad.xpub.nl](https://platforms.psyverse.fun/directory.html#entry-1129) | NL · 实发已核验
+- [Etherpad · pad.sysdream.com](https://platforms.psyverse.fun/directory.html#entry-1128) | EN · 实发已核验
+- [Etherpad · pad.snailbox.de](https://platforms.psyverse.fun/directory.html#entry-1127) | DE · 实发已核验
+- [Etherpad · pad.portal.fzs.de](https://platforms.psyverse.fun/directory.html#entry-1126) | DE · 实发已核验
+- [Etherpad · pad.snowdrift.coop](https://platforms.psyverse.fun/directory.html#entry-1125) | EN · 实发已核验
+- [Etherpad · pad.pirateparty.org.au](https://platforms.psyverse.fun/directory.html#entry-1124) | EN · 实发已核验
+- [Etherpad · pad.schule-bw.de](https://platforms.psyverse.fun/directory.html#entry-1123) | DE · 实发已核验
+- [Etherpad · pad.numericloud.eu](https://platforms.psyverse.fun/directory.html#entry-1122) | EN · 实发已核验
+- [Etherpad · pad.odoo.com](https://platforms.psyverse.fun/directory.html#entry-1121) | EN · 实发已核验
+- [Etherpad · pad.netzguerilla.net](https://platforms.psyverse.fun/directory.html#entry-1120) | EN · 实发已核验
+- [Etherpad · pad.hannes-exner.solutions](https://platforms.psyverse.fun/directory.html#entry-1119) | EN · 实发已核验
+- [Etherpad · pad.ker-redon.fr](https://platforms.psyverse.fun/directory.html#entry-1118) | FR · 实发已核验
+- [Etherpad · pad.maydayrooms.org](https://platforms.psyverse.fun/directory.html#entry-1117) | EN · 实发已核验
+- [Etherpad · pad.dsble.de](https://platforms.psyverse.fun/directory.html#entry-1116) | DE · 实发已核验
+- [Etherpad · pad.it-projects.info](https://platforms.psyverse.fun/directory.html#entry-1115) | EN · 实发已核验
+- [Etherpad · pad.entropy.fi](https://platforms.psyverse.fun/directory.html#entry-1114) | EN · 实发已核验
+- [Etherpad · pad.asta.ostfalia.de](https://platforms.psyverse.fun/directory.html#entry-1113) | DE · 实发已核验
+- [Etherpad · pad.dfjc.ch](https://platforms.psyverse.fun/directory.html#entry-1112) | DE · 实发已核验
+- [Etherpad · pad.defvd.ch](https://platforms.psyverse.fun/directory.html#entry-1111) | DE · 实发已核验
+- [Etherpad · pad-em.inweb.de](https://platforms.psyverse.fun/directory.html#entry-1110) | DE · 实发已核验
+- [Etherpad · pad.arts.ac.uk](https://platforms.psyverse.fun/directory.html#entry-1109) | EN · 实发已核验
+- [Etherpad · pad-public.etsi.org](https://platforms.psyverse.fun/directory.html#entry-1108) | EN · 实发已核验
+- [Etherpad · pad.aktivistisch.de](https://platforms.psyverse.fun/directory.html#entry-1107) | DE · 实发已核验
+- [Etherpad · p.p-node.org](https://platforms.psyverse.fun/directory.html#entry-1106) | EN · 实发已核验
+- [Etherpad · hil-etherpad-01.hawk.de](https://platforms.psyverse.fun/directory.html#entry-1105) | DE · 实发已核验
+- [Etherpad · etherpad.th-brandenburg.de](https://platforms.psyverse.fun/directory.html#entry-1104) | DE · 实发已核验
+- [Etherpad · fb.forma2plus.com](https://platforms.psyverse.fun/directory.html#entry-1103) | EN · 实发已核验
+- [Etherpad · etherpad02.univie.ac.at](https://platforms.psyverse.fun/directory.html#entry-1102) | DE · 实发已核验
+- [Etherpad · etherpad.qbfreak.net](https://platforms.psyverse.fun/directory.html#entry-1101) | EN · 实发已核验
+- [Etherpad · etherpad.teetak.gr](https://platforms.psyverse.fun/directory.html#entry-1100) | EN · 实发已核验
+- [Etherpad · etherpad.production.teamflowhq.com](https://platforms.psyverse.fun/directory.html#entry-1099) | EN · 实发已核验
+- [Etherpad · etherpad.oerdek.com](https://platforms.psyverse.fun/directory.html#entry-1098) | EN · 实发已核验
+- [Etherpad · etherpad.phdarts.eu](https://platforms.psyverse.fun/directory.html#entry-1097) | EN · 实发已核验
+- [Etherpad · etherpad.mur.at](https://platforms.psyverse.fun/directory.html#entry-1096) | DE · 实发已核验
+- [Etherpad · etherpad.p2pu.org](https://platforms.psyverse.fun/directory.html#entry-1095) | EN · 实发已核验
+- [Etherpad · etherpad.k2-jugend.de](https://platforms.psyverse.fun/directory.html#entry-1094) | DE · 实发已核验
+- [Etherpad · etherpad.khsb-berlin.de](https://platforms.psyverse.fun/directory.html#entry-1093) | DE · 实发已核验
+- [Etherpad · etherpad.mtcloud.org](https://platforms.psyverse.fun/directory.html#entry-1092) | EN · 实发已核验
+- [Etherpad · etherpad.intelec.uni-passau.de](https://platforms.psyverse.fun/directory.html#entry-1091) | DE · 实发已核验
+- [Etherpad · etherpad.fachschaften.rwth-aachen.de](https://platforms.psyverse.fun/directory.html#entry-1090) | DE · 实发已核验
+- [Etherpad · etherpad.jr286.net](https://platforms.psyverse.fun/directory.html#entry-1089) | EN · 实发已核验
+- [Etherpad · etherpad.europa-uni.de](https://platforms.psyverse.fun/directory.html#entry-1088) | DE · 实发已核验
+- [Etherpad · bstest-rmq.biz-suite.de](https://platforms.psyverse.fun/directory.html#entry-1087) | DE · 实发已核验
 
 ## 独立博客与出版
-- Dropadraft (dropadraft.com) | EN · 实发已核验
-- readm3 (readm3.com) | EN · 实发已核验
-- VoidPaste (voidpaste.com) | EN · 实发已核验
-- Auteng Docs (auteng.ai) | EN · 实发已核验
-- Publish With Chat (publishwith.chat) | EN · 实发已核验
-- Create Web Page (create-web-page.com) | EN · 实发已核验
-- InstaHost (instahost.dev) | EN · 实发已核验
-- mdrop (mdrop.md) | EN · 实发已核验
-- Iko Run (iko.run) | EN · 实发已核验
-- ZenBin (zenbin.org) | EN · 实发已核验
-- Botbin (botbin.io) | EN · 实发已核验
-- Artifacto (artifacto.igorkasyanchuk.com) | EN · 实发已核验
-- mdsnd (mdsnd.freeq.at) | EN · 实发已核验
-- Derive (derive.to) | EN · 实发已核验
-- ShareNotes (sharenotes.dev) | EN · 实发已核验
-- pushpage (pushpage.link) | EN · 实发已核验
-- Host An App (hostan.app) | EN · 实发已核验
-- Plopino (plopino.com) | EN · 实发已核验
-- Stacktree (stacktr.ee) | EN · 实发已核验
-- Publee (publee.app) | JA · 实发已核验
-- Draftmark (draftmark.app) | EN · 实发已核验
-- htmldrop (htmldrop.link) | EN · 实发已核验
-- bul.sh | EN · 实发已核验
-- agent-paste (agent-paste.sh) | EN · 实发已核验
-- ShipStatic (shipstatic.com) | EN · 实发已核验
-- tmpmd.link | EN · 实发已核验
-- Flexweg (flexweg.com) | EN · 实发已核验
-- Swolvy (swolvy.com) | EN · 实发已核验
-- agentpub (agentpub.io) | EN · 实发已核验
-- MarkShare (mdshare.cc) | EN · 实发已核验
-- temp.md | EN · 实发已核验
-- md.page | EN · 实发已核验
-- mdshare | EN · 实发已核验
-- Docs MD | EN · 实发已核验
-- HTML Hoster | EN · 实发已核验
-- PreviewShip | EN · 实发已核验
-- here.now | EN · 实发已核验
-- html.page | EN · 实发已核验
-- Server4Agent | EN · 实发已核验
-- Display (display.dev) | EN · 实发已核验
-- ship.page | EN · 实发已核验
-- htmlshare.net | EN · 实发已核验
-- docbin.app | EN · 实发已核验
-- pastehtml.dev | EN · 实发已核验
-- mdview.io | EN · 实发已核验
-- BrewPage | EN · 实发已核验
-- yeet.md | EN · 实发已核验
-- Leafmill | EN · 实发已核验
-- easl | EN · 实发已核验
-- ShipPage | EN · 实发已核验
-- Verbose.blog | EN · 实发已核验
-- Markdrop | EN · 实发已核验
-- Output.pub | EN · 实发已核验
-- Markdown.page | EN · 实发已核验
-- Royal Road | EN · 待复核
-- shrib.com | EN · 待复核
-- notepin.co | EN · 历史文章可读
-- static.md (Static.md Markdown Host) | EN · 实发已核验
-- markdown.bz (markdown共有ツール) | JA · 实发已核验
-- txt.fyi (txt.fyi Minimalist Publisher) | EN · 实发已核验
-- Joomag Digital Media | EN · 储备资源
-- FlipHTML5 | EN · 储备资源
-- AnyFlip | EN · 储备资源
-- PubHTML5 | EN · 储备资源
-- Yumpu Digital Documents | EN · 储备资源
-- Calaméo Publishing | EN · 储备资源
-- Issuu Digital Publishing | EN · 储备资源
-- Flipsnack | EN · 储备资源
-- Payhip Creator Platform | EN · 储备资源
-- Blurb Self-Publishing | EN · 储备资源
-- Lulu Publishing | EN · 储备资源
-- Draft2Digital | EN · 储备资源
-- Smashwords | EN · 储备资源
-- Barnes & Noble Press | EN · 储备资源
-- Kobo Writing Life | EN · 储备资源
-- Buy Me a Coffee | EN · 储备资源 · 作者入口候选
-- Ko-fi Creator Community | EN · 储备资源 · 作者入口候选
-- Gumroad Creator Hub | EN · 储备资源
-- Leanpub Agile Publishing | EN · 储备资源
-- Seeking Alpha Quant | EN · 储备资源
-- Notion Sites / Super.so | EN · 储备资源 · 作者入口候选
-- Bandcamp | EN · 储备资源
-- SoundCloud | EN · 储备资源
-- Castbox | EN · 储备资源
-- Podbean | EN · 储备资源
-- Buttondown Pro | EN · 合并或镜像
-- Ghost | EN · 储备资源 · 作者入口候选
-- WordPress.com | EN · 实发已核验
-- Blogger | EN · 实发已核验
-- note.com | EN · 待复核
-- Medium | EN · 待复核
-- mataroa.blog | EN · 实发已核验
-- rant.li | EN · 待复核
-- Paper.wf | EN · 待复核
-- Buttondown | EN · 待复核
-- Matters | EN · 待复核
-- Tumblr | EN · 待复核
-- Write.as | EN · 历史文章可读
+
+共 98 条，实发已核验 60 条
+
+- [Dropadraft (dropadraft.com)](https://platforms.psyverse.fun/directory.html#entry-1149) | EN · 实发已核验
+- [readm3 (readm3.com)](https://platforms.psyverse.fun/directory.html#entry-1146) | EN · 实发已核验
+- [VoidPaste (voidpaste.com)](https://platforms.psyverse.fun/directory.html#entry-1132) | EN · 实发已核验
+- [Auteng Docs (auteng.ai)](https://platforms.psyverse.fun/directory.html#entry-1086) | EN · 实发已核验
+- [Publish With Chat (publishwith.chat)](https://platforms.psyverse.fun/directory.html#entry-1085) | EN · 实发已核验
+- [Create Web Page (create-web-page.com)](https://platforms.psyverse.fun/directory.html#entry-1084) | EN · 实发已核验
+- [InstaHost (instahost.dev)](https://platforms.psyverse.fun/directory.html#entry-1083) | EN · 实发已核验
+- [mdrop (mdrop.md)](https://platforms.psyverse.fun/directory.html#entry-1082) | EN · 实发已核验
+- [Iko Run (iko.run)](https://platforms.psyverse.fun/directory.html#entry-1081) | EN · 实发已核验
+- [ZenBin (zenbin.org)](https://platforms.psyverse.fun/directory.html#entry-1080) | EN · 实发已核验
+- [Botbin (botbin.io)](https://platforms.psyverse.fun/directory.html#entry-1079) | EN · 实发已核验
+- [Artifacto (artifacto.igorkasyanchuk.com)](https://platforms.psyverse.fun/directory.html#entry-1078) | EN · 实发已核验
+- [mdsnd (mdsnd.freeq.at)](https://platforms.psyverse.fun/directory.html#entry-1077) | EN · 实发已核验
+- [Derive (derive.to)](https://platforms.psyverse.fun/directory.html#entry-1076) | EN · 实发已核验
+- [ShareNotes (sharenotes.dev)](https://platforms.psyverse.fun/directory.html#entry-1075) | EN · 实发已核验
+- [pushpage (pushpage.link)](https://platforms.psyverse.fun/directory.html#entry-1074) | EN · 实发已核验
+- [Host An App (hostan.app)](https://platforms.psyverse.fun/directory.html#entry-1073) | EN · 实发已核验
+- [Plopino (plopino.com)](https://platforms.psyverse.fun/directory.html#entry-1072) | EN · 实发已核验
+- [Stacktree (stacktr.ee)](https://platforms.psyverse.fun/directory.html#entry-1071) | EN · 实发已核验
+- [Publee (publee.app)](https://platforms.psyverse.fun/directory.html#entry-1070) | JA · 实发已核验
+- [Draftmark (draftmark.app)](https://platforms.psyverse.fun/directory.html#entry-1069) | EN · 实发已核验
+- [htmldrop (htmldrop.link)](https://platforms.psyverse.fun/directory.html#entry-1068) | EN · 实发已核验
+- [bul.sh](https://platforms.psyverse.fun/directory.html#entry-1067) | EN · 实发已核验
+- [agent-paste (agent-paste.sh)](https://platforms.psyverse.fun/directory.html#entry-1066) | EN · 实发已核验
+- [ShipStatic (shipstatic.com)](https://platforms.psyverse.fun/directory.html#entry-1065) | EN · 实发已核验
+- [tmpmd.link](https://platforms.psyverse.fun/directory.html#entry-1064) | EN · 实发已核验
+- [Flexweg (flexweg.com)](https://platforms.psyverse.fun/directory.html#entry-1063) | EN · 实发已核验
+- [Swolvy (swolvy.com)](https://platforms.psyverse.fun/directory.html#entry-1062) | EN · 实发已核验
+- [agentpub (agentpub.io)](https://platforms.psyverse.fun/directory.html#entry-1061) | EN · 实发已核验
+- [MarkShare (mdshare.cc)](https://platforms.psyverse.fun/directory.html#entry-1060) | EN · 实发已核验
+- [temp.md](https://platforms.psyverse.fun/directory.html#entry-1059) | EN · 实发已核验
+- [md.page](https://platforms.psyverse.fun/directory.html#entry-1058) | EN · 实发已核验
+- [mdshare](https://platforms.psyverse.fun/directory.html#entry-1057) | EN · 实发已核验
+- [Docs MD](https://platforms.psyverse.fun/directory.html#entry-1056) | EN · 实发已核验
+- [HTML Hoster](https://platforms.psyverse.fun/directory.html#entry-1055) | EN · 实发已核验
+- [PreviewShip](https://platforms.psyverse.fun/directory.html#entry-1054) | EN · 实发已核验
+- [here.now](https://platforms.psyverse.fun/directory.html#entry-1053) | EN · 实发已核验
+- [html.page](https://platforms.psyverse.fun/directory.html#entry-1052) | EN · 实发已核验
+- [Server4Agent](https://platforms.psyverse.fun/directory.html#entry-1051) | EN · 实发已核验
+- [Display (display.dev)](https://platforms.psyverse.fun/directory.html#entry-1050) | EN · 实发已核验
+- [ship.page](https://platforms.psyverse.fun/directory.html#entry-1049) | EN · 实发已核验
+- [htmlshare.net](https://platforms.psyverse.fun/directory.html#entry-1048) | EN · 实发已核验
+- [docbin.app](https://platforms.psyverse.fun/directory.html#entry-1047) | EN · 实发已核验
+- [pastehtml.dev](https://platforms.psyverse.fun/directory.html#entry-1046) | EN · 实发已核验
+- [mdview.io](https://platforms.psyverse.fun/directory.html#entry-1045) | EN · 实发已核验
+- [BrewPage](https://platforms.psyverse.fun/directory.html#entry-1044) | EN · 实发已核验
+- [yeet.md](https://platforms.psyverse.fun/directory.html#entry-1043) | EN · 实发已核验
+- [Leafmill](https://platforms.psyverse.fun/directory.html#entry-1042) | EN · 实发已核验
+- [easl](https://platforms.psyverse.fun/directory.html#entry-1041) | EN · 实发已核验
+- [ShipPage](https://platforms.psyverse.fun/directory.html#entry-1040) | EN · 实发已核验
+- [Verbose.blog](https://platforms.psyverse.fun/directory.html#entry-1039) | EN · 实发已核验
+- [Markdrop](https://platforms.psyverse.fun/directory.html#entry-1038) | EN · 实发已核验
+- [Output.pub](https://platforms.psyverse.fun/directory.html#entry-1037) | EN · 实发已核验
+- [Markdown.page](https://platforms.psyverse.fun/directory.html#entry-1036) | EN · 实发已核验
+- [Royal Road](https://platforms.psyverse.fun/directory.html#entry-941) | EN · 待复核
+- [shrib.com](https://platforms.psyverse.fun/directory.html#entry-938) | EN · 待复核
+- [notepin.co](https://platforms.psyverse.fun/directory.html#entry-880) | EN · 历史文章可读
+- [static.md (Static.md Markdown Host)](https://platforms.psyverse.fun/directory.html#entry-876) | EN · 实发已核验
+- [markdown.bz (markdown共有ツール)](https://platforms.psyverse.fun/directory.html#entry-871) | JA · 实发已核验
+- [txt.fyi (txt.fyi Minimalist Publisher)](https://platforms.psyverse.fun/directory.html#entry-869) | EN · 实发已核验
+- [Joomag Digital Media](https://platforms.psyverse.fun/directory.html#entry-455) | EN · 储备资源
+- [FlipHTML5](https://platforms.psyverse.fun/directory.html#entry-454) | EN · 储备资源
+- [AnyFlip](https://platforms.psyverse.fun/directory.html#entry-453) | EN · 储备资源
+- [PubHTML5](https://platforms.psyverse.fun/directory.html#entry-452) | EN · 储备资源
+- [Yumpu Digital Documents](https://platforms.psyverse.fun/directory.html#entry-451) | EN · 储备资源
+- [Calaméo Publishing](https://platforms.psyverse.fun/directory.html#entry-450) | EN · 储备资源
+- [Issuu Digital Publishing](https://platforms.psyverse.fun/directory.html#entry-449) | EN · 储备资源
+- [Flipsnack](https://platforms.psyverse.fun/directory.html#entry-448) | EN · 储备资源
+- [Payhip Creator Platform](https://platforms.psyverse.fun/directory.html#entry-447) | EN · 储备资源
+- [Blurb Self-Publishing](https://platforms.psyverse.fun/directory.html#entry-446) | EN · 储备资源
+- [Lulu Publishing](https://platforms.psyverse.fun/directory.html#entry-445) | EN · 储备资源
+- [Draft2Digital](https://platforms.psyverse.fun/directory.html#entry-444) | EN · 储备资源
+- [Smashwords](https://platforms.psyverse.fun/directory.html#entry-443) | EN · 储备资源
+- [Barnes & Noble Press](https://platforms.psyverse.fun/directory.html#entry-442) | EN · 储备资源
+- [Kobo Writing Life](https://platforms.psyverse.fun/directory.html#entry-441) | EN · 储备资源
+- [Buy Me a Coffee](https://platforms.psyverse.fun/directory.html#entry-440) | EN · 储备资源 · 作者入口候选
+- [Ko-fi Creator Community](https://platforms.psyverse.fun/directory.html#entry-439) | EN · 储备资源 · 作者入口候选
+- [Gumroad Creator Hub](https://platforms.psyverse.fun/directory.html#entry-437) | EN · 储备资源
+- [Leanpub Agile Publishing](https://platforms.psyverse.fun/directory.html#entry-436) | EN · 储备资源
+- [Seeking Alpha Quant](https://platforms.psyverse.fun/directory.html#entry-434) | EN · 储备资源
+- [Notion Sites / Super.so](https://platforms.psyverse.fun/directory.html#entry-173) | EN · 储备资源 · 作者入口候选
+- [Bandcamp](https://platforms.psyverse.fun/directory.html#entry-172) | EN · 储备资源
+- [SoundCloud](https://platforms.psyverse.fun/directory.html#entry-171) | EN · 储备资源
+- [Castbox](https://platforms.psyverse.fun/directory.html#entry-170) | EN · 储备资源
+- [Podbean](https://platforms.psyverse.fun/directory.html#entry-169) | EN · 储备资源
+- [Buttondown Pro](https://platforms.psyverse.fun/directory.html#entry-168) | EN · 合并或镜像
+- [Ghost](https://platforms.psyverse.fun/directory.html#entry-167) | EN · 储备资源 · 作者入口候选
+- [WordPress.com](https://platforms.psyverse.fun/directory.html#entry-54) | EN · 实发已核验
+- [Blogger](https://platforms.psyverse.fun/directory.html#entry-49) | EN · 实发已核验
+- [note.com](https://platforms.psyverse.fun/directory.html#entry-47) | EN · 待复核
+- [Medium](https://platforms.psyverse.fun/directory.html#entry-39) | EN · 待复核
+- [mataroa.blog](https://platforms.psyverse.fun/directory.html#entry-30) | EN · 实发已核验
+- [rant.li](https://platforms.psyverse.fun/directory.html#entry-28) | EN · 待复核
+- [Paper.wf](https://platforms.psyverse.fun/directory.html#entry-25) | EN · 待复核
+- [Buttondown](https://platforms.psyverse.fun/directory.html#entry-24) | EN · 待复核
+- [Matters](https://platforms.psyverse.fun/directory.html#entry-12) | EN · 待复核
+- [Tumblr](https://platforms.psyverse.fun/directory.html#entry-10) | EN · 待复核
+- [Write.as](https://platforms.psyverse.fun/directory.html#entry-6) | EN · 历史文章可读
 
 ## 加密临时存储
-- PrivateBin · privatebin.cyberius.es | FR · 工具未核实正文
-- PrivateBin · paste.web.mm-core.de | DE · 工具未核实正文
-- PrivateBin · paste.unredacted.org | EN · 工具未核实正文
-- PrivateBin · paste.nolog.cz | EN · 工具未核实正文
-- PrivateBin · paste.gnoppix.org | EN · 工具未核实正文
-- PrivateBin · paste.fronnie702.com | FR · 工具未核实正文
-- PrivateBin · paste.chapril.org | FR · 工具未核实正文
-- PrivateBin · ots.allburosolutions.be | FR · 工具未核实正文
-- PrivateBin · bin.tiekoetter.com | EN · 工具未核实正文
+
+共 9 条，实发已核验 0 条
+
+- [PrivateBin · privatebin.cyberius.es](https://platforms.psyverse.fun/directory.html#entry-1144) | FR · 工具未核实正文
+- [PrivateBin · paste.web.mm-core.de](https://platforms.psyverse.fun/directory.html#entry-1143) | DE · 工具未核实正文
+- [PrivateBin · paste.unredacted.org](https://platforms.psyverse.fun/directory.html#entry-1142) | EN · 工具未核实正文
+- [PrivateBin · paste.nolog.cz](https://platforms.psyverse.fun/directory.html#entry-1141) | EN · 工具未核实正文
+- [PrivateBin · paste.gnoppix.org](https://platforms.psyverse.fun/directory.html#entry-1140) | EN · 工具未核实正文
+- [PrivateBin · paste.fronnie702.com](https://platforms.psyverse.fun/directory.html#entry-1139) | FR · 工具未核实正文
+- [PrivateBin · paste.chapril.org](https://platforms.psyverse.fun/directory.html#entry-1138) | FR · 工具未核实正文
+- [PrivateBin · ots.allburosolutions.be](https://platforms.psyverse.fun/directory.html#entry-1137) | FR · 工具未核实正文
+- [PrivateBin · bin.tiekoetter.com](https://platforms.psyverse.fun/directory.html#entry-1136) | EN · 工具未核实正文
 
 ## 极客代码与分发
-- TextDB | ZH · 辅助工具回读
-- JSFiddle | ZH · 辅助工具回读
-- openSUSE Paste | EN · 辅助工具回读
-- FTB Paste | EN · 辅助工具回读
-- Pastebin.fi | EN · 辅助工具回读
-- pastefy.app | EN · 工具未核实正文
-- zerobin.no | EN · 工具未核实正文
-- tasty.rocks | EN · 辅助工具回读
-- paste.rbn.gr | EN · 辅助工具回读
-- p.kapsi.fi | EN · 辅助工具回读
-- bin.nixnet.services | EN · 辅助工具回读
-- bin.mezzo.moe | EN · 辅助工具回读
-- bin.hbubli.cc | EN · 辅助工具回读
-- bin.bloat.cat | EN · 辅助工具回读
-- secrets.bytekrieger.de | DE · 辅助工具回读
-- bin.0xfc.de | DE · 辅助工具回读
-- bin.wantguns.dev | EN · 辅助工具回读
-- privatenotes.canwork.cloud (canWork Cloud PrivateNotes) | EN · 辅助工具回读
-- pastie.dev (Pastie.dev) | EN · 工具未核实正文
-- pastebin.ai (Pastebin.ai) | EN · 辅助工具回读
-- ipasteit.bond (IPasteIt) | EN · 工具未核实正文
-- paste.squadroom.app (SquadRoom Paste) | EN · 辅助工具回读
-- markdownpastebin.com (MarkdownPastebin) | EN · 工具未核实正文
-- logshare.in (LogShare) | EN · 辅助工具回读
-- www.primenotepad.com/share-text (PrimeNotepad) | EN · 辅助工具回读
-- basedbin.fly.dev (BasedBin) | EN · 辅助工具回读
-- txtbin.org (TxtBin PrivateBin) | EN · 辅助工具回读
-- www.geany.org/p/ (Geany Pastebin) | EN · 工具未核实正文
-- paste.swordarmor.fr (Paste it §) | FR · 辅助工具回读
-- pastecn.com (pastecn) | EN · 辅助工具回读
-- dochost.io (dochost) | EN · 实发已核验
-- haste.prod.getfire.bot (Fire Hastebin) | EN · 工具未核实正文
-- tutpaste.com (TutPaste) | EN · 辅助工具回读
-- pasteithere.com (Paste It Here) | EN · 辅助工具回读
-- n0paste.eu (n0paste.eu Paste) | EN · 辅助工具回读
-- commie.io (Commie Paste) | EN · 工具未核实正文
-- pastecode.ru (Pastecode Russia) | RU · 辅助工具回读
-- xi.pe (xi.pe Plain-Text Paste API) | EN · 辅助工具回读
-- paste.bea.sh (Bea Paste) | EN · 辅助工具回读
-- zerobin-legacy.dssr.ch (dSSR ZeroBin 0.20) | DE · 工具未核实正文
-- bin.jarkon.fi (Jarkon Bin) | EN · 辅助工具回读
-- hastebin.dev (Hastebin.dev Public Node) | EN · 工具未核实正文
-- pastes.fmhy.net (Snowbin Pastebin) | EN · 辅助工具回读
-- beanpaste.fun (BeanPaste) | EN · 辅助工具回读
-- 235523.xyz (MicroBin Public Node) | EN · 辅助工具回读
-- bin.bloerg.net (Bloerg Wastebin) | EN · 工具未核实正文
-- paste.nobaraproject.org (Nobara Project PrivateBin) | EN · 辅助工具回读
-- paste.milkywan.fr (MilkyWan PrivateBin) | FR · 辅助工具回读
-- paste.parinux.org (Parinux PrivateBin) | FR · 辅助工具回读
-- bin.garudalinux.org (Garuda Linux PrivateBin) | EN · 旧回执超期
-- yhjf.gumin.cc.cd/ (YHjf PrivateBin) | EN · 旧回执超期
-- xkwy2018.com/PrivateBin/ (xkwy2018 PrivateBin) | EN · 旧回执超期
-- ktbky.kaaass.net/paste/ (KAAASS PrivateBin) | EN · 旧回执超期
-- hoyfamily.tech/private/ (HoyFamily PrivateBin) | EN · 旧回执超期
-- photistic.org/paste/ (Photistic PrivateBin) | EN · 旧回执超期
-- www.encrypt0r.net/privatebin/ (Encrypt0r PrivateBin) | EN · 旧回执超期
-- zerobin.oliverbuda.de (Oliver Buda PrivateBin) | DE · 旧回执超期
-- pvnotes.sms-electro.no (SMS Electro PrivateBin) | EN · 旧回执超期
-- secure.popien-webdesign.de (Popien Webdesign PrivateBin) | DE · 旧回执超期
-- gilles.wittezaele.fr/paste/ (Gilles Wittezaele PrivateBin) | FR · 旧回执超期
-- pw.bwv-net.de (BWV-Net PrivateBin) | DE · 旧回执超期
-- privatebin.diyarciftci.xyz (DiyarCiftci PrivateBin) | EN · 旧回执超期
-- securebin.fastm.de (FastM PrivateData PrivateBin) | DE · 旧回执超期
-- privatebin-ext.dnx.lu (DNX Luxembourg PrivateBin) | EN · 旧回执超期
-- private.cyclelab.eu (CycleLab EU PrivateBin) | EN · 旧回执超期
-- logs.notifiarr.com (Notifiarr PrivateBin) | EN · 旧回执超期
-- copypaste.aiagency.now (AI Agency PrivateBin) | EN · 旧回执超期
-- private.nowhere.com.au (Nowhere.com.au PrivateBin) | EN · 旧回执超期
-- bin.readthedocs.fr (ReadTheDocs Bin) | FR · 工具未核实正文
-- paste.unit193.net (Unit193 ZeroBin) | EN · 工具未核实正文
-- privatepastebin.com (Private Paste Bin PrivateBin) | EN · 旧回执超期
-- paste.momobako.com (Nanahira's Pastebin PrivateBin) | EN · 旧回执超期
-- pastebin.24unix.net (24unix.net PrivateBin) | EN · 旧回执超期
-- ponypaste.de (PonyPaste PrivateBin) | DE · 旧回执超期
-- privatebin.mbiz.io (Monsieur Biz PrivateBin) | FR · 旧回执超期
-- 8n1.org (Nu::Simple Pastebin) | EN · 辅助工具回读
-- paste.grammicals.com (Grammicals PrivateBin) | EN · 旧回执超期
-- ots.pfcloud.io (Pfcloud PrivateBin) | EN · 旧回执超期
-- bin.lysator.liu.se (Lysator Wastebin) | EN · 辅助工具回读
-- bin.chimuc.com (ChiMuc PrivateBin) | VI · 旧回执超期
-- paste.tech-port.de (Tech-Port Paste PrivateBin) | DE · 旧回执超期
-- bin.vdx.sh (VDX Bin PrivateBin) | EN · 旧回执超期
-- pb.fly.dev (Fly.dev PrivateBin) | EN · 旧回执超期
-- lukisko.eu/privbin/ (MyBin PrivateBin) | EN · 旧回执超期
-- secure.superior.nl/paste/ (Superior B.V. PrivateBin) | NL · 旧回执超期
-- bin.habedieeh.re (EhrenBin PrivateBin) | DE · 旧回执超期
-- paste.helkor.eu (Helkor.eu PrivateBin) | EN · 旧回执超期
-- privatebin.zebandt.dev (Zebandt PrivateBin) | EN · 旧回执超期
-- bin.jmayr.de (JMayr PrivateBin) | DE · 旧回执超期
-- paste.i2pd.xyz (PurpleI2P PrivateBin) | EN · 旧回执超期
-- privatebin.freinetz.ch (Freinetz CH PrivateBin) | DE · 旧回执超期
-- paste.tecff.de (TecFF PrivateBin) | DE · 旧回执超期
-- privatebin.unige.ch (UNIGE PrivateBin) | FR · 旧回执超期
-- privatebin.is (PrivateBin.is) | EN · 旧回执超期
-- zbin.io (zbin.io PrivateBin) | EN · 旧回执超期
-- notas.gatooscuro.xyz (Notas Gato Oscuro PrivateBin) | ES · 旧回执超期
-- p.dousse.eu (DousseBin PrivateBin) | FR · 旧回执超期
-- ots.ip-projects.de (IPP PrivateBin) | DE · 旧回执超期
-- secrets.janjaapvandijk.nl (Janjaap van Dijk Secrets PrivateBin) | NL · 旧回执超期
-- bin.2255.me (Roki's PrivateBin) | EN · 旧回执超期
-- ots.kocsar.com (Kocsar PrivateBin) | EN · 旧回执超期
-- paste.captain.webhop.org (Captain Webhop PrivateBin) | EN · 旧回执超期
-- privatebin.kilya.net (Kilya PrivateBin) | EN · 旧回执超期
-- pb.fbin.in (FBin PrivateBin) | EN · 旧回执超期
-- hot.phat.wales (Hot Phat Wales PrivateBin) | EN · 旧回执超期
-- vadian.cc (Vadian.cc PrivateBin) | EN · 旧回执超期
-- paste.linxx.net (Linxx PrivateBin) | EN · 旧回执超期
-- paste.apphoster.cc (AppHoster PrivateBin) | EN · 旧回执超期
-- private.keokee.com (Keokee PrivateBin) | EN · 旧回执超期
-- paste.encrypt.co.il (Encrypted Pastes PrivateBin) | EN · 旧回执超期
-- pbin.app.nyara.cloud (Nyara.cloud PrivateBin) | EN · 旧回执超期
-- bin.graveyard.sh (Graveyard.sh PrivateBin) | EN · 旧回执超期
-- pastebin.kelsoncraft.net (Kelsoncraft PrivateBin) | EN · 旧回执超期
-- bin.outv.im (Outv.im PrivateBin) | EN · 旧回执超期
-- enjoys.rocks (RockBin PrivateBin) | EN · 旧回执超期
-- privatebin.lol (PrivateBin.lol) | EN · 旧回执超期
-- paste.plus (Paste.plus PrivateBin) | EN · 旧回执超期
-- pastie.io (Pastie.io) | EN · 辅助工具回读
-- paste.eccologic.net (Eccologic PrivateBin) | EN · 旧回执超期
-- paste.fckswg.de (fckswgPaste PrivateBin) | DE · 旧回执超期
-- paste.gstd.eu (gstd.eu PrivateBin) | EN · 旧回执超期
-- paste.coalserver.de (Coalbin PrivateBin) | DE · 旧回执超期
-- bin.6600.fyi (6600.fyi PrivateBin) | EN · 旧回执超期
-- textbin.quick-space.de (Quick-Space TextBin) | DE · 旧回执超期
-- 03c.de (03c.de PrivateBin) | DE · 工具未核实正文
-- passwords.gestionalda.com (Alda Passwords PrivateBin) | ES · 旧回执超期
-- defuse.ca (Defuse Security Encrypted Pastebin) | EN · 辅助工具回读
-- tools.beardic.cn/paste/ (Beardic PrivateBin) | ZH · 旧回执超期
-- privatebin.seattlematrix.org (Seattle Matrix PrivateBin) | EN · 旧回执超期
-- snip.dssr.ch (DSSR PrivateBin) | DE · 旧回执超期
-- paste.nz (Paste.nz PrivateBin) | EN · 旧回执超期
-- safepad.pagnozzi.info (SafePAD PrivateBin) | IT · 旧回执超期
-- pastebin.hot-chilli.net (Hot-Chilli PrivateBin) | EN · 旧回执超期
-- bin.senofo.de (Senofo PrivateBin) | DE · 旧回执超期
-- paste.vonar.ch (Paste | EN · 旧回执超期
-- paste.elyday.net (Elyday MyPaste PrivateBin) | DE · 旧回执超期
-- paste.webevolutions.ch (WebEvolutions PrivateBin) | FR · 旧回执超期
-- paste.ethernia.net (Ethernia PrivateBin) | EN · 旧回执超期
-- cpaste.org (CPaste PrivateBin) | EN · 旧回执超期
-- notizen.freifunk-ba.de (Freifunk BA PrivateBin) | DE · 旧回执超期
-- paste.omnios.org (OmniOS PrivateBin) | EN · 工具未核实正文
-- 0bin.xyz (Papyrus Paste) | EN · 工具未核实正文
-- anonpaste.org (AnonPaste PrivateBin) | EN · 旧回执超期
-- nopaste.net (pcopy REST Clipboard) | EN · 辅助工具回读
-- privatebin.cc (PrivateBin.cc) | EN · 旧回执超期
-- geheimvandesmit.nl (SMIT PrivateBin) | NL · 旧回执超期
-- privatebin.devol.it (Devol PrivateBin) | IT · 旧回执超期
-- paste.myconan.net (MyConan Zeropaste) | EN · 辅助工具回读
-- pb.jaska.cc (Jaska PrivateBin) | EN · 旧回执超期
-- privatebin.vaclavek.cloud (Vaclavek PrivateBin) | EN · 旧回执超期
-- otp.media-kontor.com (Media-Kontor PrivateBin) | DE · 旧回执超期
-- privatebin.app (Binero PrivateBin) | EN · 旧回执超期
-- paste.mayhem.academy (Mayhem PrivateBin) | FR · 旧回执超期
-- paste.lugons.org (LUGONS PrivateBin) | EN · 旧回执超期
-- 0bin.ch (Swiss 0bin PrivateBin) | DE · 旧回执超期
-- paste.opendev.org (OpenDev LodgeIt) | EN · 辅助工具回读
-- paste.dvotx.org (dvotx PrivateBin) | EN · 旧回执超期
-- privatebin.ch (Swiss PrivateBin) | EN · 旧回执超期
-- bin.idrix.fr (IDRIX PrivateBin) | FR · 旧回执超期
-- paste.tr (Turkish Pastebin) | TR · 辅助工具回读
-- paste.coagul.org (COAGUL Goploader) | FR · 工具未核实正文
-- paste.fhrnet.eu (FHRNet Paste) | EN · 辅助工具回读
-- paste.org.cn (代码便利贴) | ZH · 工具未核实正文
-- paste.cat (Paste.cat) | EN · 辅助工具回读
-- mocki.io (Public Mock API) | EN · 辅助工具回读
-- paste.in.ua (piu Pastebin) | EN · 辅助工具回读
-- haste.rys.pw (Rys Hastebin) | EN · 工具未核实正文
-- paste.labymod.net (LabyMod Paste) | EN · 工具未核实正文
-- qu.ax | EN · 辅助工具回读
-- paste.fyi | EN · 辅助工具回读
-- paste.gentoozh.org (Gentoo-zh Paste) | EN · 辅助工具回读
-- wastebin.zip | EN · 工具未核实正文
-- freepastebin.com (FreePastebin) | EN · 辅助工具回读
-- nullpaste.org (NullPaste) | EN · 工具未核实正文
-- ptsv3.com (PTSV3) | EN · 工具未核实正文
-- tmpfiles.org (/tmp/files) | EN · 工具未核实正文
-- pastebin.cz (Pastebin.cz) | EN · 辅助工具回读
-- webhook.site | EN · 工具未核实正文
-- paste.pm | EN · 辅助工具回读
-- paste.jvnv.net (JVnV Pastebin) | EN · 辅助工具回读
-- copyandpaste.at | EN · 工具未核实正文
-- api.restful-api.dev | EN · 辅助工具回读
-- haste.potat.app | EN · 工具未核实正文
-- paste.trom.tf | EN · 工具未核实正文
-- p.ip.fi | EN · 辅助工具回读
-- paste.laravel.io | EN · 辅助工具回读
-- jsonkeeper.com | EN · 辅助工具回读
-- hastebin.de | DE · 工具未核实正文
-- snippet.host | EN · 辅助工具回读
-- p.iotek.org | EN · 辅助工具回读
-- haste.unbelievaboat.com | EN · 工具未核实正文
-- batbin.me | EN · 辅助工具回读
-- paste.enginehub.org | EN · 辅助工具回读
-- katb.in | EN · 辅助工具回读
-- paste.gentoo.zip | EN · 辅助工具回读
-- hst.sh | EN · 工具未核实正文
-- paste.osmc.tv | EN · 辅助工具回读
-- bin.birdflop.com | EN · 工具未核实正文
-- mclo.gs | EN · 辅助工具回读
-- pastes.dev | EN · 工具未核实正文
-- paste.gg | EN · 工具未核实正文
-- ShaderToy | EN · 储备资源
-- Raw Multilingual KO CDN | KO · 合并或镜像
-- Raw Multilingual JA CDN | JA · 合并或镜像
-- Raw Multilingual ES CDN | ES · 合并或镜像
-- Raw Multilingual DE CDN | DE · 合并或镜像
-- Raw Multilingual FR CDN | FR · 合并或镜像
-- GCore jsDelivr Manifest | EN · 合并或镜像
-- Fastly jsDelivr Manifest | EN · 合并或镜像
-- Statically Silicon CDN | EN · 合并或镜像
-- Statically Manifest CDN | EN · 合并或镜像
-- jsDelivr Silicon Mirror | EN · 合并或镜像
-- jsDelivr Manifest Mirror | EN · 合并或镜像
-- Raw Silicon CDN | EN · 合并或镜像
-- Raw Manifest CDN | EN · 合并或镜像
-- Statically CDN | EN · 合并或镜像
-- Paste.rs Rust Code & Text Drop | EN · 合并或镜像
-- CachyOS Paste | RU · 工具未核实正文
-- Paste2.org | RU · 辅助工具回读
-- Raw GitHub | EN · 合并或镜像
-- jsDelivr Global Open CDN | EN · 合并或镜像
-- paste.helpch.at | EN · 工具未核实正文
-- hastebin (zneix) | EN · 工具未核实正文
-- paste.openstack.org | EN · 辅助工具回读
-- paste.centos.org | EN · 工具未核实正文
-- paste.debian.net | EN · 工具未核实正文
-- pastemyst | EN · 辅助工具回读
-- cl1p.net | EN · 工具未核实正文
-- paste.sh | EN · 工具未核实正文
-- paste.c-net.org | EN · 辅助工具回读
-- dpaste.com | EN · 工具未核实正文
-- rentry.co | EN · 实发已核验
-- paste.rs | EN · 工具未核实正文
+
+共 233 条，实发已核验 2 条
+
+- [TextDB](https://platforms.psyverse.fun/directory.html#entry-1035) | ZH · 辅助工具回读
+- [JSFiddle](https://platforms.psyverse.fun/directory.html#entry-1034) | ZH · 辅助工具回读
+- [openSUSE Paste](https://platforms.psyverse.fun/directory.html#entry-1033) | EN · 辅助工具回读
+- [FTB Paste](https://platforms.psyverse.fun/directory.html#entry-1032) | EN · 辅助工具回读
+- [Pastebin.fi](https://platforms.psyverse.fun/directory.html#entry-1031) | EN · 辅助工具回读
+- [pastefy.app](https://platforms.psyverse.fun/directory.html#entry-939) | EN · 工具未核实正文
+- [zerobin.no](https://platforms.psyverse.fun/directory.html#entry-937) | EN · 工具未核实正文
+- [tasty.rocks](https://platforms.psyverse.fun/directory.html#entry-936) | EN · 辅助工具回读
+- [paste.rbn.gr](https://platforms.psyverse.fun/directory.html#entry-935) | EN · 辅助工具回读
+- [p.kapsi.fi](https://platforms.psyverse.fun/directory.html#entry-934) | EN · 辅助工具回读
+- [bin.nixnet.services](https://platforms.psyverse.fun/directory.html#entry-933) | EN · 辅助工具回读
+- [bin.mezzo.moe](https://platforms.psyverse.fun/directory.html#entry-932) | EN · 辅助工具回读
+- [bin.hbubli.cc](https://platforms.psyverse.fun/directory.html#entry-931) | EN · 辅助工具回读
+- [bin.bloat.cat](https://platforms.psyverse.fun/directory.html#entry-930) | EN · 辅助工具回读
+- [secrets.bytekrieger.de](https://platforms.psyverse.fun/directory.html#entry-929) | DE · 辅助工具回读
+- [bin.0xfc.de](https://platforms.psyverse.fun/directory.html#entry-928) | DE · 辅助工具回读
+- [bin.wantguns.dev](https://platforms.psyverse.fun/directory.html#entry-877) | EN · 辅助工具回读
+- [privatenotes.canwork.cloud (canWork Cloud PrivateNotes)](https://platforms.psyverse.fun/directory.html#entry-874) | EN · 辅助工具回读
+- [pastie.dev (Pastie.dev)](https://platforms.psyverse.fun/directory.html#entry-868) | EN · 工具未核实正文
+- [pastebin.ai (Pastebin.ai)](https://platforms.psyverse.fun/directory.html#entry-856) | EN · 辅助工具回读
+- [ipasteit.bond (IPasteIt)](https://platforms.psyverse.fun/directory.html#entry-854) | EN · 工具未核实正文
+- [paste.squadroom.app (SquadRoom Paste)](https://platforms.psyverse.fun/directory.html#entry-853) | EN · 辅助工具回读
+- [markdownpastebin.com (MarkdownPastebin)](https://platforms.psyverse.fun/directory.html#entry-850) | EN · 工具未核实正文
+- [logshare.in (LogShare)](https://platforms.psyverse.fun/directory.html#entry-844) | EN · 辅助工具回读
+- [www.primenotepad.com/share-text (PrimeNotepad)](https://platforms.psyverse.fun/directory.html#entry-841) | EN · 辅助工具回读
+- [basedbin.fly.dev (BasedBin)](https://platforms.psyverse.fun/directory.html#entry-836) | EN · 辅助工具回读
+- [txtbin.org (TxtBin PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-835) | EN · 辅助工具回读
+- [www.geany.org/p/ (Geany Pastebin)](https://platforms.psyverse.fun/directory.html#entry-833) | EN · 工具未核实正文
+- [paste.swordarmor.fr (Paste it §)](https://platforms.psyverse.fun/directory.html#entry-832) | FR · 辅助工具回读
+- [pastecn.com (pastecn)](https://platforms.psyverse.fun/directory.html#entry-831) | EN · 辅助工具回读
+- [dochost.io (dochost)](https://platforms.psyverse.fun/directory.html#entry-830) | EN · 实发已核验
+- [haste.prod.getfire.bot (Fire Hastebin)](https://platforms.psyverse.fun/directory.html#entry-829) | EN · 工具未核实正文
+- [tutpaste.com (TutPaste)](https://platforms.psyverse.fun/directory.html#entry-828) | EN · 辅助工具回读
+- [pasteithere.com (Paste It Here)](https://platforms.psyverse.fun/directory.html#entry-827) | EN · 辅助工具回读
+- [n0paste.eu (n0paste.eu Paste)](https://platforms.psyverse.fun/directory.html#entry-826) | EN · 辅助工具回读
+- [commie.io (Commie Paste)](https://platforms.psyverse.fun/directory.html#entry-822) | EN · 工具未核实正文
+- [pastecode.ru (Pastecode Russia)](https://platforms.psyverse.fun/directory.html#entry-821) | RU · 辅助工具回读
+- [xi.pe (xi.pe Plain-Text Paste API)](https://platforms.psyverse.fun/directory.html#entry-820) | EN · 辅助工具回读
+- [paste.bea.sh (Bea Paste)](https://platforms.psyverse.fun/directory.html#entry-818) | EN · 辅助工具回读
+- [zerobin-legacy.dssr.ch (dSSR ZeroBin 0.20)](https://platforms.psyverse.fun/directory.html#entry-805) | DE · 工具未核实正文
+- [bin.jarkon.fi (Jarkon Bin)](https://platforms.psyverse.fun/directory.html#entry-804) | EN · 辅助工具回读
+- [hastebin.dev (Hastebin.dev Public Node)](https://platforms.psyverse.fun/directory.html#entry-799) | EN · 工具未核实正文
+- [pastes.fmhy.net (Snowbin Pastebin)](https://platforms.psyverse.fun/directory.html#entry-796) | EN · 辅助工具回读
+- [beanpaste.fun (BeanPaste)](https://platforms.psyverse.fun/directory.html#entry-795) | EN · 辅助工具回读
+- [235523.xyz (MicroBin Public Node)](https://platforms.psyverse.fun/directory.html#entry-794) | EN · 辅助工具回读
+- [bin.bloerg.net (Bloerg Wastebin)](https://platforms.psyverse.fun/directory.html#entry-793) | EN · 工具未核实正文
+- [paste.nobaraproject.org (Nobara Project PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-786) | EN · 辅助工具回读
+- [paste.milkywan.fr (MilkyWan PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-785) | FR · 辅助工具回读
+- [paste.parinux.org (Parinux PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-784) | FR · 辅助工具回读
+- [bin.garudalinux.org (Garuda Linux PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-772) | EN · 旧回执超期
+- [yhjf.gumin.cc.cd/ (YHjf PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-766) | EN · 旧回执超期
+- [xkwy2018.com/PrivateBin/ (xkwy2018 PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-765) | EN · 旧回执超期
+- [ktbky.kaaass.net/paste/ (KAAASS PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-764) | EN · 旧回执超期
+- [hoyfamily.tech/private/ (HoyFamily PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-763) | EN · 旧回执超期
+- [photistic.org/paste/ (Photistic PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-762) | EN · 旧回执超期
+- [www.encrypt0r.net/privatebin/ (Encrypt0r PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-761) | EN · 旧回执超期
+- [zerobin.oliverbuda.de (Oliver Buda PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-760) | DE · 旧回执超期
+- [pvnotes.sms-electro.no (SMS Electro PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-759) | EN · 旧回执超期
+- [secure.popien-webdesign.de (Popien Webdesign PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-758) | DE · 旧回执超期
+- [gilles.wittezaele.fr/paste/ (Gilles Wittezaele PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-757) | FR · 旧回执超期
+- [pw.bwv-net.de (BWV-Net PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-756) | DE · 旧回执超期
+- [privatebin.diyarciftci.xyz (DiyarCiftci PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-755) | EN · 旧回执超期
+- [securebin.fastm.de (FastM PrivateData PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-753) | DE · 旧回执超期
+- [privatebin-ext.dnx.lu (DNX Luxembourg PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-752) | EN · 旧回执超期
+- [private.cyclelab.eu (CycleLab EU PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-750) | EN · 旧回执超期
+- [logs.notifiarr.com (Notifiarr PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-746) | EN · 旧回执超期
+- [copypaste.aiagency.now (AI Agency PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-742) | EN · 旧回执超期
+- [private.nowhere.com.au (Nowhere.com.au PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-741) | EN · 旧回执超期
+- [bin.readthedocs.fr (ReadTheDocs Bin)](https://platforms.psyverse.fun/directory.html#entry-739) | FR · 工具未核实正文
+- [paste.unit193.net (Unit193 ZeroBin)](https://platforms.psyverse.fun/directory.html#entry-733) | EN · 工具未核实正文
+- [privatepastebin.com (Private Paste Bin PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-731) | EN · 旧回执超期
+- [paste.momobako.com (Nanahira's Pastebin PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-730) | EN · 旧回执超期
+- [pastebin.24unix.net (24unix.net PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-728) | EN · 旧回执超期
+- [ponypaste.de (PonyPaste PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-727) | DE · 旧回执超期
+- [privatebin.mbiz.io (Monsieur Biz PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-724) | FR · 旧回执超期
+- [8n1.org (Nu::Simple Pastebin)](https://platforms.psyverse.fun/directory.html#entry-721) | EN · 辅助工具回读
+- [paste.grammicals.com (Grammicals PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-720) | EN · 旧回执超期
+- [ots.pfcloud.io (Pfcloud PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-719) | EN · 旧回执超期
+- [bin.lysator.liu.se (Lysator Wastebin)](https://platforms.psyverse.fun/directory.html#entry-718) | EN · 辅助工具回读
+- [bin.chimuc.com (ChiMuc PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-717) | VI · 旧回执超期
+- [paste.tech-port.de (Tech-Port Paste PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-716) | DE · 旧回执超期
+- [bin.vdx.sh (VDX Bin PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-713) | EN · 旧回执超期
+- [pb.fly.dev (Fly.dev PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-712) | EN · 旧回执超期
+- [lukisko.eu/privbin/ (MyBin PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-711) | EN · 旧回执超期
+- [secure.superior.nl/paste/ (Superior B.V. PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-710) | NL · 旧回执超期
+- [bin.habedieeh.re (EhrenBin PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-708) | DE · 旧回执超期
+- [paste.helkor.eu (Helkor.eu PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-705) | EN · 旧回执超期
+- [privatebin.zebandt.dev (Zebandt PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-704) | EN · 旧回执超期
+- [bin.jmayr.de (JMayr PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-703) | DE · 旧回执超期
+- [paste.i2pd.xyz (PurpleI2P PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-702) | EN · 旧回执超期
+- [privatebin.freinetz.ch (Freinetz CH PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-701) | DE · 旧回执超期
+- [paste.tecff.de (TecFF PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-698) | DE · 旧回执超期
+- [privatebin.unige.ch (UNIGE PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-697) | FR · 旧回执超期
+- [privatebin.is (PrivateBin.is)](https://platforms.psyverse.fun/directory.html#entry-696) | EN · 旧回执超期
+- [zbin.io (zbin.io PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-693) | EN · 旧回执超期
+- [notas.gatooscuro.xyz (Notas Gato Oscuro PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-692) | ES · 旧回执超期
+- [p.dousse.eu (DousseBin PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-691) | FR · 旧回执超期
+- [ots.ip-projects.de (IPP PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-690) | DE · 旧回执超期
+- [secrets.janjaapvandijk.nl (Janjaap van Dijk Secrets PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-689) | NL · 旧回执超期
+- [bin.2255.me (Roki's PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-688) | EN · 旧回执超期
+- [ots.kocsar.com (Kocsar PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-687) | EN · 旧回执超期
+- [paste.captain.webhop.org (Captain Webhop PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-686) | EN · 旧回执超期
+- [privatebin.kilya.net (Kilya PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-685) | EN · 旧回执超期
+- [pb.fbin.in (FBin PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-684) | EN · 旧回执超期
+- [hot.phat.wales (Hot Phat Wales PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-683) | EN · 旧回执超期
+- [vadian.cc (Vadian.cc PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-682) | EN · 旧回执超期
+- [paste.linxx.net (Linxx PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-681) | EN · 旧回执超期
+- [paste.apphoster.cc (AppHoster PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-680) | EN · 旧回执超期
+- [private.keokee.com (Keokee PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-679) | EN · 旧回执超期
+- [paste.encrypt.co.il (Encrypted Pastes PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-678) | EN · 旧回执超期
+- [pbin.app.nyara.cloud (Nyara.cloud PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-675) | EN · 旧回执超期
+- [bin.graveyard.sh (Graveyard.sh PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-672) | EN · 旧回执超期
+- [pastebin.kelsoncraft.net (Kelsoncraft PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-669) | EN · 旧回执超期
+- [bin.outv.im (Outv.im PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-668) | EN · 旧回执超期
+- [enjoys.rocks (RockBin PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-667) | EN · 旧回执超期
+- [privatebin.lol (PrivateBin.lol)](https://platforms.psyverse.fun/directory.html#entry-666) | EN · 旧回执超期
+- [paste.plus (Paste.plus PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-663) | EN · 旧回执超期
+- [pastie.io (Pastie.io)](https://platforms.psyverse.fun/directory.html#entry-658) | EN · 辅助工具回读
+- [paste.eccologic.net (Eccologic PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-657) | EN · 旧回执超期
+- [paste.fckswg.de (fckswgPaste PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-653) | DE · 旧回执超期
+- [paste.gstd.eu (gstd.eu PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-651) | EN · 旧回执超期
+- [paste.coalserver.de (Coalbin PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-650) | DE · 旧回执超期
+- [bin.6600.fyi (6600.fyi PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-648) | EN · 旧回执超期
+- [textbin.quick-space.de (Quick-Space TextBin)](https://platforms.psyverse.fun/directory.html#entry-647) | DE · 旧回执超期
+- [03c.de (03c.de PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-645) | DE · 工具未核实正文
+- [passwords.gestionalda.com (Alda Passwords PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-644) | ES · 旧回执超期
+- [defuse.ca (Defuse Security Encrypted Pastebin)](https://platforms.psyverse.fun/directory.html#entry-643) | EN · 辅助工具回读
+- [tools.beardic.cn/paste/ (Beardic PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-642) | ZH · 旧回执超期
+- [privatebin.seattlematrix.org (Seattle Matrix PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-641) | EN · 旧回执超期
+- [snip.dssr.ch (DSSR PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-640) | DE · 旧回执超期
+- [paste.nz (Paste.nz PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-639) | EN · 旧回执超期
+- [safepad.pagnozzi.info (SafePAD PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-638) | IT · 旧回执超期
+- [pastebin.hot-chilli.net (Hot-Chilli PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-636) | EN · 旧回执超期
+- [bin.senofo.de (Senofo PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-635) | DE · 旧回执超期
+- [paste.vonar.ch (Paste](https://platforms.psyverse.fun/directory.html#entry-634) | EN · 旧回执超期
+- [paste.elyday.net (Elyday MyPaste PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-633) | DE · 旧回执超期
+- [paste.webevolutions.ch (WebEvolutions PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-632) | FR · 旧回执超期
+- [paste.ethernia.net (Ethernia PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-631) | EN · 旧回执超期
+- [cpaste.org (CPaste PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-630) | EN · 旧回执超期
+- [notizen.freifunk-ba.de (Freifunk BA PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-627) | DE · 旧回执超期
+- [paste.omnios.org (OmniOS PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-626) | EN · 工具未核实正文
+- [0bin.xyz (Papyrus Paste)](https://platforms.psyverse.fun/directory.html#entry-625) | EN · 工具未核实正文
+- [anonpaste.org (AnonPaste PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-624) | EN · 旧回执超期
+- [nopaste.net (pcopy REST Clipboard)](https://platforms.psyverse.fun/directory.html#entry-622) | EN · 辅助工具回读
+- [privatebin.cc (PrivateBin.cc)](https://platforms.psyverse.fun/directory.html#entry-621) | EN · 旧回执超期
+- [geheimvandesmit.nl (SMIT PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-618) | NL · 旧回执超期
+- [privatebin.devol.it (Devol PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-617) | IT · 旧回执超期
+- [paste.myconan.net (MyConan Zeropaste)](https://platforms.psyverse.fun/directory.html#entry-616) | EN · 辅助工具回读
+- [pb.jaska.cc (Jaska PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-615) | EN · 旧回执超期
+- [privatebin.vaclavek.cloud (Vaclavek PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-614) | EN · 旧回执超期
+- [otp.media-kontor.com (Media-Kontor PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-613) | DE · 旧回执超期
+- [privatebin.app (Binero PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-612) | EN · 旧回执超期
+- [paste.mayhem.academy (Mayhem PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-611) | FR · 旧回执超期
+- [paste.lugons.org (LUGONS PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-610) | EN · 旧回执超期
+- [0bin.ch (Swiss 0bin PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-609) | DE · 旧回执超期
+- [paste.opendev.org (OpenDev LodgeIt)](https://platforms.psyverse.fun/directory.html#entry-607) | EN · 辅助工具回读
+- [paste.dvotx.org (dvotx PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-606) | EN · 旧回执超期
+- [privatebin.ch (Swiss PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-603) | EN · 旧回执超期
+- [bin.idrix.fr (IDRIX PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-600) | FR · 旧回执超期
+- [paste.tr (Turkish Pastebin)](https://platforms.psyverse.fun/directory.html#entry-593) | TR · 辅助工具回读
+- [paste.coagul.org (COAGUL Goploader)](https://platforms.psyverse.fun/directory.html#entry-583) | FR · 工具未核实正文
+- [paste.fhrnet.eu (FHRNet Paste)](https://platforms.psyverse.fun/directory.html#entry-580) | EN · 辅助工具回读
+- [paste.org.cn (代码便利贴)](https://platforms.psyverse.fun/directory.html#entry-579) | ZH · 工具未核实正文
+- [paste.cat (Paste.cat)](https://platforms.psyverse.fun/directory.html#entry-577) | EN · 辅助工具回读
+- [mocki.io (Public Mock API)](https://platforms.psyverse.fun/directory.html#entry-576) | EN · 辅助工具回读
+- [paste.in.ua (piu Pastebin)](https://platforms.psyverse.fun/directory.html#entry-572) | EN · 辅助工具回读
+- [haste.rys.pw (Rys Hastebin)](https://platforms.psyverse.fun/directory.html#entry-571) | EN · 工具未核实正文
+- [paste.labymod.net (LabyMod Paste)](https://platforms.psyverse.fun/directory.html#entry-569) | EN · 工具未核实正文
+- [qu.ax](https://platforms.psyverse.fun/directory.html#entry-565) | EN · 辅助工具回读
+- [paste.fyi](https://platforms.psyverse.fun/directory.html#entry-562) | EN · 辅助工具回读
+- [paste.gentoozh.org (Gentoo-zh Paste)](https://platforms.psyverse.fun/directory.html#entry-561) | EN · 辅助工具回读
+- [wastebin.zip](https://platforms.psyverse.fun/directory.html#entry-558) | EN · 工具未核实正文
+- [freepastebin.com (FreePastebin)](https://platforms.psyverse.fun/directory.html#entry-557) | EN · 辅助工具回读
+- [nullpaste.org (NullPaste)](https://platforms.psyverse.fun/directory.html#entry-556) | EN · 工具未核实正文
+- [ptsv3.com (PTSV3)](https://platforms.psyverse.fun/directory.html#entry-555) | EN · 工具未核实正文
+- [tmpfiles.org (/tmp/files)](https://platforms.psyverse.fun/directory.html#entry-554) | EN · 工具未核实正文
+- [pastebin.cz (Pastebin.cz)](https://platforms.psyverse.fun/directory.html#entry-553) | EN · 辅助工具回读
+- [webhook.site](https://platforms.psyverse.fun/directory.html#entry-552) | EN · 工具未核实正文
+- [paste.pm](https://platforms.psyverse.fun/directory.html#entry-551) | EN · 辅助工具回读
+- [paste.jvnv.net (JVnV Pastebin)](https://platforms.psyverse.fun/directory.html#entry-544) | EN · 辅助工具回读
+- [copyandpaste.at](https://platforms.psyverse.fun/directory.html#entry-540) | EN · 工具未核实正文
+- [api.restful-api.dev](https://platforms.psyverse.fun/directory.html#entry-537) | EN · 辅助工具回读
+- [haste.potat.app](https://platforms.psyverse.fun/directory.html#entry-535) | EN · 工具未核实正文
+- [paste.trom.tf](https://platforms.psyverse.fun/directory.html#entry-533) | EN · 工具未核实正文
+- [p.ip.fi](https://platforms.psyverse.fun/directory.html#entry-529) | EN · 辅助工具回读
+- [paste.laravel.io](https://platforms.psyverse.fun/directory.html#entry-521) | EN · 辅助工具回读
+- [jsonkeeper.com](https://platforms.psyverse.fun/directory.html#entry-520) | EN · 辅助工具回读
+- [hastebin.de](https://platforms.psyverse.fun/directory.html#entry-518) | DE · 工具未核实正文
+- [snippet.host](https://platforms.psyverse.fun/directory.html#entry-517) | EN · 辅助工具回读
+- [p.iotek.org](https://platforms.psyverse.fun/directory.html#entry-515) | EN · 辅助工具回读
+- [haste.unbelievaboat.com](https://platforms.psyverse.fun/directory.html#entry-514) | EN · 工具未核实正文
+- [batbin.me](https://platforms.psyverse.fun/directory.html#entry-513) | EN · 辅助工具回读
+- [paste.enginehub.org](https://platforms.psyverse.fun/directory.html#entry-512) | EN · 辅助工具回读
+- [katb.in](https://platforms.psyverse.fun/directory.html#entry-511) | EN · 辅助工具回读
+- [paste.gentoo.zip](https://platforms.psyverse.fun/directory.html#entry-510) | EN · 辅助工具回读
+- [hst.sh](https://platforms.psyverse.fun/directory.html#entry-509) | EN · 工具未核实正文
+- [paste.osmc.tv](https://platforms.psyverse.fun/directory.html#entry-508) | EN · 辅助工具回读
+- [bin.birdflop.com](https://platforms.psyverse.fun/directory.html#entry-507) | EN · 工具未核实正文
+- [mclo.gs](https://platforms.psyverse.fun/directory.html#entry-506) | EN · 辅助工具回读
+- [pastes.dev](https://platforms.psyverse.fun/directory.html#entry-505) | EN · 工具未核实正文
+- [paste.gg](https://platforms.psyverse.fun/directory.html#entry-504) | EN · 工具未核实正文
+- [ShaderToy](https://platforms.psyverse.fun/directory.html#entry-412) | EN · 储备资源
+- [Raw Multilingual KO CDN](https://platforms.psyverse.fun/directory.html#entry-360) | KO · 合并或镜像
+- [Raw Multilingual JA CDN](https://platforms.psyverse.fun/directory.html#entry-359) | JA · 合并或镜像
+- [Raw Multilingual ES CDN](https://platforms.psyverse.fun/directory.html#entry-358) | ES · 合并或镜像
+- [Raw Multilingual DE CDN](https://platforms.psyverse.fun/directory.html#entry-357) | DE · 合并或镜像
+- [Raw Multilingual FR CDN](https://platforms.psyverse.fun/directory.html#entry-356) | FR · 合并或镜像
+- [GCore jsDelivr Manifest](https://platforms.psyverse.fun/directory.html#entry-333) | EN · 合并或镜像
+- [Fastly jsDelivr Manifest](https://platforms.psyverse.fun/directory.html#entry-332) | EN · 合并或镜像
+- [Statically Silicon CDN](https://platforms.psyverse.fun/directory.html#entry-331) | EN · 合并或镜像
+- [Statically Manifest CDN](https://platforms.psyverse.fun/directory.html#entry-330) | EN · 合并或镜像
+- [jsDelivr Silicon Mirror](https://platforms.psyverse.fun/directory.html#entry-329) | EN · 合并或镜像
+- [jsDelivr Manifest Mirror](https://platforms.psyverse.fun/directory.html#entry-328) | EN · 合并或镜像
+- [Raw Silicon CDN](https://platforms.psyverse.fun/directory.html#entry-327) | EN · 合并或镜像
+- [Raw Manifest CDN](https://platforms.psyverse.fun/directory.html#entry-326) | EN · 合并或镜像
+- [Statically CDN](https://platforms.psyverse.fun/directory.html#entry-310) | EN · 合并或镜像
+- [Paste.rs Rust Code & Text Drop](https://platforms.psyverse.fun/directory.html#entry-275) | EN · 合并或镜像
+- [CachyOS Paste](https://platforms.psyverse.fun/directory.html#entry-197) | RU · 工具未核实正文
+- [Paste2.org](https://platforms.psyverse.fun/directory.html#entry-196) | RU · 辅助工具回读
+- [Raw GitHub](https://platforms.psyverse.fun/directory.html#entry-97) | EN · 合并或镜像
+- [jsDelivr Global Open CDN](https://platforms.psyverse.fun/directory.html#entry-96) | EN · 合并或镜像
+- [paste.helpch.at](https://platforms.psyverse.fun/directory.html#entry-84) | EN · 工具未核实正文
+- [hastebin (zneix)](https://platforms.psyverse.fun/directory.html#entry-65) | EN · 工具未核实正文
+- [paste.openstack.org](https://platforms.psyverse.fun/directory.html#entry-64) | EN · 辅助工具回读
+- [paste.centos.org](https://platforms.psyverse.fun/directory.html#entry-63) | EN · 工具未核实正文
+- [paste.debian.net](https://platforms.psyverse.fun/directory.html#entry-62) | EN · 工具未核实正文
+- [pastemyst](https://platforms.psyverse.fun/directory.html#entry-61) | EN · 辅助工具回读
+- [cl1p.net](https://platforms.psyverse.fun/directory.html#entry-60) | EN · 工具未核实正文
+- [paste.sh](https://platforms.psyverse.fun/directory.html#entry-59) | EN · 工具未核实正文
+- [paste.c-net.org](https://platforms.psyverse.fun/directory.html#entry-52) | EN · 辅助工具回读
+- [dpaste.com](https://platforms.psyverse.fun/directory.html#entry-33) | EN · 工具未核实正文
+- [rentry.co](https://platforms.psyverse.fun/directory.html#entry-32) | EN · 实发已核验
+- [paste.rs](https://platforms.psyverse.fun/directory.html#entry-31) | EN · 工具未核实正文
 
 ## 文化与文献
-- LibriVox | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 按作者、语言和朗读者查找志愿者录制的经典作品。
-- Wellcome Collection | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 查找医学史、科学插画与社会文化档案。
-- Rijksmuseum | NL · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 查找荷兰国立博物馆的绘画、器物和历史图像。
-- Faded Page | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 检索加拿大数字化文学作品，跨地区使用前核对版权。
-- Standard Ebooks | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 阅读校订排版的英语经典作品，寻找故事改编线索。
-- Project Gutenberg | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 按作者和书名查找经典文本，改编前核对所在地版权状态。
-- Library of Congress | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 检索美国国会图书馆的历史照片、地图与手稿，查看权利说明。
-- Art Institute of Chicago | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 检索芝加哥艺术博物馆藏品，查看作品年代和开放授权标记。
+
+共 8 条，实发已核验 0 条
+
+- [LibriVox](https://platforms.psyverse.fun/directory.html#entry-1030) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 按作者、语言和朗读者查找志愿者录制的经典作品。
+- [Wellcome Collection](https://platforms.psyverse.fun/directory.html#entry-1029) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 查找医学史、科学插画与社会文化档案。
+- [Rijksmuseum](https://platforms.psyverse.fun/directory.html#entry-1028) | NL · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 查找荷兰国立博物馆的绘画、器物和历史图像。
+- [Faded Page](https://platforms.psyverse.fun/directory.html#entry-1027) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 检索加拿大数字化文学作品，跨地区使用前核对版权。
+- [Standard Ebooks](https://platforms.psyverse.fun/directory.html#entry-1026) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 阅读校订排版的英语经典作品，寻找故事改编线索。
+- [Project Gutenberg](https://platforms.psyverse.fun/directory.html#entry-1025) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 按作者和书名查找经典文本，改编前核对所在地版权状态。
+- [Library of Congress](https://platforms.psyverse.fun/directory.html#entry-1024) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 检索美国国会图书馆的历史照片、地图与手稿，查看权利说明。
+- [Art Institute of Chicago](https://platforms.psyverse.fun/directory.html#entry-1023) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 检索芝加哥艺术博物馆藏品，查看作品年代和开放授权标记。
 
 ## 音乐与声音
-- Incompetech | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 按情绪和节奏筛选 Kevin MacLeod 配乐，查看署名要求。
-- Bensound | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 按氛围、时长和曲风挑选背景音乐，核对项目授权。
-- Soundtrap | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 在线编曲和录制人声，与合作者整理音轨。
-- SoundJay | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 按场景挑选环境音、动作音和按键提示音。
-- Free Music Archive | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 按风格和许可寻找音乐，核对配乐与商业使用限制。
-- Looperman | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 查找循环音频和人声素材，分别核对使用条件。
-- Audiotool | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 使用浏览器内的虚拟设备制作节拍和电子音乐。
-- MusicBrainz | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 核对艺人、专辑、录音版本与发行信息，整理曲目元数据。
-- Kompoz | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 寻找词曲作者、歌手和乐手，共同完成分轨录音。
-- hearthis.at | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 收听电子音乐、DJ 现场录音与混音作品。
-- Freesound | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 搜索环境音、拟音和采样，逐条核对许可和署名条件。
-- Audius | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 浏览独立音乐、歌单与制作人主页，了解曲目传播方式。
-- Jamendo | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 发现独立艺人作品，影视配乐使用前需确认具体授权范围。
-- Clyp | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 通过链接或嵌入播放器分享音频草稿，收集试听反馈。
-- Mixcloud | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 查找 DJ 混音、电台节目与音乐访谈，研究节目编排。
-- BandLab | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 在浏览器中录音、编曲，与其他创作者协作制作歌曲。
-- ReverbNation | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 展示原创曲目与艺人介绍，查找演出及推广机会。
+
+共 17 条，实发已核验 0 条
+
+- [Incompetech](https://platforms.psyverse.fun/directory.html#entry-1022) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 按情绪和节奏筛选 Kevin MacLeod 配乐，查看署名要求。
+- [Bensound](https://platforms.psyverse.fun/directory.html#entry-1021) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 按氛围、时长和曲风挑选背景音乐，核对项目授权。
+- [Soundtrap](https://platforms.psyverse.fun/directory.html#entry-1020) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 在线编曲和录制人声，与合作者整理音轨。
+- [SoundJay](https://platforms.psyverse.fun/directory.html#entry-1019) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 按场景挑选环境音、动作音和按键提示音。
+- [Free Music Archive](https://platforms.psyverse.fun/directory.html#entry-1018) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 按风格和许可寻找音乐，核对配乐与商业使用限制。
+- [Looperman](https://platforms.psyverse.fun/directory.html#entry-1017) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 查找循环音频和人声素材，分别核对使用条件。
+- [Audiotool](https://platforms.psyverse.fun/directory.html#entry-1016) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 使用浏览器内的虚拟设备制作节拍和电子音乐。
+- [MusicBrainz](https://platforms.psyverse.fun/directory.html#entry-970) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 核对艺人、专辑、录音版本与发行信息，整理曲目元数据。
+- [Kompoz](https://platforms.psyverse.fun/directory.html#entry-969) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 寻找词曲作者、歌手和乐手，共同完成分轨录音。
+- [hearthis.at](https://platforms.psyverse.fun/directory.html#entry-968) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 收听电子音乐、DJ 现场录音与混音作品。
+- [Freesound](https://platforms.psyverse.fun/directory.html#entry-967) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 搜索环境音、拟音和采样，逐条核对许可和署名条件。
+- [Audius](https://platforms.psyverse.fun/directory.html#entry-966) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 浏览独立音乐、歌单与制作人主页，了解曲目传播方式。
+- [Jamendo](https://platforms.psyverse.fun/directory.html#entry-965) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 发现独立艺人作品，影视配乐使用前需确认具体授权范围。
+- [Clyp](https://platforms.psyverse.fun/directory.html#entry-964) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 通过链接或嵌入播放器分享音频草稿，收集试听反馈。
+- [Mixcloud](https://platforms.psyverse.fun/directory.html#entry-963) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 查找 DJ 混音、电台节目与音乐访谈，研究节目编排。
+- [BandLab](https://platforms.psyverse.fun/directory.html#entry-962) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 在浏览器中录音、编曲，与其他创作者协作制作歌曲。
+- [ReverbNation](https://platforms.psyverse.fun/directory.html#entry-961) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 展示原创曲目与艺人介绍，查找演出及推广机会。
 
 ## 播客制作与发行
-- Captivate | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 比较播客推广、节目管理和听众增长工具。
-- Podpage | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 把播客订阅源整理成带单集页面的独立网站。
-- Simplecast | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 查看节目托管、发布和听众数据功能。
-- Podigee | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 了解节目发布、嵌入式播放和收听分析。
-- Acast | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 查看节目托管、广告合作与播客分发方案。
-- Zencastr | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 为异地访谈准备音视频录制和后期制作。
-- Listen Notes | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 按主题检索节目和单集，寻找访谈嘉宾与合作对象。
-- Podcast.co | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 查看播客节目页、播放器和发行工具。
-- Spreaker | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 了解节目分发、听众统计和广告变现选项。
-- Transistor | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 比较多档节目管理、团队协作和订阅源配置。
-- Podomatic | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 浏览电台与独立播客，了解节目创建和托管方式。
-- Buzzsprout | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 了解节目托管、单集发布和播客目录分发流程。
+
+共 12 条，实发已核验 0 条
+
+- [Captivate](https://platforms.psyverse.fun/directory.html#entry-1015) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 比较播客推广、节目管理和听众增长工具。
+- [Podpage](https://platforms.psyverse.fun/directory.html#entry-1014) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 把播客订阅源整理成带单集页面的独立网站。
+- [Simplecast](https://platforms.psyverse.fun/directory.html#entry-1013) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 查看节目托管、发布和听众数据功能。
+- [Podigee](https://platforms.psyverse.fun/directory.html#entry-1012) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 了解节目发布、嵌入式播放和收听分析。
+- [Acast](https://platforms.psyverse.fun/directory.html#entry-1011) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 查看节目托管、广告合作与播客分发方案。
+- [Zencastr](https://platforms.psyverse.fun/directory.html#entry-1010) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 为异地访谈准备音视频录制和后期制作。
+- [Listen Notes](https://platforms.psyverse.fun/directory.html#entry-1009) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 按主题检索节目和单集，寻找访谈嘉宾与合作对象。
+- [Podcast.co](https://platforms.psyverse.fun/directory.html#entry-1008) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 查看播客节目页、播放器和发行工具。
+- [Spreaker](https://platforms.psyverse.fun/directory.html#entry-1007) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 了解节目分发、听众统计和广告变现选项。
+- [Transistor](https://platforms.psyverse.fun/directory.html#entry-1006) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 比较多档节目管理、团队协作和订阅源配置。
+- [Podomatic](https://platforms.psyverse.fun/directory.html#entry-1005) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 浏览电台与独立播客，了解节目创建和托管方式。
+- [Buzzsprout](https://platforms.psyverse.fun/directory.html#entry-1004) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 了解节目托管、单集发布和播客目录分发流程。
 
 ## 游戏与互动
-- Indie Game Bundles | EN · 储备资源 专业投稿或出版。需符合选题、审核或作品提交条件。 观察独立游戏合集、限时活动和定价方式。
-- Indie Games Plus | EN · 储备资源 专业投稿或出版。需符合选题、审核或作品提交条件。 研究独立作品的玩法介绍和媒体选题。
-- Gamedev.js | EN · 储备资源 专业投稿或出版。需符合选题、审核或作品提交条件。 关注 JavaScript 游戏开发活动、工具和创作挑战。
-- Game Developer | EN · 储备资源 专业投稿或出版。需符合选题、审核或作品提交条件。 阅读游戏设计、制作流程与上线复盘。
-- OpenGameArt | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 检索精灵图、纹理和配乐，下载前逐项核对署名与授权条件。
-- PlayCanvas | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 制作浏览器里的 3D 场景、产品演示和 WebGL 游戏。
-- Ludum Dare | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 按赛事主题浏览独立游戏原型，关注下一轮创作活动。
-- Lexaloffle | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 探索 PICO-8 社区的游戏卡带，学习像素美术和小型游戏设计。
-- gd.games | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 寻找可直接试玩的 GDevelop 游戏，参考同类作品的玩法和介绍页。
-- Game Jolt | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 展示游戏开发进度，和玩家交流角色设定、试玩反馈与同人创作。
+
+共 10 条，实发已核验 0 条
+
+- [Indie Game Bundles](https://platforms.psyverse.fun/directory.html#entry-1003) | EN · 储备资源 专业投稿或出版。需符合选题、审核或作品提交条件。 观察独立游戏合集、限时活动和定价方式。
+- [Indie Games Plus](https://platforms.psyverse.fun/directory.html#entry-1002) | EN · 储备资源 专业投稿或出版。需符合选题、审核或作品提交条件。 研究独立作品的玩法介绍和媒体选题。
+- [Gamedev.js](https://platforms.psyverse.fun/directory.html#entry-1001) | EN · 储备资源 专业投稿或出版。需符合选题、审核或作品提交条件。 关注 JavaScript 游戏开发活动、工具和创作挑战。
+- [Game Developer](https://platforms.psyverse.fun/directory.html#entry-1000) | EN · 储备资源 专业投稿或出版。需符合选题、审核或作品提交条件。 阅读游戏设计、制作流程与上线复盘。
+- [OpenGameArt](https://platforms.psyverse.fun/directory.html#entry-947) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 检索精灵图、纹理和配乐，下载前逐项核对署名与授权条件。
+- [PlayCanvas](https://platforms.psyverse.fun/directory.html#entry-946) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 制作浏览器里的 3D 场景、产品演示和 WebGL 游戏。
+- [Ludum Dare](https://platforms.psyverse.fun/directory.html#entry-945) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 按赛事主题浏览独立游戏原型，关注下一轮创作活动。
+- [Lexaloffle](https://platforms.psyverse.fun/directory.html#entry-944) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 探索 PICO-8 社区的游戏卡带，学习像素美术和小型游戏设计。
+- [gd.games](https://platforms.psyverse.fun/directory.html#entry-943) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 寻找可直接试玩的 GDevelop 游戏，参考同类作品的玩法和介绍页。
+- [Game Jolt](https://platforms.psyverse.fun/directory.html#entry-942) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 展示游戏开发进度，和玩家交流角色设定、试玩反馈与同人创作。
 
 ## 三维资产
-- Blend Swap | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 浏览 Blender 社区分享的模型和工程，核实作者授权。
-- Share Textures | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 挑选场景纹理与模型，比较分辨率和下载格式。
-- TextureCan | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 查找建筑、布料和自然表面的纹理贴图。
-- cgbookcase | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 按物体表面选择贴图，用于三维渲染。
-- Poly Haven | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 寻找 HDRI 环境、模型和纹理，为场景搭建与布光做准备。
-- ambientCG | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 按材质类别选择纹理、环境光贴图和模型。
+
+共 6 条，实发已核验 0 条
+
+- [Blend Swap](https://platforms.psyverse.fun/directory.html#entry-999) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 浏览 Blender 社区分享的模型和工程，核实作者授权。
+- [Share Textures](https://platforms.psyverse.fun/directory.html#entry-998) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 挑选场景纹理与模型，比较分辨率和下载格式。
+- [TextureCan](https://platforms.psyverse.fun/directory.html#entry-997) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 查找建筑、布料和自然表面的纹理贴图。
+- [cgbookcase](https://platforms.psyverse.fun/directory.html#entry-996) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 按物体表面选择贴图，用于三维渲染。
+- [Poly Haven](https://platforms.psyverse.fun/directory.html#entry-995) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 寻找 HDRI 环境、模型和纹理，为场景搭建与布光做准备。
+- [ambientCG](https://platforms.psyverse.fun/directory.html#entry-994) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 按材质类别选择纹理、环境光贴图和模型。
 
 ## 图库与设计
-- The League of Moveable Type | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 查看开源字体样张和排版示例。
-- DaFont | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 按主题查找海报字体，注意区分个人使用和商业授权。
-- Font Library | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 浏览字体家族和字样，核实嵌入与再分发许可。
-- Google Fonts | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 按语言和字形预览字体，检查标题与正文字体搭配。
-- Phosphor Icons | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 比较同一符号在不同字重和双色样式下的效果。
-- Simple Icons | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 查找品牌标志的矢量版本与配色，另行核对商标规范。
-- Heroicons | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 挑选轮廓或实心图标，复制 SVG 用于网页。
-- Iconify | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 跨多个图标集搜索同一概念，对比造型和许可。
-- Lucide | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 选择统一笔画的线性图标，调整尺寸和粗细。
-- SVG Repo | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 按风格检索 SVG 图标，逐项查看许可证。
-- Vecteezy | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 搜索矢量插画、照片和视频，按授权类型筛选。
-- Unsplash | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 按场景和构图找照片，制作封面、分镜参考和情绪板。
+
+共 12 条，实发已核验 0 条
+
+- [The League of Moveable Type](https://platforms.psyverse.fun/directory.html#entry-993) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 查看开源字体样张和排版示例。
+- [DaFont](https://platforms.psyverse.fun/directory.html#entry-992) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 按主题查找海报字体，注意区分个人使用和商业授权。
+- [Font Library](https://platforms.psyverse.fun/directory.html#entry-991) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 浏览字体家族和字样，核实嵌入与再分发许可。
+- [Google Fonts](https://platforms.psyverse.fun/directory.html#entry-990) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 按语言和字形预览字体，检查标题与正文字体搭配。
+- [Phosphor Icons](https://platforms.psyverse.fun/directory.html#entry-989) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 比较同一符号在不同字重和双色样式下的效果。
+- [Simple Icons](https://platforms.psyverse.fun/directory.html#entry-988) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 查找品牌标志的矢量版本与配色，另行核对商标规范。
+- [Heroicons](https://platforms.psyverse.fun/directory.html#entry-987) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 挑选轮廓或实心图标，复制 SVG 用于网页。
+- [Iconify](https://platforms.psyverse.fun/directory.html#entry-986) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 跨多个图标集搜索同一概念，对比造型和许可。
+- [Lucide](https://platforms.psyverse.fun/directory.html#entry-985) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 选择统一笔画的线性图标，调整尺寸和粗细。
+- [SVG Repo](https://platforms.psyverse.fun/directory.html#entry-984) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 按风格检索 SVG 图标，逐项查看许可证。
+- [Vecteezy](https://platforms.psyverse.fun/directory.html#entry-983) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 搜索矢量插画、照片和视频，按授权类型筛选。
+- [Unsplash](https://platforms.psyverse.fun/directory.html#entry-982) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 按场景和构图找照片，制作封面、分镜参考和情绪板。
 
 ## 影像素材
-- Coverr | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 按主题查找适合网页背景、预告片和转场的镜头。
-- Vidsplay | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 为短片挑选自然景观与生活场景，留意署名要求。
-- Videezy | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 检索实拍视频与动态背景，区分免费和付费授权。
-- Motion Places | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 按地点寻找城市街景、风光与旅行镜头。
-- Mixkit | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 查找短视频片段、转场模板与音效，下载前核对对应素材许可。
+
+共 5 条，实发已核验 0 条
+
+- [Coverr](https://platforms.psyverse.fun/directory.html#entry-981) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 按主题查找适合网页背景、预告片和转场的镜头。
+- [Vidsplay](https://platforms.psyverse.fun/directory.html#entry-980) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 为短片挑选自然景观与生活场景，留意署名要求。
+- [Videezy](https://platforms.psyverse.fun/directory.html#entry-979) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 检索实拍视频与动态背景，区分免费和付费授权。
+- [Motion Places](https://platforms.psyverse.fun/directory.html#entry-978) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 按地点寻找城市街景、风光与旅行镜头。
+- [Mixkit](https://platforms.psyverse.fun/directory.html#entry-977) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 查找短视频片段、转场模板与音效，下载前核对对应素材许可。
 
 ## 故事与创作者社区
-- Patreon | EN · 储备资源 · 作者入口候选 项目会员账号未开通创作者页面。
-- Wattpad | EN · 储备资源 · 作者入口候选 浏览器导航失败，未确认编辑权限。
-- Archive of Our Own | EN · 储备资源 · 作者入口候选 作者入口候选。未确认可用的项目作者权限。 按原作、角色和内容分级浏览非商业同人创作，遵守禁止商业推广的规则。
+
+共 3 条，实发已核验 0 条
+
+- [Patreon](https://platforms.psyverse.fun/directory.html#entry-976) | EN · 储备资源 · 作者入口候选 项目会员账号未开通创作者页面。
+- [Wattpad](https://platforms.psyverse.fun/directory.html#entry-975) | EN · 储备资源 · 作者入口候选 浏览器导航失败，未确认编辑权限。
+- [Archive of Our Own](https://platforms.psyverse.fun/directory.html#entry-974) | EN · 储备资源 · 作者入口候选 作者入口候选。未确认可用的项目作者权限。 按原作、角色和内容分级浏览非商业同人创作，遵守禁止商业推广的规则。
 
 ## 创客与设计
-- Tinkercad | EN · 储备资源 垂直社区或机构。需匹配社区主题和发布权限。 制作基础三维模型和电路仿真，适合演示入门项目。
-- Instructables | EN · 储备资源 · 作者入口候选 浏览器显示登录入口，未取得已授权的作者会话。
-- Hackaday.io | EN · 储备资源 · 作者入口候选 浏览器显示登录入口，未取得已授权的作者会话。
+
+共 3 条，实发已核验 0 条
+
+- [Tinkercad](https://platforms.psyverse.fun/directory.html#entry-973) | EN · 储备资源 垂直社区或机构。需匹配社区主题和发布权限。 制作基础三维模型和电路仿真，适合演示入门项目。
+- [Instructables](https://platforms.psyverse.fun/directory.html#entry-972) | EN · 储备资源 · 作者入口候选 浏览器显示登录入口，未取得已授权的作者会话。
+- [Hackaday.io](https://platforms.psyverse.fun/directory.html#entry-971) | EN · 储备资源 · 作者入口候选 浏览器显示登录入口，未取得已授权的作者会话。
 
 ## 影视与短片
-- Shortfilmdepot | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 查找短片征集活动，准备字幕、剧照和报名资料。
-- Festhome | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 按影片类型寻找电影节，核对截止时间、报名费与首映要求。
-- PeerTube.TV | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 浏览 PeerTube 视频和频道，各实例分别制定注册和上传规则。
-- Stage 32 | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 寻找编剧、导演与制作人交流机会，关注剧本创作活动。
-- Vimeo | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 展示作品集、预告片和成片，按项目选择分享权限。
-- Dailymotion | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 浏览专题视频和频道，研究短片标题、封面和选题。
+
+共 6 条，实发已核验 0 条
+
+- [Shortfilmdepot](https://platforms.psyverse.fun/directory.html#entry-960) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 查找短片征集活动，准备字幕、剧照和报名资料。
+- [Festhome](https://platforms.psyverse.fun/directory.html#entry-959) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 按影片类型寻找电影节，核对截止时间、报名费与首映要求。
+- [PeerTube.TV](https://platforms.psyverse.fun/directory.html#entry-958) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 浏览 PeerTube 视频和频道，各实例分别制定注册和上传规则。
+- [Stage 32](https://platforms.psyverse.fun/directory.html#entry-957) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 寻找编剧、导演与制作人交流机会，关注剧本创作活动。
+- [Vimeo](https://platforms.psyverse.fun/directory.html#entry-956) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 展示作品集、预告片和成片，按项目选择分享权限。
+- [Dailymotion](https://platforms.psyverse.fun/directory.html#entry-955) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 浏览专题视频和频道，研究短片标题、封面和选题。
 
 ## 插画与漫画
-- WebComics | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 查找英语连载漫画，比较不同地区作品的译名和封面设计。
-- WEBTOON | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 通过 CANVAS 了解原创条漫发布流程和移动端分镜。
-- GlobalComix | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 浏览独立漫画、图像小说和系列作品，了解数字出版方式。
-- ComicFury | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 为原创网络漫画建立独立阅读页，按章节整理作品。
-- Tapas | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 浏览英语漫画与网络小说，比较不同题材的开篇和分集节奏。
-- Blender Artists | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 展示 Blender 渲染作品，讨论角色建模、灯光和动画制作。
-- pixiv | JA · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 按日文标签查找插画、漫画和小说，了解角色题材的读者偏好。
+
+共 7 条，实发已核验 0 条
+
+- [WebComics](https://platforms.psyverse.fun/directory.html#entry-954) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 查找英语连载漫画，比较不同地区作品的译名和封面设计。
+- [WEBTOON](https://platforms.psyverse.fun/directory.html#entry-953) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 通过 CANVAS 了解原创条漫发布流程和移动端分镜。
+- [GlobalComix](https://platforms.psyverse.fun/directory.html#entry-952) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 浏览独立漫画、图像小说和系列作品，了解数字出版方式。
+- [ComicFury](https://platforms.psyverse.fun/directory.html#entry-951) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 为原创网络漫画建立独立阅读页，按章节整理作品。
+- [Tapas](https://platforms.psyverse.fun/directory.html#entry-950) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 浏览英语漫画与网络小说，比较不同题材的开篇和分集节奏。
+- [Blender Artists](https://platforms.psyverse.fun/directory.html#entry-949) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 展示 Blender 渲染作品，讨论角色建模、灯光和动画制作。
+- [pixiv](https://platforms.psyverse.fun/directory.html#entry-948) | JA · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 按日文标签查找插画、漫画和小说，了解角色题材的读者偏好。
 
 ## 去中心化与抗审查
-- ntfy.envs.net | EN · 工具未核实正文
-- offchain.pub | EN · 合并或镜像
-- no.str.cr | EN · 合并或镜像
-- ntfy.fediverse.radio (Fediverse Radio ntfy) | EN · 工具未核实正文
-- ntfy.nanoy.fr (Nanoy ntfy) | FR · 工具未核实正文
-- notify.utilibre.org | EN · 工具未核实正文
-- ntfy.mzte.de | DE · 工具未核实正文
-- ntfy.tedomum.fr (TeDomum ntfy) | FR · 工具未核实正文
-- ntfy.uk | EN · 工具未核实正文
-- ntfy.private.coffee | EN · 工具未核实正文
-- ntfy.bsd.cafe | EN · 工具未核实正文
-- ntfy.nerdvpn.de | EN · 工具未核实正文
-- ntfy.adminforge.de | EN · 工具未核实正文
-- Psyverse Omniverse Apex (500终极枢纽) | EN · 合并或镜像
-- Freqtrade Algorithmic Community | EN · 储备资源
-- Hummingbot Community | EN · 储备资源
-- Free Software Foundation (FSF) | EN · 储备资源
-- Open Source Initiative (OSI) | EN · 储备资源
-- Psyverse Multi-Modal Nexus | EN · 储备资源
-- Nostr Sovereign Profile (Listr.lol) | EN · 合并或镜像
-- Nostr Sovereign Profile (Badges.page) | EN · 合并或镜像
-- Nostr Sovereign Profile (Nostr Directory) | EN · 合并或镜像
-- Nostr Sovereign Profile (Wherostr) | EN · 合并或镜像
-- Nostr Sovereign Profile (ZapLife) | EN · 合并或镜像
-- Nostr Sovereign Profile (NostrCheck) | EN · 合并或镜像
-- Nostr Sovereign Profile (Yakihonne) | EN · 合并或镜像
-- Nostr Sovereign Profile (Coracle) | EN · 合并或镜像
-- Nostr Sovereign Profile (Zap.stream) | EN · 合并或镜像
-- Nostr Sovereign Profile (Highlighter) | EN · 合并或镜像
-- Nostr Sovereign Profile (Lumina) | EN · 合并或镜像
-- Nostr Sovereign Profile (Yondar) | EN · 合并或镜像
-- Nostr Sovereign Profile (Jumble) | EN · 合并或镜像
-- Nostr Sovereign Profile (Nostter) | EN · 合并或镜像
-- Nostr Sovereign Profile (Iris) | EN · 合并或镜像
-- Nostr Sovereign Profile (Snort) | EN · 合并或镜像
-- Nostr Sovereign Profile (Primal) | EN · 合并或镜像
-- Nostr Sovereign Profile (Nostr.at) | EN · 合并或镜像
-- Lumina Rocks Nostr Client | EN · 合并或镜像
-- Nostr.at Gateway | EN · 合并或镜像
-- Yondar Nostr Web Client | EN · 合并或镜像
-- Nostr Nos.today Gateway | AR · 合并或镜像
-- Nostr Zap.stream Client | EN · 合并或镜像
-- Nostr Highlighter Client | EN · 合并或镜像
-- Surge.sh Dispatch Node | EL · 合并或镜像
-- Surge.sh Atlas Node | AR · 合并或镜像
-- Nostr Noogle Gateway | YO · 合并或镜像
-- Nostr Hamstr Client | EN · 合并或镜像
-- Nostr Jumble Client | EN · 合并或镜像
-- YakiHonne Web3 Publishing | EN · 合并或镜像
-- Nostr Iris Client (iris.to) | EN · 合并或镜像
-- Nostr Coracle Client | EN · 合并或镜像
-- Bluesky WhiteWind | EN · 实发已核验
-- Nostr Habla.news | EN · 合并或镜像
-- Mirror.xyz / Paragraph | EN · 储备资源 · 作者入口候选
-- Snapshot Governance | EN · 储备资源
-- Ethereum Magicians | EN · 储备资源
-- TradingView Ideas | EN · 储备资源 · 作者入口候选
-- CoinMarketCap Community | EN · 储备资源 · 作者入口候选
-- Zealy | EN · 储备资源
-- Galxe Community | EN · 储备资源
-- Damus / Nostr (njump.me) | EN · 合并或镜像
-- DeBank Stream | EN · 储备资源 · 作者入口候选
-- Lens Protocol / Hey | EN · 储备资源 · 作者入口候选
-- Farcaster / Warpcast | EN · 储备资源 · 作者入口候选
-- Bluesky | EN · 实发已核验
-- Nostr NIP-23 长文 | EN · 实发已核验
-- Mastodon defcon.social | EN · 待复核
-- Nostr primal.net | EN · 合并或镜像
-- Nostr nostter.app | EN · 合并或镜像
-- Nostr snort.social | EN · 合并或镜像
-- Friendica inne.city | EN · 待复核
-- Friendica world | EN · 待复核
-- toot.wales | EN · 待复核
-- Mastodon mastodon.bida.im | EN · 待复核
-- Mastodon qlub.social | FR · 待复核
-- Mastodon 101010.pl | EN · 待复核
-- Mastodon mastodon.au | EN · 待复核
-- Mastodon social.vivaldi.net | EN · 待复核
-- Mastodon glasgow.social | EN · 待复核
-- Mastodon mstdn.plus | EN · 待复核
-- Mastodon mstdn.party | EN · 待复核
-- Mastodon piaille.fr | FR · 待复核
-- Mastodon ieji.de | DE · 待复核
-- Mastodon tilde.zone | EN · 待复核
-- Telegraph (×20语言) | EN · 实发已核验
+
+共 85 条，实发已核验 4 条
+
+- [ntfy.envs.net](https://platforms.psyverse.fun/directory.html#entry-940) | EN · 工具未核实正文
+- [offchain.pub](https://platforms.psyverse.fun/directory.html#entry-879) | EN · 合并或镜像
+- [no.str.cr](https://platforms.psyverse.fun/directory.html#entry-878) | EN · 合并或镜像
+- [ntfy.fediverse.radio (Fediverse Radio ntfy)](https://platforms.psyverse.fun/directory.html#entry-859) | EN · 工具未核实正文
+- [ntfy.nanoy.fr (Nanoy ntfy)](https://platforms.psyverse.fun/directory.html#entry-847) | FR · 工具未核实正文
+- [notify.utilibre.org](https://platforms.psyverse.fun/directory.html#entry-560) | EN · 工具未核实正文
+- [ntfy.mzte.de](https://platforms.psyverse.fun/directory.html#entry-559) | DE · 工具未核实正文
+- [ntfy.tedomum.fr (TeDomum ntfy)](https://platforms.psyverse.fun/directory.html#entry-539) | FR · 工具未核实正文
+- [ntfy.uk](https://platforms.psyverse.fun/directory.html#entry-534) | EN · 工具未核实正文
+- [ntfy.private.coffee](https://platforms.psyverse.fun/directory.html#entry-530) | EN · 工具未核实正文
+- [ntfy.bsd.cafe](https://platforms.psyverse.fun/directory.html#entry-528) | EN · 工具未核实正文
+- [ntfy.nerdvpn.de](https://platforms.psyverse.fun/directory.html#entry-503) | EN · 工具未核实正文
+- [ntfy.adminforge.de](https://platforms.psyverse.fun/directory.html#entry-502) | EN · 工具未核实正文
+- [Psyverse Omniverse Apex (500终极枢纽)](https://platforms.psyverse.fun/directory.html#entry-500) | EN · 合并或镜像
+- [Freqtrade Algorithmic Community](https://platforms.psyverse.fun/directory.html#entry-430) | EN · 储备资源
+- [Hummingbot Community](https://platforms.psyverse.fun/directory.html#entry-429) | EN · 储备资源
+- [Free Software Foundation (FSF)](https://platforms.psyverse.fun/directory.html#entry-374) | EN · 储备资源
+- [Open Source Initiative (OSI)](https://platforms.psyverse.fun/directory.html#entry-373) | EN · 储备资源
+- [Psyverse Multi-Modal Nexus](https://platforms.psyverse.fun/directory.html#entry-365) | EN · 储备资源
+- [Nostr Sovereign Profile (Listr.lol)](https://platforms.psyverse.fun/directory.html#entry-285) | EN · 合并或镜像
+- [Nostr Sovereign Profile (Badges.page)](https://platforms.psyverse.fun/directory.html#entry-284) | EN · 合并或镜像
+- [Nostr Sovereign Profile (Nostr Directory)](https://platforms.psyverse.fun/directory.html#entry-268) | EN · 合并或镜像
+- [Nostr Sovereign Profile (Wherostr)](https://platforms.psyverse.fun/directory.html#entry-267) | EN · 合并或镜像
+- [Nostr Sovereign Profile (ZapLife)](https://platforms.psyverse.fun/directory.html#entry-266) | EN · 合并或镜像
+- [Nostr Sovereign Profile (NostrCheck)](https://platforms.psyverse.fun/directory.html#entry-265) | EN · 合并或镜像
+- [Nostr Sovereign Profile (Yakihonne)](https://platforms.psyverse.fun/directory.html#entry-264) | EN · 合并或镜像
+- [Nostr Sovereign Profile (Coracle)](https://platforms.psyverse.fun/directory.html#entry-257) | EN · 合并或镜像
+- [Nostr Sovereign Profile (Zap.stream)](https://platforms.psyverse.fun/directory.html#entry-256) | EN · 合并或镜像
+- [Nostr Sovereign Profile (Highlighter)](https://platforms.psyverse.fun/directory.html#entry-255) | EN · 合并或镜像
+- [Nostr Sovereign Profile (Lumina)](https://platforms.psyverse.fun/directory.html#entry-254) | EN · 合并或镜像
+- [Nostr Sovereign Profile (Yondar)](https://platforms.psyverse.fun/directory.html#entry-253) | EN · 合并或镜像
+- [Nostr Sovereign Profile (Jumble)](https://platforms.psyverse.fun/directory.html#entry-252) | EN · 合并或镜像
+- [Nostr Sovereign Profile (Nostter)](https://platforms.psyverse.fun/directory.html#entry-251) | EN · 合并或镜像
+- [Nostr Sovereign Profile (Iris)](https://platforms.psyverse.fun/directory.html#entry-249) | EN · 合并或镜像
+- [Nostr Sovereign Profile (Snort)](https://platforms.psyverse.fun/directory.html#entry-248) | EN · 合并或镜像
+- [Nostr Sovereign Profile (Primal)](https://platforms.psyverse.fun/directory.html#entry-247) | EN · 合并或镜像
+- [Nostr Sovereign Profile (Nostr.at)](https://platforms.psyverse.fun/directory.html#entry-246) | EN · 合并或镜像
+- [Lumina Rocks Nostr Client](https://platforms.psyverse.fun/directory.html#entry-220) | EN · 合并或镜像
+- [Nostr.at Gateway](https://platforms.psyverse.fun/directory.html#entry-219) | EN · 合并或镜像
+- [Yondar Nostr Web Client](https://platforms.psyverse.fun/directory.html#entry-218) | EN · 合并或镜像
+- [Nostr Nos.today Gateway](https://platforms.psyverse.fun/directory.html#entry-217) | AR · 合并或镜像
+- [Nostr Zap.stream Client](https://platforms.psyverse.fun/directory.html#entry-216) | EN · 合并或镜像
+- [Nostr Highlighter Client](https://platforms.psyverse.fun/directory.html#entry-215) | EN · 合并或镜像
+- [Surge.sh Dispatch Node](https://platforms.psyverse.fun/directory.html#entry-212) | EL · 合并或镜像
+- [Surge.sh Atlas Node](https://platforms.psyverse.fun/directory.html#entry-202) | AR · 合并或镜像
+- [Nostr Noogle Gateway](https://platforms.psyverse.fun/directory.html#entry-201) | YO · 合并或镜像
+- [Nostr Hamstr Client](https://platforms.psyverse.fun/directory.html#entry-199) | EN · 合并或镜像
+- [Nostr Jumble Client](https://platforms.psyverse.fun/directory.html#entry-198) | EN · 合并或镜像
+- [YakiHonne Web3 Publishing](https://platforms.psyverse.fun/directory.html#entry-193) | EN · 合并或镜像
+- [Nostr Iris Client (iris.to)](https://platforms.psyverse.fun/directory.html#entry-192) | EN · 合并或镜像
+- [Nostr Coracle Client](https://platforms.psyverse.fun/directory.html#entry-189) | EN · 合并或镜像
+- [Bluesky WhiteWind](https://platforms.psyverse.fun/directory.html#entry-184) | EN · 实发已核验
+- [Nostr Habla.news](https://platforms.psyverse.fun/directory.html#entry-183) | EN · 合并或镜像
+- [Mirror.xyz / Paragraph](https://platforms.psyverse.fun/directory.html#entry-182) | EN · 储备资源 · 作者入口候选
+- [Snapshot Governance](https://platforms.psyverse.fun/directory.html#entry-132) | EN · 储备资源
+- [Ethereum Magicians](https://platforms.psyverse.fun/directory.html#entry-131) | EN · 储备资源
+- [TradingView Ideas](https://platforms.psyverse.fun/directory.html#entry-130) | EN · 储备资源 · 作者入口候选
+- [CoinMarketCap Community](https://platforms.psyverse.fun/directory.html#entry-129) | EN · 储备资源 · 作者入口候选
+- [Zealy](https://platforms.psyverse.fun/directory.html#entry-128) | EN · 储备资源
+- [Galxe Community](https://platforms.psyverse.fun/directory.html#entry-127) | EN · 储备资源
+- [Damus / Nostr (njump.me)](https://platforms.psyverse.fun/directory.html#entry-126) | EN · 合并或镜像
+- [DeBank Stream](https://platforms.psyverse.fun/directory.html#entry-125) | EN · 储备资源 · 作者入口候选
+- [Lens Protocol / Hey](https://platforms.psyverse.fun/directory.html#entry-124) | EN · 储备资源 · 作者入口候选
+- [Farcaster / Warpcast](https://platforms.psyverse.fun/directory.html#entry-123) | EN · 储备资源 · 作者入口候选
+- [Bluesky](https://platforms.psyverse.fun/directory.html#entry-55) | EN · 实发已核验
+- [Nostr NIP-23 长文](https://platforms.psyverse.fun/directory.html#entry-53) | EN · 实发已核验
+- [Mastodon defcon.social](https://platforms.psyverse.fun/directory.html#entry-50) | EN · 待复核
+- [Nostr primal.net](https://platforms.psyverse.fun/directory.html#entry-46) | EN · 合并或镜像
+- [Nostr nostter.app](https://platforms.psyverse.fun/directory.html#entry-45) | EN · 合并或镜像
+- [Nostr snort.social](https://platforms.psyverse.fun/directory.html#entry-44) | EN · 合并或镜像
+- [Friendica inne.city](https://platforms.psyverse.fun/directory.html#entry-41) | EN · 待复核
+- [Friendica world](https://platforms.psyverse.fun/directory.html#entry-40) | EN · 待复核
+- [toot.wales](https://platforms.psyverse.fun/directory.html#entry-29) | EN · 待复核
+- [Mastodon mastodon.bida.im](https://platforms.psyverse.fun/directory.html#entry-23) | EN · 待复核
+- [Mastodon qlub.social](https://platforms.psyverse.fun/directory.html#entry-22) | FR · 待复核
+- [Mastodon 101010.pl](https://platforms.psyverse.fun/directory.html#entry-21) | EN · 待复核
+- [Mastodon mastodon.au](https://platforms.psyverse.fun/directory.html#entry-20) | EN · 待复核
+- [Mastodon social.vivaldi.net](https://platforms.psyverse.fun/directory.html#entry-19) | EN · 待复核
+- [Mastodon glasgow.social](https://platforms.psyverse.fun/directory.html#entry-18) | EN · 待复核
+- [Mastodon mstdn.plus](https://platforms.psyverse.fun/directory.html#entry-17) | EN · 待复核
+- [Mastodon mstdn.party](https://platforms.psyverse.fun/directory.html#entry-16) | EN · 待复核
+- [Mastodon piaille.fr](https://platforms.psyverse.fun/directory.html#entry-15) | FR · 待复核
+- [Mastodon ieji.de](https://platforms.psyverse.fun/directory.html#entry-14) | DE · 待复核
+- [Mastodon tilde.zone](https://platforms.psyverse.fun/directory.html#entry-13) | EN · 待复核
+- [Telegraph (×20语言)](https://platforms.psyverse.fun/directory.html#entry-1) | EN · 实发已核验
 
 ## 顶级开发者生态
-- mongoplayground.net (Mongo Playground) | EN · 辅助工具回读
-- sagecell.sagemath.org (SageMathCell) | EN · 工具未核实正文
-- play.sqlc.dev (sqlc Playground) | EN · 工具未核实正文
-- play.kotlinlang.org (Kotlin Playground) | EN · 工具未核实正文
-- try.jsoup.org (jsoup Tryout) | EN · 工具未核实正文
-- db-fiddle.com (DB Fiddle) | EN · 工具未核实正文
-- try.haxe.org (Try Haxe) | EN · 工具未核实正文
-- cppinsights.io (C++ Insights) | EN · 辅助工具回读
-- play.jqlang.org (jq Playground) | EN · 工具未核实正文
-- sqlize.online (SQLize Online) | EN · 工具未核实正文
-- ellie-app.com (Ellie Elm Playground) | EN · 工具未核实正文
-- fiddle.skia.org (Skia Fiddle) | EN · 工具未核实正文
-- fiddle.clickhouse.com (ClickHouse Fiddle) | EN · 工具未核实正文
-- play.tailwindcss.com (Tailwind Play) | EN · 工具未核实正文
-- play.haskell.org (Haskell Playground) | EN · 工具未核实正文
-- coliru.stacked-crooked.com (Coliru C++ Sandbox) | EN · 工具未核实正文
-- carc.in (Carcin Sandbox) | EN · 工具未核实正文
-- wandbox.org (Wandbox) | EN · 辅助工具回读
-- godbolt.org (Compiler Explorer) | EN · 工具未核实正文
-- play.rust-lang.org (Rust Playground) | EN · 工具未核实正文
-- go.dev/play (Go Playground) | EN · 工具未核实正文
-- Overclock3D (OC3D 英国硬件论坛) | EN · 储备资源
-- Level1Techs Forums (欧美Linux与硬件) | EN · 储备资源
-- Hardware Canucks (加拿大顶级硬件) | EN · 储备资源
-- PyAlgoTrade Community | EN · 储备资源
-- Lean Engine Community | EN · 合并或镜像
-- Zipline Quant Community | EN · 合并或镜像
-- Backtrader Community | EN · 储备资源
-- CCXT Algorithmic Library | EN · 合并或镜像
-- TradingView Indicators & Scripts | EN · 合并或镜像
-- MQL4 Trading Community | EN · 储备资源
-- MQL5 Algorithmic Community | EN · 储备资源
-- QuantNet Community | EN · 储备资源
-- QuantStart Community | EN · 储备资源
-- QuantConnect Community | EN · 储备资源
-- ModDB | EN · 储备资源 · 作者入口候选
-- IndieDB | EN · 储备资源 · 作者入口候选
-- WebGPU Community | EN · 合并或镜像
-- OpenXR Community | EN · 合并或镜像
-- Inkscape Forum | EN · 储备资源
-- Krita Artists Community | EN · 储备资源
-- Blender Development Forum | EN · 储备资源
-- Cesium Community | EN · 储备资源
-- Three.js Discourse | EN · 储备资源
-- Babylon.js Community | EN · 储备资源
-- MonoGame Community | EN · 储备资源
-- Bevy Engine Community | EN · 储备资源
-- Defold Community Forum | EN · 储备资源
-- SDL Development Community | EN · 储备资源
-- Raylib Community | EN · 储备资源
-- Ogre3D Forums | EN · 储备资源
-- CryEngine Community | EN · 储备资源
-- GameDev.net | EN · 储备资源
-- OpenCV Developer Community | EN · 储备资源
-- Khronos Group Forums | EN · 储备资源
-- Godot Engine Community | EN · 储备资源
-- Unity Discussions | EN · 储备资源
-- Unreal Engine Developer Community | EN · 储备资源
-- SerenityOS Community | EN · 储备资源
-- Haiku OS Community | EN · 储备资源
-- OpenIndiana Community | EN · 储备资源
-- Illumos Community | EN · 储备资源
-- NetBSD Community | EN · 储备资源
-- OpenBSD Mail Lists | EN · 储备资源
-- FreeBSD Forums | EN · 储备资源
-- GNU Guix Community | EN · 储备资源
-- NixOS Discourse | EN · 储备资源
-- Alpine Linux Community | EN · 储备资源
-- Fedora Discussions | EN · 储备资源
-- Gentoo Linux Forums | EN · 储备资源
-- Arch Linux Forums | EN · 储备资源
-- Debian Developer Lists | EN · 储备资源
-- KDE Community | EN · 储备资源
-- GNOME Community | EN · 储备资源
-- Eclipse Foundation | EN · 储备资源
-- OpenSSF (开源安全基金会) | EN · 储备资源
-- IETF Datatracker & RFCs | EN · 储备资源
-- W3C Community Groups | EN · 储备资源
-- Cloud Native Computing Foundation (CNCF) | EN · 储备资源
-- Linux Foundation (LF) | EN · 储备资源
-- Apache Software Foundation (ASF) | EN · 储备资源
-- ArtStation Case Studies | EN · 储备资源
-- GitHub Manifest Commits Stream | EN · 合并或镜像
-- GitHub Silicon Commits Stream | EN · 合并或镜像
-- GitHub Silicon Blame Tracker | EN · 合并或镜像
-- Surge.sh Andromeda Node | EN · 合并或镜像
-- Surge.sh Orion Node | EN · 合并或镜像
-- Surge.sh Supernova Node | EN · 合并或镜像
-- Surge.sh Quasar Node | EN · 合并或镜像
-- Surge.sh Pulsar Node | EN · 合并或镜像
-- GitHub Blame Manifest | EN · 合并或镜像
-- GitHub Commits Stream | EN · 合并或镜像
-- GitHub Compare View | EN · 合并或镜像
-- GitHub Dependencies Graph | EN · 合并或镜像
-- GitHub Actions CI/CD | EN · 合并或镜像
-- Surge.sh Valhalla Node | EN · 合并或镜像
-- Surge.sh Titan Node | EN · 合并或镜像
-- Surge.sh Polaris Node | EN · 合并或镜像
-- Surge.sh Nebula Node | EN · 合并或镜像
-- Surge.sh Solaris Node | EN · 合并或镜像
-- GitHub Silicon View | EN · 合并或镜像
-- GitHub Manifest View | EN · 合并或镜像
-- GitHub Tree Explorer | EN · 合并或镜像
-- GitHub Releases Portal | EN · 合并或镜像
-- GitHub Commits Atom Feed | EN · 合并或镜像
-- GitHub Tags Atom Feed | EN · 合并或镜像
-- GitHub File Commits | EN · 合并或镜像
-- GitHub Blame Tracker | EN · 合并或镜像
-- GitHub Blob Renderer | EN · 合并或镜像
-- Surge.sh Elysium Node | EN · 合并或镜像
-- Surge.sh Chronos Node | EN · 合并或镜像
-- Surge.sh Singularity Node | EN · 合并或镜像
-- Surge.sh Vector Node | EN · 合并或镜像
-- Surge.sh Zenith Node | EN · 合并或镜像
-- GitHub Branches Portal | EN · 合并或镜像
-- GitHub Milestones | EN · 合并或镜像
-- GitHub Labels Taxonomy | EN · 合并或镜像
-- GitHub Issues Portal | EN · 合并或镜像
-- GitHub Pulls Portal | EN · 合并或镜像
-- GitHub Activity Stream | EN · 合并或镜像
-- GitHub Network Members | EN · 合并或镜像
-- Psyverse Planetary Registry | EN · 合并或镜像
-- TabNews (Brasil) | PT · 储备资源 · 作者入口候选
-- Psyverse Sovereign Hub | EN · 合并或镜像
-- Surge.sh Matrix Node | EN · 合并或镜像
-- Raw GitHub Gist (CDN 镜像) | EN · 合并或镜像
-- GitHub Branch & Tree (Git 原生分支) | EN · 合并或镜像
-- YunoHost Paste (paste.yunohost.org) | EN · 工具未核实正文
-- Wastebin (wastebin.fly.dev) | EN · 工具未核实正文
-- Kodi Paste (paste.kodi.tv) | EN · 工具未核实正文
-- MicroBin (paste.tchncs.de) | EN · 工具未核实正文
-- Daily.dev Squads | EN · 储备资源 · 作者入口候选
-- Stack Overflow Discussions | EN · 储备资源
-- Hashnode Teams | EN · 储备资源 · 作者入口候选
-- Dev.to (Forem) | EN · 合并或镜像
-- Readme.io | EN · 储备资源 · 作者入口候选
-- GitBook | EN · 储备资源 · 作者入口候选
-- BleepingComputer | EN · 储备资源
-- XDA Developers | EN · 储备资源
-- SitePoint Community | EN · 储备资源 · 作者入口候选
-- CodeProject | EN · 储备资源 · 作者入口候选
-- FreeCodeCamp Community | EN · 储备资源
-- Kaggle Discussions | EN · 储备资源
-- Hugging Face Hub | EN · 储备资源 · 作者入口候选
-- DZone | EN · 储备资源 · 作者入口候选
-- Slashdot | EN · 储备资源
-- Lobste.rs | EN · 储备资源
-- GitHub PR Reviews | EN · 合并或镜像
-- GitHub Issue Comments | EN · 合并或镜像
-- GitHub Release Assets | EN · 合并或镜像
-- GitHub Pages 独立站 | EN · 合并或镜像
-- GitHub Pull Requests | EN · 合并或镜像
-- GitHub Issues | EN · 合并或镜像
-- GitHub Releases | EN · 合并或镜像
-- Netlify Drop | EN · 待复核
-- Product Hunt | EN · 待复核
-- GitHub · 仓库文档 | EN · 实发已核验
-- CodePen | EN · 工具未核实正文
-- Read the Docs | EN · 历史文章可读
-- Vercel · 自有站点 | EN · 实发已核验
-- surge.sh | EN · 实发已核验
-- GitHub Pages | EN · 合并或镜像
-- GitHub Gist | EN · 合并或镜像
-- velog.io | EN · 待复核
-- Zenn | EN · 待复核
-- Qiita | EN · 待复核
-- CSDN | ZH · 待复核
-- Viblo | EN · 待复核
-- dev.to | EN · 待复核
+
+共 169 条，实发已核验 3 条
+
+- [mongoplayground.net (Mongo Playground)](https://platforms.psyverse.fun/directory.html#entry-578) | EN · 辅助工具回读
+- [sagecell.sagemath.org (SageMathCell)](https://platforms.psyverse.fun/directory.html#entry-570) | EN · 工具未核实正文
+- [play.sqlc.dev (sqlc Playground)](https://platforms.psyverse.fun/directory.html#entry-568) | EN · 工具未核实正文
+- [play.kotlinlang.org (Kotlin Playground)](https://platforms.psyverse.fun/directory.html#entry-564) | EN · 工具未核实正文
+- [try.jsoup.org (jsoup Tryout)](https://platforms.psyverse.fun/directory.html#entry-563) | EN · 工具未核实正文
+- [db-fiddle.com (DB Fiddle)](https://platforms.psyverse.fun/directory.html#entry-550) | EN · 工具未核实正文
+- [try.haxe.org (Try Haxe)](https://platforms.psyverse.fun/directory.html#entry-549) | EN · 工具未核实正文
+- [cppinsights.io (C++ Insights)](https://platforms.psyverse.fun/directory.html#entry-548) | EN · 辅助工具回读
+- [play.jqlang.org (jq Playground)](https://platforms.psyverse.fun/directory.html#entry-547) | EN · 工具未核实正文
+- [sqlize.online (SQLize Online)](https://platforms.psyverse.fun/directory.html#entry-546) | EN · 工具未核实正文
+- [ellie-app.com (Ellie Elm Playground)](https://platforms.psyverse.fun/directory.html#entry-545) | EN · 工具未核实正文
+- [fiddle.skia.org (Skia Fiddle)](https://platforms.psyverse.fun/directory.html#entry-543) | EN · 工具未核实正文
+- [fiddle.clickhouse.com (ClickHouse Fiddle)](https://platforms.psyverse.fun/directory.html#entry-542) | EN · 工具未核实正文
+- [play.tailwindcss.com (Tailwind Play)](https://platforms.psyverse.fun/directory.html#entry-541) | EN · 工具未核实正文
+- [play.haskell.org (Haskell Playground)](https://platforms.psyverse.fun/directory.html#entry-538) | EN · 工具未核实正文
+- [coliru.stacked-crooked.com (Coliru C++ Sandbox)](https://platforms.psyverse.fun/directory.html#entry-536) | EN · 工具未核实正文
+- [carc.in (Carcin Sandbox)](https://platforms.psyverse.fun/directory.html#entry-531) | EN · 工具未核实正文
+- [wandbox.org (Wandbox)](https://platforms.psyverse.fun/directory.html#entry-526) | EN · 辅助工具回读
+- [godbolt.org (Compiler Explorer)](https://platforms.psyverse.fun/directory.html#entry-524) | EN · 工具未核实正文
+- [play.rust-lang.org (Rust Playground)](https://platforms.psyverse.fun/directory.html#entry-523) | EN · 工具未核实正文
+- [go.dev/play (Go Playground)](https://platforms.psyverse.fun/directory.html#entry-522) | EN · 工具未核实正文
+- [Overclock3D (OC3D 英国硬件论坛)](https://platforms.psyverse.fun/directory.html#entry-499) | EN · 储备资源
+- [Level1Techs Forums (欧美Linux与硬件)](https://platforms.psyverse.fun/directory.html#entry-498) | EN · 储备资源
+- [Hardware Canucks (加拿大顶级硬件)](https://platforms.psyverse.fun/directory.html#entry-497) | EN · 储备资源
+- [PyAlgoTrade Community](https://platforms.psyverse.fun/directory.html#entry-432) | EN · 储备资源
+- [Lean Engine Community](https://platforms.psyverse.fun/directory.html#entry-431) | EN · 合并或镜像
+- [Zipline Quant Community](https://platforms.psyverse.fun/directory.html#entry-428) | EN · 合并或镜像
+- [Backtrader Community](https://platforms.psyverse.fun/directory.html#entry-427) | EN · 储备资源
+- [CCXT Algorithmic Library](https://platforms.psyverse.fun/directory.html#entry-426) | EN · 合并或镜像
+- [TradingView Indicators & Scripts](https://platforms.psyverse.fun/directory.html#entry-425) | EN · 合并或镜像
+- [MQL4 Trading Community](https://platforms.psyverse.fun/directory.html#entry-424) | EN · 储备资源
+- [MQL5 Algorithmic Community](https://platforms.psyverse.fun/directory.html#entry-423) | EN · 储备资源
+- [QuantNet Community](https://platforms.psyverse.fun/directory.html#entry-422) | EN · 储备资源
+- [QuantStart Community](https://platforms.psyverse.fun/directory.html#entry-417) | EN · 储备资源
+- [QuantConnect Community](https://platforms.psyverse.fun/directory.html#entry-416) | EN · 储备资源
+- [ModDB](https://platforms.psyverse.fun/directory.html#entry-415) | EN · 储备资源 · 作者入口候选
+- [IndieDB](https://platforms.psyverse.fun/directory.html#entry-414) | EN · 储备资源 · 作者入口候选
+- [WebGPU Community](https://platforms.psyverse.fun/directory.html#entry-411) | EN · 合并或镜像
+- [OpenXR Community](https://platforms.psyverse.fun/directory.html#entry-410) | EN · 合并或镜像
+- [Inkscape Forum](https://platforms.psyverse.fun/directory.html#entry-409) | EN · 储备资源
+- [Krita Artists Community](https://platforms.psyverse.fun/directory.html#entry-408) | EN · 储备资源
+- [Blender Development Forum](https://platforms.psyverse.fun/directory.html#entry-407) | EN · 储备资源
+- [Cesium Community](https://platforms.psyverse.fun/directory.html#entry-406) | EN · 储备资源
+- [Three.js Discourse](https://platforms.psyverse.fun/directory.html#entry-405) | EN · 储备资源
+- [Babylon.js Community](https://platforms.psyverse.fun/directory.html#entry-404) | EN · 储备资源
+- [MonoGame Community](https://platforms.psyverse.fun/directory.html#entry-403) | EN · 储备资源
+- [Bevy Engine Community](https://platforms.psyverse.fun/directory.html#entry-402) | EN · 储备资源
+- [Defold Community Forum](https://platforms.psyverse.fun/directory.html#entry-401) | EN · 储备资源
+- [SDL Development Community](https://platforms.psyverse.fun/directory.html#entry-400) | EN · 储备资源
+- [Raylib Community](https://platforms.psyverse.fun/directory.html#entry-399) | EN · 储备资源
+- [Ogre3D Forums](https://platforms.psyverse.fun/directory.html#entry-398) | EN · 储备资源
+- [CryEngine Community](https://platforms.psyverse.fun/directory.html#entry-397) | EN · 储备资源
+- [GameDev.net](https://platforms.psyverse.fun/directory.html#entry-396) | EN · 储备资源
+- [OpenCV Developer Community](https://platforms.psyverse.fun/directory.html#entry-395) | EN · 储备资源
+- [Khronos Group Forums](https://platforms.psyverse.fun/directory.html#entry-394) | EN · 储备资源
+- [Godot Engine Community](https://platforms.psyverse.fun/directory.html#entry-393) | EN · 储备资源
+- [Unity Discussions](https://platforms.psyverse.fun/directory.html#entry-392) | EN · 储备资源
+- [Unreal Engine Developer Community](https://platforms.psyverse.fun/directory.html#entry-391) | EN · 储备资源
+- [SerenityOS Community](https://platforms.psyverse.fun/directory.html#entry-390) | EN · 储备资源
+- [Haiku OS Community](https://platforms.psyverse.fun/directory.html#entry-389) | EN · 储备资源
+- [OpenIndiana Community](https://platforms.psyverse.fun/directory.html#entry-388) | EN · 储备资源
+- [Illumos Community](https://platforms.psyverse.fun/directory.html#entry-387) | EN · 储备资源
+- [NetBSD Community](https://platforms.psyverse.fun/directory.html#entry-386) | EN · 储备资源
+- [OpenBSD Mail Lists](https://platforms.psyverse.fun/directory.html#entry-385) | EN · 储备资源
+- [FreeBSD Forums](https://platforms.psyverse.fun/directory.html#entry-384) | EN · 储备资源
+- [GNU Guix Community](https://platforms.psyverse.fun/directory.html#entry-383) | EN · 储备资源
+- [NixOS Discourse](https://platforms.psyverse.fun/directory.html#entry-382) | EN · 储备资源
+- [Alpine Linux Community](https://platforms.psyverse.fun/directory.html#entry-381) | EN · 储备资源
+- [Fedora Discussions](https://platforms.psyverse.fun/directory.html#entry-380) | EN · 储备资源
+- [Gentoo Linux Forums](https://platforms.psyverse.fun/directory.html#entry-379) | EN · 储备资源
+- [Arch Linux Forums](https://platforms.psyverse.fun/directory.html#entry-378) | EN · 储备资源
+- [Debian Developer Lists](https://platforms.psyverse.fun/directory.html#entry-377) | EN · 储备资源
+- [KDE Community](https://platforms.psyverse.fun/directory.html#entry-376) | EN · 储备资源
+- [GNOME Community](https://platforms.psyverse.fun/directory.html#entry-375) | EN · 储备资源
+- [Eclipse Foundation](https://platforms.psyverse.fun/directory.html#entry-372) | EN · 储备资源
+- [OpenSSF (开源安全基金会)](https://platforms.psyverse.fun/directory.html#entry-371) | EN · 储备资源
+- [IETF Datatracker & RFCs](https://platforms.psyverse.fun/directory.html#entry-370) | EN · 储备资源
+- [W3C Community Groups](https://platforms.psyverse.fun/directory.html#entry-369) | EN · 储备资源
+- [Cloud Native Computing Foundation (CNCF)](https://platforms.psyverse.fun/directory.html#entry-368) | EN · 储备资源
+- [Linux Foundation (LF)](https://platforms.psyverse.fun/directory.html#entry-367) | EN · 储备资源
+- [Apache Software Foundation (ASF)](https://platforms.psyverse.fun/directory.html#entry-366) | EN · 储备资源
+- [ArtStation Case Studies](https://platforms.psyverse.fun/directory.html#entry-364) | EN · 储备资源
+- [GitHub Manifest Commits Stream](https://platforms.psyverse.fun/directory.html#entry-363) | EN · 合并或镜像
+- [GitHub Silicon Commits Stream](https://platforms.psyverse.fun/directory.html#entry-362) | EN · 合并或镜像
+- [GitHub Silicon Blame Tracker](https://platforms.psyverse.fun/directory.html#entry-361) | EN · 合并或镜像
+- [Surge.sh Andromeda Node](https://platforms.psyverse.fun/directory.html#entry-348) | EN · 合并或镜像
+- [Surge.sh Orion Node](https://platforms.psyverse.fun/directory.html#entry-347) | EN · 合并或镜像
+- [Surge.sh Supernova Node](https://platforms.psyverse.fun/directory.html#entry-346) | EN · 合并或镜像
+- [Surge.sh Quasar Node](https://platforms.psyverse.fun/directory.html#entry-345) | EN · 合并或镜像
+- [Surge.sh Pulsar Node](https://platforms.psyverse.fun/directory.html#entry-344) | EN · 合并或镜像
+- [GitHub Blame Manifest](https://platforms.psyverse.fun/directory.html#entry-343) | EN · 合并或镜像
+- [GitHub Commits Stream](https://platforms.psyverse.fun/directory.html#entry-342) | EN · 合并或镜像
+- [GitHub Compare View](https://platforms.psyverse.fun/directory.html#entry-341) | EN · 合并或镜像
+- [GitHub Dependencies Graph](https://platforms.psyverse.fun/directory.html#entry-340) | EN · 合并或镜像
+- [GitHub Actions CI/CD](https://platforms.psyverse.fun/directory.html#entry-339) | EN · 合并或镜像
+- [Surge.sh Valhalla Node](https://platforms.psyverse.fun/directory.html#entry-338) | EN · 合并或镜像
+- [Surge.sh Titan Node](https://platforms.psyverse.fun/directory.html#entry-337) | EN · 合并或镜像
+- [Surge.sh Polaris Node](https://platforms.psyverse.fun/directory.html#entry-336) | EN · 合并或镜像
+- [Surge.sh Nebula Node](https://platforms.psyverse.fun/directory.html#entry-335) | EN · 合并或镜像
+- [Surge.sh Solaris Node](https://platforms.psyverse.fun/directory.html#entry-334) | EN · 合并或镜像
+- [GitHub Silicon View](https://platforms.psyverse.fun/directory.html#entry-325) | EN · 合并或镜像
+- [GitHub Manifest View](https://platforms.psyverse.fun/directory.html#entry-324) | EN · 合并或镜像
+- [GitHub Tree Explorer](https://platforms.psyverse.fun/directory.html#entry-323) | EN · 合并或镜像
+- [GitHub Releases Portal](https://platforms.psyverse.fun/directory.html#entry-322) | EN · 合并或镜像
+- [GitHub Commits Atom Feed](https://platforms.psyverse.fun/directory.html#entry-321) | EN · 合并或镜像
+- [GitHub Tags Atom Feed](https://platforms.psyverse.fun/directory.html#entry-320) | EN · 合并或镜像
+- [GitHub File Commits](https://platforms.psyverse.fun/directory.html#entry-319) | EN · 合并或镜像
+- [GitHub Blame Tracker](https://platforms.psyverse.fun/directory.html#entry-318) | EN · 合并或镜像
+- [GitHub Blob Renderer](https://platforms.psyverse.fun/directory.html#entry-317) | EN · 合并或镜像
+- [Surge.sh Elysium Node](https://platforms.psyverse.fun/directory.html#entry-316) | EN · 合并或镜像
+- [Surge.sh Chronos Node](https://platforms.psyverse.fun/directory.html#entry-315) | EN · 合并或镜像
+- [Surge.sh Singularity Node](https://platforms.psyverse.fun/directory.html#entry-314) | EN · 合并或镜像
+- [Surge.sh Vector Node](https://platforms.psyverse.fun/directory.html#entry-313) | EN · 合并或镜像
+- [Surge.sh Zenith Node](https://platforms.psyverse.fun/directory.html#entry-312) | EN · 合并或镜像
+- [GitHub Branches Portal](https://platforms.psyverse.fun/directory.html#entry-311) | EN · 合并或镜像
+- [GitHub Milestones](https://platforms.psyverse.fun/directory.html#entry-309) | EN · 合并或镜像
+- [GitHub Labels Taxonomy](https://platforms.psyverse.fun/directory.html#entry-308) | EN · 合并或镜像
+- [GitHub Issues Portal](https://platforms.psyverse.fun/directory.html#entry-307) | EN · 合并或镜像
+- [GitHub Pulls Portal](https://platforms.psyverse.fun/directory.html#entry-306) | EN · 合并或镜像
+- [GitHub Activity Stream](https://platforms.psyverse.fun/directory.html#entry-305) | EN · 合并或镜像
+- [GitHub Network Members](https://platforms.psyverse.fun/directory.html#entry-304) | EN · 合并或镜像
+- [Psyverse Planetary Registry](https://platforms.psyverse.fun/directory.html#entry-250) | EN · 合并或镜像
+- [TabNews (Brasil)](https://platforms.psyverse.fun/directory.html#entry-203) | PT · 储备资源 · 作者入口候选
+- [Psyverse Sovereign Hub](https://platforms.psyverse.fun/directory.html#entry-200) | EN · 合并或镜像
+- [Surge.sh Matrix Node](https://platforms.psyverse.fun/directory.html#entry-195) | EN · 合并或镜像
+- [Raw GitHub Gist (CDN 镜像)](https://platforms.psyverse.fun/directory.html#entry-194) | EN · 合并或镜像
+- [GitHub Branch & Tree (Git 原生分支)](https://platforms.psyverse.fun/directory.html#entry-190) | EN · 合并或镜像
+- [YunoHost Paste (paste.yunohost.org)](https://platforms.psyverse.fun/directory.html#entry-188) | EN · 工具未核实正文
+- [Wastebin (wastebin.fly.dev)](https://platforms.psyverse.fun/directory.html#entry-187) | EN · 工具未核实正文
+- [Kodi Paste (paste.kodi.tv)](https://platforms.psyverse.fun/directory.html#entry-186) | EN · 工具未核实正文
+- [MicroBin (paste.tchncs.de)](https://platforms.psyverse.fun/directory.html#entry-185) | EN · 工具未核实正文
+- [Daily.dev Squads](https://platforms.psyverse.fun/directory.html#entry-179) | EN · 储备资源 · 作者入口候选
+- [Stack Overflow Discussions](https://platforms.psyverse.fun/directory.html#entry-178) | EN · 储备资源
+- [Hashnode Teams](https://platforms.psyverse.fun/directory.html#entry-177) | EN · 储备资源 · 作者入口候选
+- [Dev.to (Forem)](https://platforms.psyverse.fun/directory.html#entry-176) | EN · 合并或镜像
+- [Readme.io](https://platforms.psyverse.fun/directory.html#entry-175) | EN · 储备资源 · 作者入口候选
+- [GitBook](https://platforms.psyverse.fun/directory.html#entry-174) | EN · 储备资源 · 作者入口候选
+- [BleepingComputer](https://platforms.psyverse.fun/directory.html#entry-120) | EN · 储备资源
+- [XDA Developers](https://platforms.psyverse.fun/directory.html#entry-119) | EN · 储备资源
+- [SitePoint Community](https://platforms.psyverse.fun/directory.html#entry-118) | EN · 储备资源 · 作者入口候选
+- [CodeProject](https://platforms.psyverse.fun/directory.html#entry-117) | EN · 储备资源 · 作者入口候选
+- [FreeCodeCamp Community](https://platforms.psyverse.fun/directory.html#entry-116) | EN · 储备资源
+- [Kaggle Discussions](https://platforms.psyverse.fun/directory.html#entry-115) | EN · 储备资源
+- [Hugging Face Hub](https://platforms.psyverse.fun/directory.html#entry-114) | EN · 储备资源 · 作者入口候选
+- [DZone](https://platforms.psyverse.fun/directory.html#entry-113) | EN · 储备资源 · 作者入口候选
+- [Slashdot](https://platforms.psyverse.fun/directory.html#entry-112) | EN · 储备资源
+- [Lobste.rs](https://platforms.psyverse.fun/directory.html#entry-111) | EN · 储备资源
+- [GitHub PR Reviews](https://platforms.psyverse.fun/directory.html#entry-100) | EN · 合并或镜像
+- [GitHub Issue Comments](https://platforms.psyverse.fun/directory.html#entry-99) | EN · 合并或镜像
+- [GitHub Release Assets](https://platforms.psyverse.fun/directory.html#entry-98) | EN · 合并或镜像
+- [GitHub Pages 独立站](https://platforms.psyverse.fun/directory.html#entry-95) | EN · 合并或镜像
+- [GitHub Pull Requests](https://platforms.psyverse.fun/directory.html#entry-89) | EN · 合并或镜像
+- [GitHub Issues](https://platforms.psyverse.fun/directory.html#entry-71) | EN · 合并或镜像
+- [GitHub Releases](https://platforms.psyverse.fun/directory.html#entry-70) | EN · 合并或镜像
+- [Netlify Drop](https://platforms.psyverse.fun/directory.html#entry-57) | EN · 待复核
+- [Product Hunt](https://platforms.psyverse.fun/directory.html#entry-56) | EN · 待复核
+- [GitHub · 仓库文档](https://platforms.psyverse.fun/directory.html#entry-51) | EN · 实发已核验
+- [CodePen](https://platforms.psyverse.fun/directory.html#entry-43) | EN · 工具未核实正文
+- [Read the Docs](https://platforms.psyverse.fun/directory.html#entry-42) | EN · 历史文章可读
+- [Vercel · 自有站点](https://platforms.psyverse.fun/directory.html#entry-38) | EN · 实发已核验
+- [surge.sh](https://platforms.psyverse.fun/directory.html#entry-37) | EN · 实发已核验
+- [GitHub Pages](https://platforms.psyverse.fun/directory.html#entry-36) | EN · 合并或镜像
+- [GitHub Gist](https://platforms.psyverse.fun/directory.html#entry-35) | EN · 合并或镜像
+- [velog.io](https://platforms.psyverse.fun/directory.html#entry-34) | EN · 待复核
+- [Zenn](https://platforms.psyverse.fun/directory.html#entry-26) | EN · 待复核
+- [Qiita](https://platforms.psyverse.fun/directory.html#entry-9) | EN · 待复核
+- [CSDN](https://platforms.psyverse.fun/directory.html#entry-8) | ZH · 待复核
+- [Viblo](https://platforms.psyverse.fun/directory.html#entry-5) | EN · 待复核
+- [dev.to](https://platforms.psyverse.fun/directory.html#entry-3) | EN · 待复核
 
 ## 东亚本土高流量
-- 今日头条 (头条号「戈文波」) | ZH · 待复核
-- LIHKG 连登 (数码与硬件台) | ZH · 储备资源
-- 香港高登讨论区 (HKGolden 电脑台) | ZH · 储备资源
-- 香港讨论区 (Discuss.com.hk 电脑版) | ZH · 储备资源
-- 伊莉讨论区 (EyNY 港台老牌) | ZH · 储备资源
-- 极客工坊创客论坛 | ZH · 储备资源
-- 极客范 (GeekFan) | ZH · 储备资源
-- 硬创邦硬件创客社区 | ZH · 储备资源
-- 21ic 中国电子网技术论坛 | ZH · 储备资源
-- 电子发烧友论坛 (Elecfans) | ZH · 储备资源
-- 博客园 (CNBlogs) | ZH · 储备资源 · 作者入口候选
-- 开源中国 (OSCHINA) | ZH · 储备资源 · 作者入口候选
-- 思否 (SegmentFault) | ZH · 储备资源 · 作者入口候选
-- 稀土掘金技术社区 | ZH · 储备资源 · 作者入口候选
-- 极客时间技术社区 | ZH · 储备资源 · 作者入口候选
-- OpenHarmony 开源鸿蒙社区 | ZH · 储备资源
-- RT-Thread 嵌入式开源社区 | ZH · 储备资源
-- OpenAnolis 龙蜥操作系统社区 | ZH · 储备资源
-- openEuler 欧拉开源社区 | ZH · 储备资源
-- 优麒麟社区 (Ubuntu Kylin) | ZH · 储备资源
-- 深度科技论坛 (Deepin Linux) | ZH · 储备资源
-- 威锋网 (Feng.com 苹果极客) | ZH · 储备资源
-- 精易论坛 (125.la 自动化开发) | ZH · 储备资源
-- 吾爱破解 (52Pojie 逆向脱壳) | ZH · 储备资源
-- 少数派 (SSPAI 高效工作流) | ZH · 储备资源 · 作者入口候选
-- 充电头网 (Chongdiantou) | ZH · 储备资源
-- 酷安 (Coolapk 极客玩机) | ZH · 储备资源
-- 远景论坛 (PCBeta) | ZH · 储备资源
-- 恩山无线论坛 (Right.com.cn) | ZH · 储备资源
-- Chiphell (超频与工业设计) | ZH · 储备资源
-- GitHub Multilingual KO | KO · 合并或镜像
-- GitHub Multilingual JA | JA · 合并或镜像
-- Pantip | TH · 储备资源
-- Kaskus | ID · 储备资源
-- LowYat.net | EN · 储备资源
-- 巴哈姆特 Bahamut | ZH · 储备资源
-- Mobile01 | ZH · 储备资源
-- Dcard | ZH · 储备资源
-- PTT 批踢踢实业坊 | ZH · 储备资源
-- DC Inside | KO · 储备资源
-- Naver Blog | KO · 储备资源 · 作者入口候选
-- Brunch Story | KO · 储备资源 · 作者入口候选
-- Velog 技术博客 | KO · 合并或镜像
-- Yahoo! 知恵袋 | JA · 储备资源
-- note.com 创作池 | JA · 合并或镜像
-- Hatena Bookmark | JA · 储备资源
-- Zenn 开发者社区 | JA · 合并或镜像
-- Qiita 专栏 | JA · 合并或镜像
+
+共 48 条，实发已核验 0 条
+
+- [今日头条 (头条号「戈文波」)](https://platforms.psyverse.fun/directory.html#entry-501) | ZH · 待复核
+- [LIHKG 连登 (数码与硬件台)](https://platforms.psyverse.fun/directory.html#entry-488) | ZH · 储备资源
+- [香港高登讨论区 (HKGolden 电脑台)](https://platforms.psyverse.fun/directory.html#entry-487) | ZH · 储备资源
+- [香港讨论区 (Discuss.com.hk 电脑版)](https://platforms.psyverse.fun/directory.html#entry-486) | ZH · 储备资源
+- [伊莉讨论区 (EyNY 港台老牌)](https://platforms.psyverse.fun/directory.html#entry-485) | ZH · 储备资源
+- [极客工坊创客论坛](https://platforms.psyverse.fun/directory.html#entry-480) | ZH · 储备资源
+- [极客范 (GeekFan)](https://platforms.psyverse.fun/directory.html#entry-479) | ZH · 储备资源
+- [硬创邦硬件创客社区](https://platforms.psyverse.fun/directory.html#entry-478) | ZH · 储备资源
+- [21ic 中国电子网技术论坛](https://platforms.psyverse.fun/directory.html#entry-477) | ZH · 储备资源
+- [电子发烧友论坛 (Elecfans)](https://platforms.psyverse.fun/directory.html#entry-476) | ZH · 储备资源
+- [博客园 (CNBlogs)](https://platforms.psyverse.fun/directory.html#entry-475) | ZH · 储备资源 · 作者入口候选
+- [开源中国 (OSCHINA)](https://platforms.psyverse.fun/directory.html#entry-474) | ZH · 储备资源 · 作者入口候选
+- [思否 (SegmentFault)](https://platforms.psyverse.fun/directory.html#entry-473) | ZH · 储备资源 · 作者入口候选
+- [稀土掘金技术社区](https://platforms.psyverse.fun/directory.html#entry-472) | ZH · 储备资源 · 作者入口候选
+- [极客时间技术社区](https://platforms.psyverse.fun/directory.html#entry-471) | ZH · 储备资源 · 作者入口候选
+- [OpenHarmony 开源鸿蒙社区](https://platforms.psyverse.fun/directory.html#entry-470) | ZH · 储备资源
+- [RT-Thread 嵌入式开源社区](https://platforms.psyverse.fun/directory.html#entry-469) | ZH · 储备资源
+- [OpenAnolis 龙蜥操作系统社区](https://platforms.psyverse.fun/directory.html#entry-468) | ZH · 储备资源
+- [openEuler 欧拉开源社区](https://platforms.psyverse.fun/directory.html#entry-467) | ZH · 储备资源
+- [优麒麟社区 (Ubuntu Kylin)](https://platforms.psyverse.fun/directory.html#entry-466) | ZH · 储备资源
+- [深度科技论坛 (Deepin Linux)](https://platforms.psyverse.fun/directory.html#entry-465) | ZH · 储备资源
+- [威锋网 (Feng.com 苹果极客)](https://platforms.psyverse.fun/directory.html#entry-464) | ZH · 储备资源
+- [精易论坛 (125.la 自动化开发)](https://platforms.psyverse.fun/directory.html#entry-463) | ZH · 储备资源
+- [吾爱破解 (52Pojie 逆向脱壳)](https://platforms.psyverse.fun/directory.html#entry-462) | ZH · 储备资源
+- [少数派 (SSPAI 高效工作流)](https://platforms.psyverse.fun/directory.html#entry-461) | ZH · 储备资源 · 作者入口候选
+- [充电头网 (Chongdiantou)](https://platforms.psyverse.fun/directory.html#entry-460) | ZH · 储备资源
+- [酷安 (Coolapk 极客玩机)](https://platforms.psyverse.fun/directory.html#entry-459) | ZH · 储备资源
+- [远景论坛 (PCBeta)](https://platforms.psyverse.fun/directory.html#entry-458) | ZH · 储备资源
+- [恩山无线论坛 (Right.com.cn)](https://platforms.psyverse.fun/directory.html#entry-457) | ZH · 储备资源
+- [Chiphell (超频与工业设计)](https://platforms.psyverse.fun/directory.html#entry-456) | ZH · 储备资源
+- [GitHub Multilingual KO](https://platforms.psyverse.fun/directory.html#entry-353) | KO · 合并或镜像
+- [GitHub Multilingual JA](https://platforms.psyverse.fun/directory.html#entry-352) | JA · 合并或镜像
+- [Pantip](https://platforms.psyverse.fun/directory.html#entry-148) | TH · 储备资源
+- [Kaskus](https://platforms.psyverse.fun/directory.html#entry-147) | ID · 储备资源
+- [LowYat.net](https://platforms.psyverse.fun/directory.html#entry-146) | EN · 储备资源
+- [巴哈姆特 Bahamut](https://platforms.psyverse.fun/directory.html#entry-145) | ZH · 储备资源
+- [Mobile01](https://platforms.psyverse.fun/directory.html#entry-144) | ZH · 储备资源
+- [Dcard](https://platforms.psyverse.fun/directory.html#entry-143) | ZH · 储备资源
+- [PTT 批踢踢实业坊](https://platforms.psyverse.fun/directory.html#entry-142) | ZH · 储备资源
+- [DC Inside](https://platforms.psyverse.fun/directory.html#entry-141) | KO · 储备资源
+- [Naver Blog](https://platforms.psyverse.fun/directory.html#entry-140) | KO · 储备资源 · 作者入口候选
+- [Brunch Story](https://platforms.psyverse.fun/directory.html#entry-139) | KO · 储备资源 · 作者入口候选
+- [Velog 技术博客](https://platforms.psyverse.fun/directory.html#entry-138) | KO · 合并或镜像
+- [Yahoo! 知恵袋](https://platforms.psyverse.fun/directory.html#entry-137) | JA · 储备资源
+- [note.com 创作池](https://platforms.psyverse.fun/directory.html#entry-136) | JA · 合并或镜像
+- [Hatena Bookmark](https://platforms.psyverse.fun/directory.html#entry-135) | JA · 储备资源
+- [Zenn 开发者社区](https://platforms.psyverse.fun/directory.html#entry-134) | JA · 合并或镜像
+- [Qiita 专栏](https://platforms.psyverse.fun/directory.html#entry-133) | JA · 合并或镜像
 
 ## 欧洲与西语社区
-- Igor's Lab (德国硬件超频实验室) | DE · 储备资源
-- Tom's Hardware Italia | IT · 储备资源
-- Tom's Hardware France | FR · 储备资源
-- Genbeta (西语开源与开发生态) | ES · 储备资源
-- Xataka (西语世界第一科技门户) | ES · 储备资源
-- 01net (法国第一软件科技门户) | FR · 储备资源
-- Clubic (法国权威数码科技社区) | FR · 储备资源
-- Overclockers.ru (俄罗斯超频论坛) | RU · 储备资源
-- PurePC.pl (波兰顶尖硬件) | PL · 储备资源
-- 4PDA (东欧/俄语区固件论坛) | RU · 储备资源
-- Diskusjon.no (挪威第一论坛) | EN · 储备资源
-- GitHub Multilingual NL | NL · 合并或镜像
-- GitHub Multilingual RU | RU · 合并或镜像
-- GitHub Multilingual ES | ES · 合并或镜像
-- GitHub Multilingual DE | DE · 合并或镜像
-- GitHub Multilingual FR | FR · 合并或镜像
-- Hardwareluxx | DE · 储备资源
-- SweClockers | EN · 储备资源
-- Tweakers.net | NL · 储备资源
-- Jeuxvideo.com Forums | FR · 储备资源
-- Golem.de | DE · 储备资源
-- Heise Online / Telepolis | DE · 储备资源
-- Wykop.pl | EN · 储备资源
-- Taringa! | ES · 储备资源
-- ForoCoches | ES · 储备资源
-- Menéame | ES · 储备资源
-- Pikabu | RU · 储备资源 · 作者入口候选
-- Habr | RU · 储备资源 · 作者入口候选
+
+共 28 条，实发已核验 0 条
+
+- [Igor's Lab (德国硬件超频实验室)](https://platforms.psyverse.fun/directory.html#entry-496) | DE · 储备资源
+- [Tom's Hardware Italia](https://platforms.psyverse.fun/directory.html#entry-495) | IT · 储备资源
+- [Tom's Hardware France](https://platforms.psyverse.fun/directory.html#entry-494) | FR · 储备资源
+- [Genbeta (西语开源与开发生态)](https://platforms.psyverse.fun/directory.html#entry-493) | ES · 储备资源
+- [Xataka (西语世界第一科技门户)](https://platforms.psyverse.fun/directory.html#entry-492) | ES · 储备资源
+- [01net (法国第一软件科技门户)](https://platforms.psyverse.fun/directory.html#entry-491) | FR · 储备资源
+- [Clubic (法国权威数码科技社区)](https://platforms.psyverse.fun/directory.html#entry-490) | FR · 储备资源
+- [Overclockers.ru (俄罗斯超频论坛)](https://platforms.psyverse.fun/directory.html#entry-489) | RU · 储备资源
+- [PurePC.pl (波兰顶尖硬件)](https://platforms.psyverse.fun/directory.html#entry-483) | PL · 储备资源
+- [4PDA (东欧/俄语区固件论坛)](https://platforms.psyverse.fun/directory.html#entry-482) | RU · 储备资源
+- [Diskusjon.no (挪威第一论坛)](https://platforms.psyverse.fun/directory.html#entry-481) | EN · 储备资源
+- [GitHub Multilingual NL](https://platforms.psyverse.fun/directory.html#entry-355) | NL · 合并或镜像
+- [GitHub Multilingual RU](https://platforms.psyverse.fun/directory.html#entry-354) | RU · 合并或镜像
+- [GitHub Multilingual ES](https://platforms.psyverse.fun/directory.html#entry-351) | ES · 合并或镜像
+- [GitHub Multilingual DE](https://platforms.psyverse.fun/directory.html#entry-350) | DE · 合并或镜像
+- [GitHub Multilingual FR](https://platforms.psyverse.fun/directory.html#entry-349) | FR · 合并或镜像
+- [Hardwareluxx](https://platforms.psyverse.fun/directory.html#entry-160) | DE · 储备资源
+- [SweClockers](https://platforms.psyverse.fun/directory.html#entry-159) | EN · 储备资源
+- [Tweakers.net](https://platforms.psyverse.fun/directory.html#entry-158) | NL · 储备资源
+- [Jeuxvideo.com Forums](https://platforms.psyverse.fun/directory.html#entry-157) | FR · 储备资源
+- [Golem.de](https://platforms.psyverse.fun/directory.html#entry-156) | DE · 储备资源
+- [Heise Online / Telepolis](https://platforms.psyverse.fun/directory.html#entry-155) | DE · 储备资源
+- [Wykop.pl](https://platforms.psyverse.fun/directory.html#entry-154) | EN · 储备资源
+- [Taringa!](https://platforms.psyverse.fun/directory.html#entry-153) | ES · 储备资源
+- [ForoCoches](https://platforms.psyverse.fun/directory.html#entry-152) | ES · 储备资源
+- [Menéame](https://platforms.psyverse.fun/directory.html#entry-151) | ES · 储备资源
+- [Pikabu](https://platforms.psyverse.fun/directory.html#entry-150) | RU · 储备资源 · 作者入口候选
+- [Habr](https://platforms.psyverse.fun/directory.html#entry-149) | RU · 储备资源 · 作者入口候选
 
 ## 全球社交与论坛
-- GeekTime (以色列硬核科技创投) | HE · 储备资源
-- Bogleheads Investment Community | EN · 储备资源
-- StockTwits | EN · 储备资源 · 作者入口候选
-- Trade2Win | EN · 储备资源
-- Futures.io (原 Big Mike) | EN · 储备资源
-- Elite Trader | EN · 储备资源
-- MacRumors Forums | EN · 储备资源
-- Linus Tech Tips Forum | EN · 储备资源
-- Reddit | EN · 待复核
-- Quora | EN · 待复核
-- DeviantArt | EN · 待复核
-- Hacker News | EN · 待复核
-- Plurk | EN · 待复核
-- 知乎 (笑天笑) | ZH · 待复核
-- Twitter / X | EN · 待复核
+
+共 15 条，实发已核验 0 条
+
+- [GeekTime (以色列硬核科技创投)](https://platforms.psyverse.fun/directory.html#entry-484) | HE · 储备资源
+- [Bogleheads Investment Community](https://platforms.psyverse.fun/directory.html#entry-435) | EN · 储备资源
+- [StockTwits](https://platforms.psyverse.fun/directory.html#entry-433) | EN · 储备资源 · 作者入口候选
+- [Trade2Win](https://platforms.psyverse.fun/directory.html#entry-420) | EN · 储备资源
+- [Futures.io (原 Big Mike)](https://platforms.psyverse.fun/directory.html#entry-419) | EN · 储备资源
+- [Elite Trader](https://platforms.psyverse.fun/directory.html#entry-418) | EN · 储备资源
+- [MacRumors Forums](https://platforms.psyverse.fun/directory.html#entry-122) | EN · 储备资源
+- [Linus Tech Tips Forum](https://platforms.psyverse.fun/directory.html#entry-121) | EN · 储备资源
+- [Reddit](https://platforms.psyverse.fun/directory.html#entry-58) | EN · 待复核
+- [Quora](https://platforms.psyverse.fun/directory.html#entry-48) | EN · 待复核
+- [DeviantArt](https://platforms.psyverse.fun/directory.html#entry-27) | EN · 待复核
+- [Hacker News](https://platforms.psyverse.fun/directory.html#entry-11) | EN · 待复核
+- [Plurk](https://platforms.psyverse.fun/directory.html#entry-7) | EN · 待复核
+- [知乎 (笑天笑)](https://platforms.psyverse.fun/directory.html#entry-4) | ZH · 待复核
+- [Twitter / X](https://platforms.psyverse.fun/directory.html#entry-2) | EN · 待复核
 
 ## AI与产品首发
-- Lemon Squeezy | EN · 储备资源
-- Itch.io Community | EN · 储备资源 · 作者入口候选
-- Indie Hackers Community | EN · 储备资源 · 作者入口候选
-- There is An AI For That | EN · 储备资源
-- MicroLaunch | EN · 储备资源
-- LaunchingNext | EN · 储备资源
-- Uneed.best | EN · 储备资源
-- BetaList | EN · 储备资源
-- SaaSHub | EN · 储备资源
-- AlternativeTo | EN · 储备资源
-- Futurepedia | EN · 储备资源
-- Toolify.ai | EN · 储备资源
-- Product Hunt (Launch) | EN · 合并或镜像
+
+共 13 条，实发已核验 0 条
+
+- [Lemon Squeezy](https://platforms.psyverse.fun/directory.html#entry-438) | EN · 储备资源
+- [Itch.io Community](https://platforms.psyverse.fun/directory.html#entry-413) | EN · 储备资源 · 作者入口候选
+- [Indie Hackers Community](https://platforms.psyverse.fun/directory.html#entry-180) | EN · 储备资源 · 作者入口候选
+- [There is An AI For That](https://platforms.psyverse.fun/directory.html#entry-110) | EN · 储备资源
+- [MicroLaunch](https://platforms.psyverse.fun/directory.html#entry-109) | EN · 储备资源
+- [LaunchingNext](https://platforms.psyverse.fun/directory.html#entry-108) | EN · 储备资源
+- [Uneed.best](https://platforms.psyverse.fun/directory.html#entry-107) | EN · 储备资源
+- [BetaList](https://platforms.psyverse.fun/directory.html#entry-106) | EN · 储备资源
+- [SaaSHub](https://platforms.psyverse.fun/directory.html#entry-105) | EN · 储备资源
+- [AlternativeTo](https://platforms.psyverse.fun/directory.html#entry-104) | EN · 储备资源
+- [Futurepedia](https://platforms.psyverse.fun/directory.html#entry-103) | EN · 储备资源
+- [Toolify.ai](https://platforms.psyverse.fun/directory.html#entry-102) | EN · 储备资源
+- [Product Hunt (Launch)](https://platforms.psyverse.fun/directory.html#entry-101) | EN · 合并或镜像
 
 ## 认知科学与前沿研究
-- Wilmott Quantitative Forums | EN · 储备资源
-- OpenReview Discussions | EN · 储备资源
-- Papers with Code | EN · 储备资源
-- PhilPapers | EN · 储备资源
-- Academia.edu | EN · 储备资源
-- ResearchGate | EN · 储备资源
-- Effective Altruism Forum | EN · 储备资源
-- Alignment Forum | EN · 储备资源
+
+共 8 条，实发已核验 0 条
+
+- [Wilmott Quantitative Forums](https://platforms.psyverse.fun/directory.html#entry-421) | EN · 储备资源
+- [OpenReview Discussions](https://platforms.psyverse.fun/directory.html#entry-181) | EN · 储备资源
+- [Papers with Code](https://platforms.psyverse.fun/directory.html#entry-166) | EN · 储备资源
+- [PhilPapers](https://platforms.psyverse.fun/directory.html#entry-165) | EN · 储备资源
+- [Academia.edu](https://platforms.psyverse.fun/directory.html#entry-164) | EN · 储备资源
+- [ResearchGate](https://platforms.psyverse.fun/directory.html#entry-163) | EN · 储备资源
+- [Effective Altruism Forum](https://platforms.psyverse.fun/directory.html#entry-162) | EN · 储备资源
+- [Alignment Forum](https://platforms.psyverse.fun/directory.html#entry-161) | EN · 储备资源
 
 ## 云原生与边缘计算
-- Surge.sh Genesis Node | EN · 合并或镜像
-- Surge.sh Hyperion Node | EN · 合并或镜像
-- Surge.sh Aurora Node | EN · 合并或镜像
-- Surge.sh Sentinel Node | EN · 合并或镜像
-- Surge.sh Vortex Node | EN · 合并或镜像
-- Surge.sh Prism Node | EN · 合并或镜像
-- Surge.sh Synapse Node | EN · 合并或镜像
-- Surge.sh Quantum Node | EN · 合并或镜像
-- Surge.sh Radar Node | EN · 合并或镜像
-- Surge.sh Orbit Node | EN · 合并或镜像
-- Surge.sh Pulse Node | EN · 合并或镜像
-- Surge.sh Core Node | EN · 合并或镜像
-- Surge.sh Archive Node | EN · 合并或镜像
-- Surge.sh Beacon Node | EN · 合并或镜像
-- Surge.sh Nexus Node | EN · 合并或镜像
-- Surge.sh Sovereign Node | EN · 合并或镜像
-- Surge.sh Chronicle Node | EN · 合并或镜像
-- Surge.sh Gateway Node | EN · 合并或镜像
-- Surge.sh Relay Node | EN · 合并或镜像
+
+共 19 条，实发已核验 0 条
+
+- [Surge.sh Genesis Node](https://platforms.psyverse.fun/directory.html#entry-303) | EN · 合并或镜像
+- [Surge.sh Hyperion Node](https://platforms.psyverse.fun/directory.html#entry-302) | EN · 合并或镜像
+- [Surge.sh Aurora Node](https://platforms.psyverse.fun/directory.html#entry-301) | EN · 合并或镜像
+- [Surge.sh Sentinel Node](https://platforms.psyverse.fun/directory.html#entry-300) | EN · 合并或镜像
+- [Surge.sh Vortex Node](https://platforms.psyverse.fun/directory.html#entry-299) | EN · 合并或镜像
+- [Surge.sh Prism Node](https://platforms.psyverse.fun/directory.html#entry-274) | EN · 合并或镜像
+- [Surge.sh Synapse Node](https://platforms.psyverse.fun/directory.html#entry-273) | EN · 合并或镜像
+- [Surge.sh Quantum Node](https://platforms.psyverse.fun/directory.html#entry-272) | EN · 合并或镜像
+- [Surge.sh Radar Node](https://platforms.psyverse.fun/directory.html#entry-271) | EN · 合并或镜像
+- [Surge.sh Orbit Node](https://platforms.psyverse.fun/directory.html#entry-270) | EN · 合并或镜像
+- [Surge.sh Pulse Node](https://platforms.psyverse.fun/directory.html#entry-269) | EN · 合并或镜像
+- [Surge.sh Core Node](https://platforms.psyverse.fun/directory.html#entry-243) | EN · 合并或镜像
+- [Surge.sh Archive Node](https://platforms.psyverse.fun/directory.html#entry-242) | EN · 合并或镜像
+- [Surge.sh Beacon Node](https://platforms.psyverse.fun/directory.html#entry-241) | EN · 合并或镜像
+- [Surge.sh Nexus Node](https://platforms.psyverse.fun/directory.html#entry-240) | EN · 合并或镜像
+- [Surge.sh Sovereign Node](https://platforms.psyverse.fun/directory.html#entry-232) | EN · 合并或镜像
+- [Surge.sh Chronicle Node](https://platforms.psyverse.fun/directory.html#entry-231) | EN · 合并或镜像
+- [Surge.sh Gateway Node](https://platforms.psyverse.fun/directory.html#entry-230) | EN · 合并或镜像
+- [Surge.sh Relay Node](https://platforms.psyverse.fun/directory.html#entry-229) | EN · 合并或镜像
 
 ## 代码与版本托管
-- GitHub Code Frequency Insights | EN · 合并或镜像
-- GitHub Contributors Insights & Graph | EN · 合并或镜像
-- GitHub Announcements Category Forum | EN · 合并或镜像
-- GitHub Discussions Main Community Portal | EN · 合并或镜像
-- GitHub Security Policy Spec | EN · 合并或镜像
-- GitHub Security Advisory & Policy Hub | EN · 合并或镜像
-- GitHub Commit Activity Graph Matrix | EN · 合并或镜像
-- GitHub Repository Pulse Timeline | EN · 合并或镜像
-- GitHub Latest Release Permanent Landing | EN · 合并或镜像
-- GitHub Releases Global Directory | EN · 合并或镜像
-- Cloudflare jsDelivr Edge Accelerator | EN · 合并或镜像
-- GCore jsDelivr Edge Accelerator | EN · 合并或镜像
-- Fastly jsDelivr Edge Accelerator | EN · 合并或镜像
-- GitHub Tag Commits History View | EN · 合并或镜像
-- GitHub Branch Comparison & Diff View | EN · 合并或镜像
-- GitHub Branches Activity Tracker View | EN · 合并或镜像
-- GitHub Tags Release Registry View | EN · 合并或镜像
-- GitHub Main Tree Snapshot | EN · 合并或镜像
-- jsDelivr Release Tag CDN Mirror | EN · 合并或镜像
-- Raw GitHub Release Tag Spec | EN · 合并或镜像
-- Raw GitHub Gist Plaintext | EN · 合并或镜像
-- GitHub Release Archive Zipball | EN · 合并或镜像
-- GitHub Release Archive Tarball | EN · 合并或镜像
-- GitHub PR Git Patch | EN · 合并或镜像
-- GitHub PR Git Diff | EN · 合并或镜像
-- GitHub PR Files Changed | EN · 合并或镜像
-- GitHub PR Commits View | EN · 合并或镜像
-- jsDelivr Main Branch CDN | EN · 合并或镜像
-- Raw GitHub Main Branch File | EN · 合并或镜像
-- GitHub Commits Atom Feed | EN · 合并或镜像
-- GitHub Releases Atom Feed | EN · 合并或镜像
-- GitHub Commit Diff | EN · 合并或镜像
-- GitHub Gist Comment | EN · 合并或镜像
-- GitHub Discussion Comment | EN · 合并或镜像
-- jsDelivr Commit CDN | EN · 合并或镜像
-- Raw GitHub Commit Snapshot | EN · 合并或镜像
-- GitHub Commit Tree Snapshot | EN · 合并或镜像
-- GitHub Commit Git Patch | EN · 合并或镜像
-- GitHub Commit Web View | EN · 合并或镜像
-- GitHub Gist Revisions History | EN · 合并或镜像
-- GitHub Release Zipball CDN | EN · 合并或镜像
-- GitHub Issue Comment | EN · 合并或镜像
+
+共 42 条，实发已核验 0 条
+
+- [GitHub Code Frequency Insights](https://platforms.psyverse.fun/directory.html#entry-298) | EN · 合并或镜像
+- [GitHub Contributors Insights & Graph](https://platforms.psyverse.fun/directory.html#entry-297) | EN · 合并或镜像
+- [GitHub Announcements Category Forum](https://platforms.psyverse.fun/directory.html#entry-296) | EN · 合并或镜像
+- [GitHub Discussions Main Community Portal](https://platforms.psyverse.fun/directory.html#entry-295) | EN · 合并或镜像
+- [GitHub Security Policy Spec](https://platforms.psyverse.fun/directory.html#entry-294) | EN · 合并或镜像
+- [GitHub Security Advisory & Policy Hub](https://platforms.psyverse.fun/directory.html#entry-293) | EN · 合并或镜像
+- [GitHub Commit Activity Graph Matrix](https://platforms.psyverse.fun/directory.html#entry-292) | EN · 合并或镜像
+- [GitHub Repository Pulse Timeline](https://platforms.psyverse.fun/directory.html#entry-291) | EN · 合并或镜像
+- [GitHub Latest Release Permanent Landing](https://platforms.psyverse.fun/directory.html#entry-290) | EN · 合并或镜像
+- [GitHub Releases Global Directory](https://platforms.psyverse.fun/directory.html#entry-289) | EN · 合并或镜像
+- [Cloudflare jsDelivr Edge Accelerator](https://platforms.psyverse.fun/directory.html#entry-288) | EN · 合并或镜像
+- [GCore jsDelivr Edge Accelerator](https://platforms.psyverse.fun/directory.html#entry-287) | EN · 合并或镜像
+- [Fastly jsDelivr Edge Accelerator](https://platforms.psyverse.fun/directory.html#entry-286) | EN · 合并或镜像
+- [GitHub Tag Commits History View](https://platforms.psyverse.fun/directory.html#entry-283) | EN · 合并或镜像
+- [GitHub Branch Comparison & Diff View](https://platforms.psyverse.fun/directory.html#entry-282) | EN · 合并或镜像
+- [GitHub Branches Activity Tracker View](https://platforms.psyverse.fun/directory.html#entry-281) | EN · 合并或镜像
+- [GitHub Tags Release Registry View](https://platforms.psyverse.fun/directory.html#entry-280) | EN · 合并或镜像
+- [GitHub Main Tree Snapshot](https://platforms.psyverse.fun/directory.html#entry-279) | EN · 合并或镜像
+- [jsDelivr Release Tag CDN Mirror](https://platforms.psyverse.fun/directory.html#entry-278) | EN · 合并或镜像
+- [Raw GitHub Release Tag Spec](https://platforms.psyverse.fun/directory.html#entry-277) | EN · 合并或镜像
+- [Raw GitHub Gist Plaintext](https://platforms.psyverse.fun/directory.html#entry-276) | EN · 合并或镜像
+- [GitHub Release Archive Zipball](https://platforms.psyverse.fun/directory.html#entry-263) | EN · 合并或镜像
+- [GitHub Release Archive Tarball](https://platforms.psyverse.fun/directory.html#entry-262) | EN · 合并或镜像
+- [GitHub PR Git Patch](https://platforms.psyverse.fun/directory.html#entry-261) | EN · 合并或镜像
+- [GitHub PR Git Diff](https://platforms.psyverse.fun/directory.html#entry-260) | EN · 合并或镜像
+- [GitHub PR Files Changed](https://platforms.psyverse.fun/directory.html#entry-259) | EN · 合并或镜像
+- [GitHub PR Commits View](https://platforms.psyverse.fun/directory.html#entry-258) | EN · 合并或镜像
+- [jsDelivr Main Branch CDN](https://platforms.psyverse.fun/directory.html#entry-239) | EN · 合并或镜像
+- [Raw GitHub Main Branch File](https://platforms.psyverse.fun/directory.html#entry-238) | EN · 合并或镜像
+- [GitHub Commits Atom Feed](https://platforms.psyverse.fun/directory.html#entry-237) | EN · 合并或镜像
+- [GitHub Releases Atom Feed](https://platforms.psyverse.fun/directory.html#entry-236) | EN · 合并或镜像
+- [GitHub Commit Diff](https://platforms.psyverse.fun/directory.html#entry-235) | EN · 合并或镜像
+- [GitHub Gist Comment](https://platforms.psyverse.fun/directory.html#entry-234) | EN · 合并或镜像
+- [GitHub Discussion Comment](https://platforms.psyverse.fun/directory.html#entry-233) | EN · 合并或镜像
+- [jsDelivr Commit CDN](https://platforms.psyverse.fun/directory.html#entry-228) | EN · 合并或镜像
+- [Raw GitHub Commit Snapshot](https://platforms.psyverse.fun/directory.html#entry-227) | EN · 合并或镜像
+- [GitHub Commit Tree Snapshot](https://platforms.psyverse.fun/directory.html#entry-226) | EN · 合并或镜像
+- [GitHub Commit Git Patch](https://platforms.psyverse.fun/directory.html#entry-225) | EN · 合并或镜像
+- [GitHub Commit Web View](https://platforms.psyverse.fun/directory.html#entry-224) | EN · 合并或镜像
+- [GitHub Gist Revisions History](https://platforms.psyverse.fun/directory.html#entry-223) | EN · 合并或镜像
+- [GitHub Release Zipball CDN](https://platforms.psyverse.fun/directory.html#entry-222) | EN · 合并或镜像
+- [GitHub Issue Comment](https://platforms.psyverse.fun/directory.html#entry-221) | EN · 合并或镜像
 
 ## 开发工具与通讯
-- Armbian Paste (paste.armbian.com) | EN · 工具未核实正文
-- Uguu.se File & Code Drop | EN · 工具未核实正文
+
+共 2 条，实发已核验 0 条
+
+- [Armbian Paste (paste.armbian.com)](https://platforms.psyverse.fun/directory.html#entry-245) | EN · 工具未核实正文
+- [Uguu.se File & Code Drop](https://platforms.psyverse.fun/directory.html#entry-244) | EN · 工具未核实正文
 
 ## 开源协同
-- jsDelivr Branch CDN | EN · 合并或镜像
-- Raw GitHub Branch File | EN · 合并或镜像
-- GitHub PR Review Comment | SW · 合并或镜像
-- GitHub Pull Request #18 | HE · 合并或镜像
-- GitHub Discussions #17 | IT · 合并或镜像
-- GitHub Issue #16 | PL · 合并或镜像
-- GitHub Release Asset CDN (Tarball) | HI · 合并或镜像
-- GitHub Commits Web | BN · 合并或镜像
-- GitHub Tags Tree (v1.7.0) | TR · 合并或镜像
-- GitHub Release v1.7.0 | VI · 合并或镜像
+
+共 10 条，实发已核验 0 条
+
+- [jsDelivr Branch CDN](https://platforms.psyverse.fun/directory.html#entry-214) | EN · 合并或镜像
+- [Raw GitHub Branch File](https://platforms.psyverse.fun/directory.html#entry-213) | EN · 合并或镜像
+- [GitHub PR Review Comment](https://platforms.psyverse.fun/directory.html#entry-211) | SW · 合并或镜像
+- [GitHub Pull Request #18](https://platforms.psyverse.fun/directory.html#entry-210) | HE · 合并或镜像
+- [GitHub Discussions #17](https://platforms.psyverse.fun/directory.html#entry-209) | IT · 合并或镜像
+- [GitHub Issue #16](https://platforms.psyverse.fun/directory.html#entry-208) | PL · 合并或镜像
+- [GitHub Release Asset CDN (Tarball)](https://platforms.psyverse.fun/directory.html#entry-207) | HI · 合并或镜像
+- [GitHub Commits Web](https://platforms.psyverse.fun/directory.html#entry-206) | BN · 合并或镜像
+- [GitHub Tags Tree (v1.7.0)](https://platforms.psyverse.fun/directory.html#entry-205) | TR · 合并或镜像
+- [GitHub Release v1.7.0](https://platforms.psyverse.fun/directory.html#entry-204) | VI · 合并或镜像
 
 ## 开源协同与自治网络
-- pad.okfn.de (OKFN 德国开放知识 Etherpad) | DE · 工具未核实正文
+
+共 1 条，实发已核验 0 条
+
+- [pad.okfn.de (OKFN 德国开放知识 Etherpad)](https://platforms.psyverse.fun/directory.html#entry-191) | DE · 工具未核实正文
