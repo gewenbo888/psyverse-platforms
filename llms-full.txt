@@ -1,8 +1,10 @@
 # Psyverse Platforms
 
-> 目录共 1,145 条。实发已核验 116 条，历史文章可读 3 条，辅助工具回读 293 条，工具未核实正文 100 条，合并或镜像 201 条，待复核 40 条，旧回执超期 98 条，储备资源 294 条。仅有新发布回执且匿名回读正文匹配的平台计入 1,000 个平台目标。 储备资源中含 39 个作者入口候选，尚未通过实发验证。
+> 目录共 1,148 条。实发已核验 119 条，历史文章可读 3 条，辅助工具回读 293 条，工具未核实正文 100 条，合并或镜像 201 条，待复核 40 条，旧回执超期 98 条，储备资源 294 条。仅有新发布回执且匿名回读正文匹配的平台计入 1,000 个平台目标。 储备资源中含 39 个作者入口候选，尚未通过实发验证。
 
 ## 欧洲协作节点
+- HedgeDoc · md.cccgoe.de（CCC Göttingen） | DE · 实发已核验
+- CodiMD · pad.p2p.legal | EN · 实发已核验
 - HedgeDoc · md.chaosdorf.de（混沌村黑客空间） | DE · 实发已核验
 - Etherpad · etherpad.virginie-mournetas.ovh | FR · 实发已核验
 - Etherpad · punk.hostim.name | EN · 实发已核验
@@ -50,6 +52,105 @@
 - Etherpad · etherpad.jr286.net | EN · 实发已核验
 - Etherpad · etherpad.europa-uni.de | DE · 实发已核验
 - Etherpad · bstest-rmq.biz-suite.de | DE · 实发已核验
+
+## 独立博客与出版
+- readm3 (readm3.com) | EN · 实发已核验
+- VoidPaste (voidpaste.com) | EN · 实发已核验
+- Auteng Docs (auteng.ai) | EN · 实发已核验
+- Publish With Chat (publishwith.chat) | EN · 实发已核验
+- Create Web Page (create-web-page.com) | EN · 实发已核验
+- InstaHost (instahost.dev) | EN · 实发已核验
+- mdrop (mdrop.md) | EN · 实发已核验
+- Iko Run (iko.run) | EN · 实发已核验
+- ZenBin (zenbin.org) | EN · 实发已核验
+- Botbin (botbin.io) | EN · 实发已核验
+- Artifacto (artifacto.igorkasyanchuk.com) | EN · 实发已核验
+- mdsnd (mdsnd.freeq.at) | EN · 实发已核验
+- Derive (derive.to) | EN · 实发已核验
+- ShareNotes (sharenotes.dev) | EN · 实发已核验
+- pushpage (pushpage.link) | EN · 实发已核验
+- Host An App (hostan.app) | EN · 实发已核验
+- Plopino (plopino.com) | EN · 实发已核验
+- Stacktree (stacktr.ee) | EN · 实发已核验
+- Publee (publee.app) | JA · 实发已核验
+- Draftmark (draftmark.app) | EN · 实发已核验
+- htmldrop (htmldrop.link) | EN · 实发已核验
+- bul.sh | EN · 实发已核验
+- agent-paste (agent-paste.sh) | EN · 实发已核验
+- ShipStatic (shipstatic.com) | EN · 实发已核验
+- tmpmd.link | EN · 实发已核验
+- Flexweg (flexweg.com) | EN · 实发已核验
+- Swolvy (swolvy.com) | EN · 实发已核验
+- agentpub (agentpub.io) | EN · 实发已核验
+- MarkShare (mdshare.cc) | EN · 实发已核验
+- temp.md | EN · 实发已核验
+- md.page | EN · 实发已核验
+- mdshare | EN · 实发已核验
+- Docs MD | EN · 实发已核验
+- HTML Hoster | EN · 实发已核验
+- PreviewShip | EN · 实发已核验
+- here.now | EN · 实发已核验
+- html.page | EN · 实发已核验
+- Server4Agent | EN · 实发已核验
+- Display (display.dev) | EN · 实发已核验
+- ship.page | EN · 实发已核验
+- htmlshare.net | EN · 实发已核验
+- docbin.app | EN · 实发已核验
+- pastehtml.dev | EN · 实发已核验
+- mdview.io | EN · 实发已核验
+- BrewPage | EN · 实发已核验
+- yeet.md | EN · 实发已核验
+- Leafmill | EN · 实发已核验
+- easl | EN · 实发已核验
+- ShipPage | EN · 实发已核验
+- Verbose.blog | EN · 实发已核验
+- Markdrop | EN · 实发已核验
+- Output.pub | EN · 实发已核验
+- Markdown.page | EN · 实发已核验
+- Royal Road | EN · 待复核
+- shrib.com | EN · 待复核
+- notepin.co | EN · 历史文章可读
+- static.md (Static.md Markdown Host) | EN · 实发已核验
+- markdown.bz (markdown共有ツール) | JA · 实发已核验
+- txt.fyi (txt.fyi Minimalist Publisher) | EN · 实发已核验
+- Joomag Digital Media | EN · 储备资源
+- FlipHTML5 | EN · 储备资源
+- AnyFlip | EN · 储备资源
+- PubHTML5 | EN · 储备资源
+- Yumpu Digital Documents | EN · 储备资源
+- Calaméo Publishing | EN · 储备资源
+- Issuu Digital Publishing | EN · 储备资源
+- Flipsnack | EN · 储备资源
+- Payhip Creator Platform | EN · 储备资源
+- Blurb Self-Publishing | EN · 储备资源
+- Lulu Publishing | EN · 储备资源
+- Draft2Digital | EN · 储备资源
+- Smashwords | EN · 储备资源
+- Barnes & Noble Press | EN · 储备资源
+- Kobo Writing Life | EN · 储备资源
+- Buy Me a Coffee | EN · 储备资源 · 作者入口候选
+- Ko-fi Creator Community | EN · 储备资源 · 作者入口候选
+- Gumroad Creator Hub | EN · 储备资源
+- Leanpub Agile Publishing | EN · 储备资源
+- Seeking Alpha Quant | EN · 储备资源
+- Notion Sites / Super.so | EN · 储备资源 · 作者入口候选
+- Bandcamp | EN · 储备资源
+- SoundCloud | EN · 储备资源
+- Castbox | EN · 储备资源
+- Podbean | EN · 储备资源
+- Buttondown Pro | EN · 合并或镜像
+- Ghost | EN · 储备资源 · 作者入口候选
+- WordPress.com | EN · 实发已核验
+- Blogger | EN · 实发已核验
+- note.com | EN · 待复核
+- Medium | EN · 待复核
+- mataroa.blog | EN · 实发已核验
+- rant.li | EN · 待复核
+- Paper.wf | EN · 待复核
+- Buttondown | EN · 待复核
+- Matters | EN · 待复核
+- Tumblr | EN · 待复核
+- Write.as | EN · 历史文章可读
 
 ## 加密临时存储
 - PrivateBin · privatebin.cyberius.es | FR · 工具未核实正文
@@ -294,104 +395,6 @@
 - pad.systemli.org | EN · 工具未核实正文
 - etherpad.wikimedia.org | EN · 工具未核实正文
 - pad.riseup.net | EN · 工具未核实正文
-
-## 独立博客与出版
-- VoidPaste (voidpaste.com) | EN · 实发已核验
-- Auteng Docs (auteng.ai) | EN · 实发已核验
-- Publish With Chat (publishwith.chat) | EN · 实发已核验
-- Create Web Page (create-web-page.com) | EN · 实发已核验
-- InstaHost (instahost.dev) | EN · 实发已核验
-- mdrop (mdrop.md) | EN · 实发已核验
-- Iko Run (iko.run) | EN · 实发已核验
-- ZenBin (zenbin.org) | EN · 实发已核验
-- Botbin (botbin.io) | EN · 实发已核验
-- Artifacto (artifacto.igorkasyanchuk.com) | EN · 实发已核验
-- mdsnd (mdsnd.freeq.at) | EN · 实发已核验
-- Derive (derive.to) | EN · 实发已核验
-- ShareNotes (sharenotes.dev) | EN · 实发已核验
-- pushpage (pushpage.link) | EN · 实发已核验
-- Host An App (hostan.app) | EN · 实发已核验
-- Plopino (plopino.com) | EN · 实发已核验
-- Stacktree (stacktr.ee) | EN · 实发已核验
-- Publee (publee.app) | JA · 实发已核验
-- Draftmark (draftmark.app) | EN · 实发已核验
-- htmldrop (htmldrop.link) | EN · 实发已核验
-- bul.sh | EN · 实发已核验
-- agent-paste (agent-paste.sh) | EN · 实发已核验
-- ShipStatic (shipstatic.com) | EN · 实发已核验
-- tmpmd.link | EN · 实发已核验
-- Flexweg (flexweg.com) | EN · 实发已核验
-- Swolvy (swolvy.com) | EN · 实发已核验
-- agentpub (agentpub.io) | EN · 实发已核验
-- MarkShare (mdshare.cc) | EN · 实发已核验
-- temp.md | EN · 实发已核验
-- md.page | EN · 实发已核验
-- mdshare | EN · 实发已核验
-- Docs MD | EN · 实发已核验
-- HTML Hoster | EN · 实发已核验
-- PreviewShip | EN · 实发已核验
-- here.now | EN · 实发已核验
-- html.page | EN · 实发已核验
-- Server4Agent | EN · 实发已核验
-- Display (display.dev) | EN · 实发已核验
-- ship.page | EN · 实发已核验
-- htmlshare.net | EN · 实发已核验
-- docbin.app | EN · 实发已核验
-- pastehtml.dev | EN · 实发已核验
-- mdview.io | EN · 实发已核验
-- BrewPage | EN · 实发已核验
-- yeet.md | EN · 实发已核验
-- Leafmill | EN · 实发已核验
-- easl | EN · 实发已核验
-- ShipPage | EN · 实发已核验
-- Verbose.blog | EN · 实发已核验
-- Markdrop | EN · 实发已核验
-- Output.pub | EN · 实发已核验
-- Markdown.page | EN · 实发已核验
-- Royal Road | EN · 待复核
-- shrib.com | EN · 待复核
-- notepin.co | EN · 历史文章可读
-- static.md (Static.md Markdown Host) | EN · 实发已核验
-- markdown.bz (markdown共有ツール) | JA · 实发已核验
-- txt.fyi (txt.fyi Minimalist Publisher) | EN · 实发已核验
-- Joomag Digital Media | EN · 储备资源
-- FlipHTML5 | EN · 储备资源
-- AnyFlip | EN · 储备资源
-- PubHTML5 | EN · 储备资源
-- Yumpu Digital Documents | EN · 储备资源
-- Calaméo Publishing | EN · 储备资源
-- Issuu Digital Publishing | EN · 储备资源
-- Flipsnack | EN · 储备资源
-- Payhip Creator Platform | EN · 储备资源
-- Blurb Self-Publishing | EN · 储备资源
-- Lulu Publishing | EN · 储备资源
-- Draft2Digital | EN · 储备资源
-- Smashwords | EN · 储备资源
-- Barnes & Noble Press | EN · 储备资源
-- Kobo Writing Life | EN · 储备资源
-- Buy Me a Coffee | EN · 储备资源 · 作者入口候选
-- Ko-fi Creator Community | EN · 储备资源 · 作者入口候选
-- Gumroad Creator Hub | EN · 储备资源
-- Leanpub Agile Publishing | EN · 储备资源
-- Seeking Alpha Quant | EN · 储备资源
-- Notion Sites / Super.so | EN · 储备资源 · 作者入口候选
-- Bandcamp | EN · 储备资源
-- SoundCloud | EN · 储备资源
-- Castbox | EN · 储备资源
-- Podbean | EN · 储备资源
-- Buttondown Pro | EN · 合并或镜像
-- Ghost | EN · 储备资源 · 作者入口候选
-- WordPress.com | EN · 实发已核验
-- Blogger | EN · 实发已核验
-- note.com | EN · 待复核
-- Medium | EN · 待复核
-- mataroa.blog | EN · 实发已核验
-- rant.li | EN · 待复核
-- Paper.wf | EN · 待复核
-- Buttondown | EN · 待复核
-- Matters | EN · 待复核
-- Tumblr | EN · 待复核
-- Write.as | EN · 历史文章可读
 
 ## 极客代码与分发
 - TextDB | ZH · 辅助工具回读
