@@ -1,10 +1,10 @@
 # Psyverse Platforms
 
-> 全球内容分发平台与创作者社区目录。截至 2026-12-22 21:45，目录共 1,157 条，分为 28 类。其中 128 条有新发布回执，且未登录时读到的正文与发布内容一致。
+> 全球内容分发平台与创作者社区目录。截至 2026-12-22 21:45，目录共 1,157 条，分为 28 类。其中 129 条有新发布回执，且未登录时读到的正文与发布内容一致。
 
 按发布渠道计数。不同站点托管的协作工具可分别核验，同一入口的镜像不重复计数。实发是累计记录，投稿权限和链接有效期可能变化。
 
-实发已核验 128 条，历史文章可读 3 条，辅助工具回读 293 条，工具未核实正文 100 条，合并或镜像 201 条，待复核 40 条，旧回执超期 98 条，储备资源 294 条。储备中含 39 个作者入口候选，尚未通过实发验证。
+实发已核验 129 条，历史文章可读 3 条，辅助工具回读 293 条，工具未核实正文 100 条，合并或镜像 201 条，待复核 40 条，旧回执超期 98 条，储备资源 293 条。储备中含 39 个作者入口候选，尚未通过实发验证。
 
 ## 查询与核验
 - [核验标准与历史回执](https://platforms.psyverse.fun/verification.html)
@@ -797,12 +797,12 @@
 
 ## 插画与漫画
 
-共 7 条，实发已核验 0 条
+共 7 条，实发已核验 1 条
 
 - [WebComics](https://platforms.psyverse.fun/directory.html#entry-954) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 查找英语连载漫画，比较不同地区作品的译名和封面设计。
 - [WEBTOON](https://platforms.psyverse.fun/directory.html#entry-953) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 通过 CANVAS 了解原创条漫发布流程和移动端分镜。
 - [GlobalComix](https://platforms.psyverse.fun/directory.html#entry-952) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 浏览独立漫画、图像小说和系列作品，了解数字出版方式。
-- [ComicFury](https://platforms.psyverse.fun/directory.html#entry-951) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 为原创网络漫画建立独立阅读页，按章节整理作品。
+- [Comic Fury（网页漫画托管）](https://platforms.psyverse.fun/directory.html#entry-951) | EN · 实发已核验 2026-12-22 新站建成，匿名回读正文匹配本轮标记，描述与分类公开可读。
 - [Tapas](https://platforms.psyverse.fun/directory.html#entry-950) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 浏览英语漫画与网络小说，比较不同题材的开篇和分集节奏。
 - [Blender Artists](https://platforms.psyverse.fun/directory.html#entry-949) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 展示 Blender 渲染作品，讨论角色建模、灯光和动画制作。
 - [pixiv](https://platforms.psyverse.fun/directory.html#entry-948) | JA · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 按日文标签查找插画、漫画和小说，了解角色题材的读者偏好。
