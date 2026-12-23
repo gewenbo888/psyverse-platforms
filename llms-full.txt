@@ -1,14 +1,256 @@
 # Psyverse Platforms
 
-> 全球内容分发平台与创作者社区目录。截至 2026-12-23 12:09，目录共 1,192 条，分为 28 类。其中 159 条有新发布回执，且未登录时读到的正文与发布内容一致。
+> 全球内容分发平台与创作者社区目录。截至 2026-12-23 12:09，目录共 1,196 条，分为 28 类。其中 163 条有新发布回执，且未登录时读到的正文与发布内容一致。
 
 按发布渠道计数。不同站点托管的协作工具可分别核验，同一入口的镜像不重复计数。实发是累计记录，投稿权限和链接有效期可能变化。
 
-实发已核验 159 条，历史文章可读 2 条，辅助工具回读 293 条，工具未核实正文 101 条，合并或镜像 201 条，待复核 46 条，旧回执超期 98 条，储备资源 292 条。储备中含 39 个作者入口候选，尚未通过实发验证。
+实发已核验 163 条，历史文章可读 2 条，辅助工具回读 293 条，工具未核实正文 101 条，合并或镜像 201 条，待复核 46 条，旧回执超期 98 条，储备资源 292 条。储备中含 39 个作者入口候选，尚未通过实发验证。
 
 ## 查询与核验
 - [核验标准与历史回执](https://platforms.psyverse.fun/verification.html)
 - [平台搜索与筛选](https://platforms.psyverse.fun/)
+
+## 极客代码与分发
+
+共 237 条，实发已核验 6 条
+
+- [AlmaLinux 官方 pinnwand](https://platforms.psyverse.fun/directory.html#entry-1196) | EN · 实发已核验
+- [Rocky Linux 官方 pinnwand](https://platforms.psyverse.fun/directory.html#entry-1195) | EN · 实发已核验
+- [Python Discord 官方 pinnwand](https://platforms.psyverse.fun/directory.html#entry-1194) | EN · 实发已核验
+- [bpa.st（pinnwand 引擎）](https://platforms.psyverse.fun/directory.html#entry-1193) | EN · 实发已核验
+- [TextDB](https://platforms.psyverse.fun/directory.html#entry-1035) | ZH · 辅助工具回读
+- [JSFiddle](https://platforms.psyverse.fun/directory.html#entry-1034) | ZH · 辅助工具回读
+- [openSUSE Paste](https://platforms.psyverse.fun/directory.html#entry-1033) | EN · 辅助工具回读
+- [FTB Paste](https://platforms.psyverse.fun/directory.html#entry-1032) | EN · 辅助工具回读
+- [Pastebin.fi](https://platforms.psyverse.fun/directory.html#entry-1031) | EN · 辅助工具回读
+- [pastefy.app](https://platforms.psyverse.fun/directory.html#entry-939) | EN · 工具未核实正文
+- [zerobin.no](https://platforms.psyverse.fun/directory.html#entry-937) | EN · 工具未核实正文
+- [tasty.rocks](https://platforms.psyverse.fun/directory.html#entry-936) | EN · 辅助工具回读
+- [paste.rbn.gr](https://platforms.psyverse.fun/directory.html#entry-935) | EN · 辅助工具回读
+- [p.kapsi.fi](https://platforms.psyverse.fun/directory.html#entry-934) | EN · 辅助工具回读
+- [bin.nixnet.services](https://platforms.psyverse.fun/directory.html#entry-933) | EN · 辅助工具回读
+- [bin.mezzo.moe](https://platforms.psyverse.fun/directory.html#entry-932) | EN · 辅助工具回读
+- [bin.hbubli.cc](https://platforms.psyverse.fun/directory.html#entry-931) | EN · 辅助工具回读
+- [bin.bloat.cat](https://platforms.psyverse.fun/directory.html#entry-930) | EN · 辅助工具回读
+- [secrets.bytekrieger.de](https://platforms.psyverse.fun/directory.html#entry-929) | DE · 辅助工具回读
+- [bin.0xfc.de](https://platforms.psyverse.fun/directory.html#entry-928) | DE · 辅助工具回读
+- [bin.wantguns.dev](https://platforms.psyverse.fun/directory.html#entry-877) | EN · 辅助工具回读
+- [privatenotes.canwork.cloud (canWork Cloud PrivateNotes)](https://platforms.psyverse.fun/directory.html#entry-874) | EN · 辅助工具回读
+- [pastie.dev (Pastie.dev)](https://platforms.psyverse.fun/directory.html#entry-868) | EN · 工具未核实正文
+- [pastebin.ai (Pastebin.ai)](https://platforms.psyverse.fun/directory.html#entry-856) | EN · 辅助工具回读
+- [ipasteit.bond (IPasteIt)](https://platforms.psyverse.fun/directory.html#entry-854) | EN · 工具未核实正文
+- [paste.squadroom.app (SquadRoom Paste)](https://platforms.psyverse.fun/directory.html#entry-853) | EN · 辅助工具回读
+- [markdownpastebin.com (MarkdownPastebin)](https://platforms.psyverse.fun/directory.html#entry-850) | EN · 工具未核实正文
+- [logshare.in (LogShare)](https://platforms.psyverse.fun/directory.html#entry-844) | EN · 辅助工具回读
+- [www.primenotepad.com/share-text (PrimeNotepad)](https://platforms.psyverse.fun/directory.html#entry-841) | EN · 辅助工具回读
+- [basedbin.fly.dev (BasedBin)](https://platforms.psyverse.fun/directory.html#entry-836) | EN · 辅助工具回读
+- [txtbin.org (TxtBin PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-835) | EN · 辅助工具回读
+- [www.geany.org/p/ (Geany Pastebin)](https://platforms.psyverse.fun/directory.html#entry-833) | EN · 工具未核实正文
+- [paste.swordarmor.fr (Paste it §)](https://platforms.psyverse.fun/directory.html#entry-832) | FR · 辅助工具回读
+- [pastecn.com (pastecn)](https://platforms.psyverse.fun/directory.html#entry-831) | EN · 辅助工具回读
+- [dochost.io (dochost)](https://platforms.psyverse.fun/directory.html#entry-830) | EN · 实发已核验
+- [haste.prod.getfire.bot (Fire Hastebin)](https://platforms.psyverse.fun/directory.html#entry-829) | EN · 工具未核实正文
+- [tutpaste.com (TutPaste)](https://platforms.psyverse.fun/directory.html#entry-828) | EN · 辅助工具回读
+- [pasteithere.com (Paste It Here)](https://platforms.psyverse.fun/directory.html#entry-827) | EN · 辅助工具回读
+- [n0paste.eu (n0paste.eu Paste)](https://platforms.psyverse.fun/directory.html#entry-826) | EN · 辅助工具回读
+- [commie.io (Commie Paste)](https://platforms.psyverse.fun/directory.html#entry-822) | EN · 工具未核实正文
+- [pastecode.ru (Pastecode Russia)](https://platforms.psyverse.fun/directory.html#entry-821) | RU · 辅助工具回读
+- [xi.pe (xi.pe Plain-Text Paste API)](https://platforms.psyverse.fun/directory.html#entry-820) | EN · 辅助工具回读
+- [paste.bea.sh (Bea Paste)](https://platforms.psyverse.fun/directory.html#entry-818) | EN · 辅助工具回读
+- [zerobin-legacy.dssr.ch (dSSR ZeroBin 0.20)](https://platforms.psyverse.fun/directory.html#entry-805) | DE · 工具未核实正文
+- [bin.jarkon.fi (Jarkon Bin)](https://platforms.psyverse.fun/directory.html#entry-804) | EN · 辅助工具回读
+- [hastebin.dev (Hastebin.dev Public Node)](https://platforms.psyverse.fun/directory.html#entry-799) | EN · 工具未核实正文
+- [pastes.fmhy.net (Snowbin Pastebin)](https://platforms.psyverse.fun/directory.html#entry-796) | EN · 辅助工具回读
+- [beanpaste.fun (BeanPaste)](https://platforms.psyverse.fun/directory.html#entry-795) | EN · 辅助工具回读
+- [235523.xyz (MicroBin Public Node)](https://platforms.psyverse.fun/directory.html#entry-794) | EN · 辅助工具回读
+- [bin.bloerg.net (Bloerg Wastebin)](https://platforms.psyverse.fun/directory.html#entry-793) | EN · 工具未核实正文
+- [paste.nobaraproject.org (Nobara Project PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-786) | EN · 辅助工具回读
+- [paste.milkywan.fr (MilkyWan PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-785) | FR · 辅助工具回读
+- [paste.parinux.org (Parinux PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-784) | FR · 辅助工具回读
+- [bin.garudalinux.org (Garuda Linux PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-772) | EN · 旧回执超期
+- [yhjf.gumin.cc.cd/ (YHjf PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-766) | EN · 旧回执超期
+- [xkwy2018.com/PrivateBin/ (xkwy2018 PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-765) | EN · 旧回执超期
+- [ktbky.kaaass.net/paste/ (KAAASS PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-764) | EN · 旧回执超期
+- [hoyfamily.tech/private/ (HoyFamily PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-763) | EN · 旧回执超期
+- [photistic.org/paste/ (Photistic PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-762) | EN · 旧回执超期
+- [www.encrypt0r.net/privatebin/ (Encrypt0r PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-761) | EN · 旧回执超期
+- [zerobin.oliverbuda.de (Oliver Buda PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-760) | DE · 旧回执超期
+- [pvnotes.sms-electro.no (SMS Electro PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-759) | EN · 旧回执超期
+- [secure.popien-webdesign.de (Popien Webdesign PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-758) | DE · 旧回执超期
+- [gilles.wittezaele.fr/paste/ (Gilles Wittezaele PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-757) | FR · 旧回执超期
+- [pw.bwv-net.de (BWV-Net PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-756) | DE · 旧回执超期
+- [privatebin.diyarciftci.xyz (DiyarCiftci PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-755) | EN · 旧回执超期
+- [securebin.fastm.de (FastM PrivateData PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-753) | DE · 旧回执超期
+- [privatebin-ext.dnx.lu (DNX Luxembourg PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-752) | EN · 旧回执超期
+- [private.cyclelab.eu (CycleLab EU PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-750) | EN · 旧回执超期
+- [logs.notifiarr.com (Notifiarr PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-746) | EN · 旧回执超期
+- [copypaste.aiagency.now (AI Agency PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-742) | EN · 旧回执超期
+- [private.nowhere.com.au (Nowhere.com.au PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-741) | EN · 旧回执超期
+- [bin.readthedocs.fr (ReadTheDocs Bin)](https://platforms.psyverse.fun/directory.html#entry-739) | FR · 工具未核实正文
+- [paste.unit193.net (Unit193 ZeroBin)](https://platforms.psyverse.fun/directory.html#entry-733) | EN · 工具未核实正文
+- [privatepastebin.com (Private Paste Bin PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-731) | EN · 旧回执超期
+- [paste.momobako.com (Nanahira's Pastebin PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-730) | EN · 旧回执超期
+- [pastebin.24unix.net (24unix.net PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-728) | EN · 旧回执超期
+- [ponypaste.de (PonyPaste PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-727) | DE · 旧回执超期
+- [privatebin.mbiz.io (Monsieur Biz PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-724) | FR · 旧回执超期
+- [8n1.org (Nu::Simple Pastebin)](https://platforms.psyverse.fun/directory.html#entry-721) | EN · 辅助工具回读
+- [paste.grammicals.com (Grammicals PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-720) | EN · 旧回执超期
+- [ots.pfcloud.io (Pfcloud PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-719) | EN · 旧回执超期
+- [bin.lysator.liu.se (Lysator Wastebin)](https://platforms.psyverse.fun/directory.html#entry-718) | EN · 辅助工具回读
+- [bin.chimuc.com (ChiMuc PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-717) | VI · 旧回执超期
+- [paste.tech-port.de (Tech-Port Paste PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-716) | DE · 旧回执超期
+- [bin.vdx.sh (VDX Bin PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-713) | EN · 旧回执超期
+- [pb.fly.dev (Fly.dev PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-712) | EN · 旧回执超期
+- [lukisko.eu/privbin/ (MyBin PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-711) | EN · 旧回执超期
+- [secure.superior.nl/paste/ (Superior B.V. PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-710) | NL · 旧回执超期
+- [bin.habedieeh.re (EhrenBin PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-708) | DE · 旧回执超期
+- [paste.helkor.eu (Helkor.eu PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-705) | EN · 旧回执超期
+- [privatebin.zebandt.dev (Zebandt PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-704) | EN · 旧回执超期
+- [bin.jmayr.de (JMayr PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-703) | DE · 旧回执超期
+- [paste.i2pd.xyz (PurpleI2P PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-702) | EN · 旧回执超期
+- [privatebin.freinetz.ch (Freinetz CH PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-701) | DE · 旧回执超期
+- [paste.tecff.de (TecFF PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-698) | DE · 旧回执超期
+- [privatebin.unige.ch (UNIGE PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-697) | FR · 旧回执超期
+- [privatebin.is (PrivateBin.is)](https://platforms.psyverse.fun/directory.html#entry-696) | EN · 旧回执超期
+- [zbin.io (zbin.io PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-693) | EN · 旧回执超期
+- [notas.gatooscuro.xyz (Notas Gato Oscuro PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-692) | ES · 旧回执超期
+- [p.dousse.eu (DousseBin PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-691) | FR · 旧回执超期
+- [ots.ip-projects.de (IPP PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-690) | DE · 旧回执超期
+- [secrets.janjaapvandijk.nl (Janjaap van Dijk Secrets PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-689) | NL · 旧回执超期
+- [bin.2255.me (Roki's PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-688) | EN · 旧回执超期
+- [ots.kocsar.com (Kocsar PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-687) | EN · 旧回执超期
+- [paste.captain.webhop.org (Captain Webhop PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-686) | EN · 旧回执超期
+- [privatebin.kilya.net (Kilya PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-685) | EN · 旧回执超期
+- [pb.fbin.in (FBin PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-684) | EN · 旧回执超期
+- [hot.phat.wales (Hot Phat Wales PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-683) | EN · 旧回执超期
+- [vadian.cc (Vadian.cc PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-682) | EN · 旧回执超期
+- [paste.linxx.net (Linxx PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-681) | EN · 旧回执超期
+- [paste.apphoster.cc (AppHoster PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-680) | EN · 旧回执超期
+- [private.keokee.com (Keokee PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-679) | EN · 旧回执超期
+- [paste.encrypt.co.il (Encrypted Pastes PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-678) | EN · 旧回执超期
+- [pbin.app.nyara.cloud (Nyara.cloud PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-675) | EN · 旧回执超期
+- [bin.graveyard.sh (Graveyard.sh PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-672) | EN · 旧回执超期
+- [pastebin.kelsoncraft.net (Kelsoncraft PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-669) | EN · 旧回执超期
+- [bin.outv.im (Outv.im PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-668) | EN · 旧回执超期
+- [enjoys.rocks (RockBin PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-667) | EN · 旧回执超期
+- [privatebin.lol (PrivateBin.lol)](https://platforms.psyverse.fun/directory.html#entry-666) | EN · 旧回执超期
+- [paste.plus (Paste.plus PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-663) | EN · 旧回执超期
+- [pastie.io (Pastie.io)](https://platforms.psyverse.fun/directory.html#entry-658) | EN · 辅助工具回读
+- [paste.eccologic.net (Eccologic PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-657) | EN · 旧回执超期
+- [paste.fckswg.de (fckswgPaste PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-653) | DE · 旧回执超期
+- [paste.gstd.eu (gstd.eu PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-651) | EN · 旧回执超期
+- [paste.coalserver.de (Coalbin PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-650) | DE · 旧回执超期
+- [bin.6600.fyi (6600.fyi PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-648) | EN · 旧回执超期
+- [textbin.quick-space.de (Quick-Space TextBin)](https://platforms.psyverse.fun/directory.html#entry-647) | DE · 旧回执超期
+- [03c.de (03c.de PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-645) | DE · 工具未核实正文
+- [passwords.gestionalda.com (Alda Passwords PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-644) | ES · 旧回执超期
+- [defuse.ca (Defuse Security Encrypted Pastebin)](https://platforms.psyverse.fun/directory.html#entry-643) | EN · 辅助工具回读
+- [tools.beardic.cn/paste/ (Beardic PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-642) | ZH · 旧回执超期
+- [privatebin.seattlematrix.org (Seattle Matrix PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-641) | EN · 旧回执超期
+- [snip.dssr.ch (DSSR PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-640) | DE · 旧回执超期
+- [paste.nz (Paste.nz PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-639) | EN · 旧回执超期
+- [safepad.pagnozzi.info (SafePAD PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-638) | IT · 旧回执超期
+- [pastebin.hot-chilli.net (Hot-Chilli PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-636) | EN · 旧回执超期
+- [bin.senofo.de (Senofo PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-635) | DE · 旧回执超期
+- [paste.vonar.ch (Paste](https://platforms.psyverse.fun/directory.html#entry-634) | EN · 旧回执超期
+- [paste.elyday.net (Elyday MyPaste PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-633) | DE · 旧回执超期
+- [paste.webevolutions.ch (WebEvolutions PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-632) | FR · 旧回执超期
+- [paste.ethernia.net (Ethernia PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-631) | EN · 旧回执超期
+- [cpaste.org (CPaste PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-630) | EN · 旧回执超期
+- [notizen.freifunk-ba.de (Freifunk BA PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-627) | DE · 旧回执超期
+- [paste.omnios.org (OmniOS PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-626) | EN · 工具未核实正文
+- [0bin.xyz (Papyrus Paste)](https://platforms.psyverse.fun/directory.html#entry-625) | EN · 工具未核实正文
+- [anonpaste.org (AnonPaste PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-624) | EN · 旧回执超期
+- [nopaste.net (pcopy REST Clipboard)](https://platforms.psyverse.fun/directory.html#entry-622) | EN · 辅助工具回读
+- [privatebin.cc (PrivateBin.cc)](https://platforms.psyverse.fun/directory.html#entry-621) | EN · 旧回执超期
+- [geheimvandesmit.nl (SMIT PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-618) | NL · 旧回执超期
+- [privatebin.devol.it (Devol PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-617) | IT · 旧回执超期
+- [paste.myconan.net (MyConan Zeropaste)](https://platforms.psyverse.fun/directory.html#entry-616) | EN · 辅助工具回读
+- [pb.jaska.cc (Jaska PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-615) | EN · 旧回执超期
+- [privatebin.vaclavek.cloud (Vaclavek PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-614) | EN · 旧回执超期
+- [otp.media-kontor.com (Media-Kontor PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-613) | DE · 旧回执超期
+- [privatebin.app (Binero PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-612) | EN · 旧回执超期
+- [paste.mayhem.academy (Mayhem PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-611) | FR · 旧回执超期
+- [paste.lugons.org (LUGONS PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-610) | EN · 旧回执超期
+- [0bin.ch (Swiss 0bin PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-609) | DE · 旧回执超期
+- [paste.opendev.org (OpenDev LodgeIt)](https://platforms.psyverse.fun/directory.html#entry-607) | EN · 辅助工具回读
+- [paste.dvotx.org (dvotx PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-606) | EN · 旧回执超期
+- [privatebin.ch (Swiss PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-603) | EN · 旧回执超期
+- [bin.idrix.fr (IDRIX PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-600) | FR · 旧回执超期
+- [paste.tr (Turkish Pastebin)](https://platforms.psyverse.fun/directory.html#entry-593) | TR · 辅助工具回读
+- [paste.coagul.org (COAGUL Goploader)](https://platforms.psyverse.fun/directory.html#entry-583) | FR · 工具未核实正文
+- [paste.fhrnet.eu (FHRNet Paste)](https://platforms.psyverse.fun/directory.html#entry-580) | EN · 辅助工具回读
+- [paste.org.cn (代码便利贴)](https://platforms.psyverse.fun/directory.html#entry-579) | ZH · 工具未核实正文
+- [paste.cat (Paste.cat)](https://platforms.psyverse.fun/directory.html#entry-577) | EN · 辅助工具回读
+- [mocki.io (Public Mock API)](https://platforms.psyverse.fun/directory.html#entry-576) | EN · 辅助工具回读
+- [paste.in.ua (piu Pastebin)](https://platforms.psyverse.fun/directory.html#entry-572) | EN · 辅助工具回读
+- [haste.rys.pw (Rys Hastebin)](https://platforms.psyverse.fun/directory.html#entry-571) | EN · 工具未核实正文
+- [paste.labymod.net (LabyMod Paste)](https://platforms.psyverse.fun/directory.html#entry-569) | EN · 工具未核实正文
+- [qu.ax](https://platforms.psyverse.fun/directory.html#entry-565) | EN · 辅助工具回读
+- [paste.fyi](https://platforms.psyverse.fun/directory.html#entry-562) | EN · 辅助工具回读
+- [paste.gentoozh.org (Gentoo-zh Paste)](https://platforms.psyverse.fun/directory.html#entry-561) | EN · 辅助工具回读
+- [wastebin.zip](https://platforms.psyverse.fun/directory.html#entry-558) | EN · 工具未核实正文
+- [freepastebin.com (FreePastebin)](https://platforms.psyverse.fun/directory.html#entry-557) | EN · 辅助工具回读
+- [nullpaste.org (NullPaste)](https://platforms.psyverse.fun/directory.html#entry-556) | EN · 工具未核实正文
+- [ptsv3.com (PTSV3)](https://platforms.psyverse.fun/directory.html#entry-555) | EN · 工具未核实正文
+- [tmpfiles.org (/tmp/files)](https://platforms.psyverse.fun/directory.html#entry-554) | EN · 工具未核实正文
+- [pastebin.cz (Pastebin.cz)](https://platforms.psyverse.fun/directory.html#entry-553) | EN · 辅助工具回读
+- [webhook.site](https://platforms.psyverse.fun/directory.html#entry-552) | EN · 工具未核实正文
+- [paste.pm](https://platforms.psyverse.fun/directory.html#entry-551) | EN · 辅助工具回读
+- [paste.jvnv.net (JVnV Pastebin)](https://platforms.psyverse.fun/directory.html#entry-544) | EN · 辅助工具回读
+- [copyandpaste.at](https://platforms.psyverse.fun/directory.html#entry-540) | EN · 工具未核实正文
+- [api.restful-api.dev](https://platforms.psyverse.fun/directory.html#entry-537) | EN · 辅助工具回读
+- [haste.potat.app](https://platforms.psyverse.fun/directory.html#entry-535) | EN · 工具未核实正文
+- [paste.trom.tf](https://platforms.psyverse.fun/directory.html#entry-533) | EN · 工具未核实正文
+- [p.ip.fi](https://platforms.psyverse.fun/directory.html#entry-529) | EN · 辅助工具回读
+- [paste.laravel.io](https://platforms.psyverse.fun/directory.html#entry-521) | EN · 辅助工具回读
+- [jsonkeeper.com](https://platforms.psyverse.fun/directory.html#entry-520) | EN · 辅助工具回读
+- [hastebin.de](https://platforms.psyverse.fun/directory.html#entry-518) | DE · 工具未核实正文
+- [snippet.host](https://platforms.psyverse.fun/directory.html#entry-517) | EN · 辅助工具回读
+- [p.iotek.org](https://platforms.psyverse.fun/directory.html#entry-515) | EN · 辅助工具回读
+- [haste.unbelievaboat.com](https://platforms.psyverse.fun/directory.html#entry-514) | EN · 工具未核实正文
+- [batbin.me](https://platforms.psyverse.fun/directory.html#entry-513) | EN · 辅助工具回读
+- [paste.enginehub.org](https://platforms.psyverse.fun/directory.html#entry-512) | EN · 辅助工具回读
+- [katb.in](https://platforms.psyverse.fun/directory.html#entry-511) | EN · 辅助工具回读
+- [paste.gentoo.zip](https://platforms.psyverse.fun/directory.html#entry-510) | EN · 辅助工具回读
+- [hst.sh](https://platforms.psyverse.fun/directory.html#entry-509) | EN · 工具未核实正文
+- [paste.osmc.tv](https://platforms.psyverse.fun/directory.html#entry-508) | EN · 辅助工具回读
+- [bin.birdflop.com](https://platforms.psyverse.fun/directory.html#entry-507) | EN · 工具未核实正文
+- [mclo.gs](https://platforms.psyverse.fun/directory.html#entry-506) | EN · 辅助工具回读
+- [pastes.dev](https://platforms.psyverse.fun/directory.html#entry-505) | EN · 工具未核实正文
+- [paste.gg](https://platforms.psyverse.fun/directory.html#entry-504) | EN · 工具未核实正文
+- [ShaderToy](https://platforms.psyverse.fun/directory.html#entry-412) | EN · 储备资源
+- [Raw Multilingual KO CDN](https://platforms.psyverse.fun/directory.html#entry-360) | KO · 合并或镜像
+- [Raw Multilingual JA CDN](https://platforms.psyverse.fun/directory.html#entry-359) | JA · 合并或镜像
+- [Raw Multilingual ES CDN](https://platforms.psyverse.fun/directory.html#entry-358) | ES · 合并或镜像
+- [Raw Multilingual DE CDN](https://platforms.psyverse.fun/directory.html#entry-357) | DE · 合并或镜像
+- [Raw Multilingual FR CDN](https://platforms.psyverse.fun/directory.html#entry-356) | FR · 合并或镜像
+- [GCore jsDelivr Manifest](https://platforms.psyverse.fun/directory.html#entry-333) | EN · 合并或镜像
+- [Fastly jsDelivr Manifest](https://platforms.psyverse.fun/directory.html#entry-332) | EN · 合并或镜像
+- [Statically Silicon CDN](https://platforms.psyverse.fun/directory.html#entry-331) | EN · 合并或镜像
+- [Statically Manifest CDN](https://platforms.psyverse.fun/directory.html#entry-330) | EN · 合并或镜像
+- [jsDelivr Silicon Mirror](https://platforms.psyverse.fun/directory.html#entry-329) | EN · 合并或镜像
+- [jsDelivr Manifest Mirror](https://platforms.psyverse.fun/directory.html#entry-328) | EN · 合并或镜像
+- [Raw Silicon CDN](https://platforms.psyverse.fun/directory.html#entry-327) | EN · 合并或镜像
+- [Raw Manifest CDN](https://platforms.psyverse.fun/directory.html#entry-326) | EN · 合并或镜像
+- [Statically CDN](https://platforms.psyverse.fun/directory.html#entry-310) | EN · 合并或镜像
+- [Paste.rs Rust Code & Text Drop](https://platforms.psyverse.fun/directory.html#entry-275) | EN · 合并或镜像
+- [CachyOS Paste](https://platforms.psyverse.fun/directory.html#entry-197) | RU · 工具未核实正文
+- [Paste2.org](https://platforms.psyverse.fun/directory.html#entry-196) | RU · 辅助工具回读
+- [Raw GitHub](https://platforms.psyverse.fun/directory.html#entry-97) | EN · 合并或镜像
+- [jsDelivr Global Open CDN](https://platforms.psyverse.fun/directory.html#entry-96) | EN · 合并或镜像
+- [paste.helpch.at](https://platforms.psyverse.fun/directory.html#entry-84) | EN · 工具未核实正文
+- [hastebin (zneix)](https://platforms.psyverse.fun/directory.html#entry-65) | EN · 工具未核实正文
+- [paste.openstack.org](https://platforms.psyverse.fun/directory.html#entry-64) | EN · 辅助工具回读
+- [paste.centos.org](https://platforms.psyverse.fun/directory.html#entry-63) | EN · 工具未核实正文
+- [paste.debian.net](https://platforms.psyverse.fun/directory.html#entry-62) | EN · 工具未核实正文
+- [pastemyst](https://platforms.psyverse.fun/directory.html#entry-61) | EN · 辅助工具回读
+- [cl1p.net](https://platforms.psyverse.fun/directory.html#entry-60) | EN · 工具未核实正文
+- [paste.sh](https://platforms.psyverse.fun/directory.html#entry-59) | EN · 工具未核实正文
+- [paste.c-net.org](https://platforms.psyverse.fun/directory.html#entry-52) | EN · 辅助工具回读
+- [dpaste.com](https://platforms.psyverse.fun/directory.html#entry-33) | EN · 工具未核实正文
+- [rentry.co](https://platforms.psyverse.fun/directory.html#entry-32) | EN · 实发已核验
+- [paste.rs](https://platforms.psyverse.fun/directory.html#entry-31) | EN · 工具未核实正文
 
 ## 独立博客与出版
 
@@ -479,244 +721,6 @@
 - [Etherpad · etherpad.jr286.net](https://platforms.psyverse.fun/directory.html#entry-1089) | EN · 实发已核验
 - [Etherpad · etherpad.europa-uni.de](https://platforms.psyverse.fun/directory.html#entry-1088) | DE · 实发已核验
 - [Etherpad · bstest-rmq.biz-suite.de](https://platforms.psyverse.fun/directory.html#entry-1087) | DE · 实发已核验
-
-## 极客代码与分发
-
-共 233 条，实发已核验 2 条
-
-- [TextDB](https://platforms.psyverse.fun/directory.html#entry-1035) | ZH · 辅助工具回读
-- [JSFiddle](https://platforms.psyverse.fun/directory.html#entry-1034) | ZH · 辅助工具回读
-- [openSUSE Paste](https://platforms.psyverse.fun/directory.html#entry-1033) | EN · 辅助工具回读
-- [FTB Paste](https://platforms.psyverse.fun/directory.html#entry-1032) | EN · 辅助工具回读
-- [Pastebin.fi](https://platforms.psyverse.fun/directory.html#entry-1031) | EN · 辅助工具回读
-- [pastefy.app](https://platforms.psyverse.fun/directory.html#entry-939) | EN · 工具未核实正文
-- [zerobin.no](https://platforms.psyverse.fun/directory.html#entry-937) | EN · 工具未核实正文
-- [tasty.rocks](https://platforms.psyverse.fun/directory.html#entry-936) | EN · 辅助工具回读
-- [paste.rbn.gr](https://platforms.psyverse.fun/directory.html#entry-935) | EN · 辅助工具回读
-- [p.kapsi.fi](https://platforms.psyverse.fun/directory.html#entry-934) | EN · 辅助工具回读
-- [bin.nixnet.services](https://platforms.psyverse.fun/directory.html#entry-933) | EN · 辅助工具回读
-- [bin.mezzo.moe](https://platforms.psyverse.fun/directory.html#entry-932) | EN · 辅助工具回读
-- [bin.hbubli.cc](https://platforms.psyverse.fun/directory.html#entry-931) | EN · 辅助工具回读
-- [bin.bloat.cat](https://platforms.psyverse.fun/directory.html#entry-930) | EN · 辅助工具回读
-- [secrets.bytekrieger.de](https://platforms.psyverse.fun/directory.html#entry-929) | DE · 辅助工具回读
-- [bin.0xfc.de](https://platforms.psyverse.fun/directory.html#entry-928) | DE · 辅助工具回读
-- [bin.wantguns.dev](https://platforms.psyverse.fun/directory.html#entry-877) | EN · 辅助工具回读
-- [privatenotes.canwork.cloud (canWork Cloud PrivateNotes)](https://platforms.psyverse.fun/directory.html#entry-874) | EN · 辅助工具回读
-- [pastie.dev (Pastie.dev)](https://platforms.psyverse.fun/directory.html#entry-868) | EN · 工具未核实正文
-- [pastebin.ai (Pastebin.ai)](https://platforms.psyverse.fun/directory.html#entry-856) | EN · 辅助工具回读
-- [ipasteit.bond (IPasteIt)](https://platforms.psyverse.fun/directory.html#entry-854) | EN · 工具未核实正文
-- [paste.squadroom.app (SquadRoom Paste)](https://platforms.psyverse.fun/directory.html#entry-853) | EN · 辅助工具回读
-- [markdownpastebin.com (MarkdownPastebin)](https://platforms.psyverse.fun/directory.html#entry-850) | EN · 工具未核实正文
-- [logshare.in (LogShare)](https://platforms.psyverse.fun/directory.html#entry-844) | EN · 辅助工具回读
-- [www.primenotepad.com/share-text (PrimeNotepad)](https://platforms.psyverse.fun/directory.html#entry-841) | EN · 辅助工具回读
-- [basedbin.fly.dev (BasedBin)](https://platforms.psyverse.fun/directory.html#entry-836) | EN · 辅助工具回读
-- [txtbin.org (TxtBin PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-835) | EN · 辅助工具回读
-- [www.geany.org/p/ (Geany Pastebin)](https://platforms.psyverse.fun/directory.html#entry-833) | EN · 工具未核实正文
-- [paste.swordarmor.fr (Paste it §)](https://platforms.psyverse.fun/directory.html#entry-832) | FR · 辅助工具回读
-- [pastecn.com (pastecn)](https://platforms.psyverse.fun/directory.html#entry-831) | EN · 辅助工具回读
-- [dochost.io (dochost)](https://platforms.psyverse.fun/directory.html#entry-830) | EN · 实发已核验
-- [haste.prod.getfire.bot (Fire Hastebin)](https://platforms.psyverse.fun/directory.html#entry-829) | EN · 工具未核实正文
-- [tutpaste.com (TutPaste)](https://platforms.psyverse.fun/directory.html#entry-828) | EN · 辅助工具回读
-- [pasteithere.com (Paste It Here)](https://platforms.psyverse.fun/directory.html#entry-827) | EN · 辅助工具回读
-- [n0paste.eu (n0paste.eu Paste)](https://platforms.psyverse.fun/directory.html#entry-826) | EN · 辅助工具回读
-- [commie.io (Commie Paste)](https://platforms.psyverse.fun/directory.html#entry-822) | EN · 工具未核实正文
-- [pastecode.ru (Pastecode Russia)](https://platforms.psyverse.fun/directory.html#entry-821) | RU · 辅助工具回读
-- [xi.pe (xi.pe Plain-Text Paste API)](https://platforms.psyverse.fun/directory.html#entry-820) | EN · 辅助工具回读
-- [paste.bea.sh (Bea Paste)](https://platforms.psyverse.fun/directory.html#entry-818) | EN · 辅助工具回读
-- [zerobin-legacy.dssr.ch (dSSR ZeroBin 0.20)](https://platforms.psyverse.fun/directory.html#entry-805) | DE · 工具未核实正文
-- [bin.jarkon.fi (Jarkon Bin)](https://platforms.psyverse.fun/directory.html#entry-804) | EN · 辅助工具回读
-- [hastebin.dev (Hastebin.dev Public Node)](https://platforms.psyverse.fun/directory.html#entry-799) | EN · 工具未核实正文
-- [pastes.fmhy.net (Snowbin Pastebin)](https://platforms.psyverse.fun/directory.html#entry-796) | EN · 辅助工具回读
-- [beanpaste.fun (BeanPaste)](https://platforms.psyverse.fun/directory.html#entry-795) | EN · 辅助工具回读
-- [235523.xyz (MicroBin Public Node)](https://platforms.psyverse.fun/directory.html#entry-794) | EN · 辅助工具回读
-- [bin.bloerg.net (Bloerg Wastebin)](https://platforms.psyverse.fun/directory.html#entry-793) | EN · 工具未核实正文
-- [paste.nobaraproject.org (Nobara Project PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-786) | EN · 辅助工具回读
-- [paste.milkywan.fr (MilkyWan PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-785) | FR · 辅助工具回读
-- [paste.parinux.org (Parinux PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-784) | FR · 辅助工具回读
-- [bin.garudalinux.org (Garuda Linux PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-772) | EN · 旧回执超期
-- [yhjf.gumin.cc.cd/ (YHjf PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-766) | EN · 旧回执超期
-- [xkwy2018.com/PrivateBin/ (xkwy2018 PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-765) | EN · 旧回执超期
-- [ktbky.kaaass.net/paste/ (KAAASS PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-764) | EN · 旧回执超期
-- [hoyfamily.tech/private/ (HoyFamily PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-763) | EN · 旧回执超期
-- [photistic.org/paste/ (Photistic PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-762) | EN · 旧回执超期
-- [www.encrypt0r.net/privatebin/ (Encrypt0r PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-761) | EN · 旧回执超期
-- [zerobin.oliverbuda.de (Oliver Buda PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-760) | DE · 旧回执超期
-- [pvnotes.sms-electro.no (SMS Electro PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-759) | EN · 旧回执超期
-- [secure.popien-webdesign.de (Popien Webdesign PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-758) | DE · 旧回执超期
-- [gilles.wittezaele.fr/paste/ (Gilles Wittezaele PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-757) | FR · 旧回执超期
-- [pw.bwv-net.de (BWV-Net PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-756) | DE · 旧回执超期
-- [privatebin.diyarciftci.xyz (DiyarCiftci PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-755) | EN · 旧回执超期
-- [securebin.fastm.de (FastM PrivateData PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-753) | DE · 旧回执超期
-- [privatebin-ext.dnx.lu (DNX Luxembourg PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-752) | EN · 旧回执超期
-- [private.cyclelab.eu (CycleLab EU PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-750) | EN · 旧回执超期
-- [logs.notifiarr.com (Notifiarr PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-746) | EN · 旧回执超期
-- [copypaste.aiagency.now (AI Agency PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-742) | EN · 旧回执超期
-- [private.nowhere.com.au (Nowhere.com.au PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-741) | EN · 旧回执超期
-- [bin.readthedocs.fr (ReadTheDocs Bin)](https://platforms.psyverse.fun/directory.html#entry-739) | FR · 工具未核实正文
-- [paste.unit193.net (Unit193 ZeroBin)](https://platforms.psyverse.fun/directory.html#entry-733) | EN · 工具未核实正文
-- [privatepastebin.com (Private Paste Bin PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-731) | EN · 旧回执超期
-- [paste.momobako.com (Nanahira's Pastebin PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-730) | EN · 旧回执超期
-- [pastebin.24unix.net (24unix.net PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-728) | EN · 旧回执超期
-- [ponypaste.de (PonyPaste PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-727) | DE · 旧回执超期
-- [privatebin.mbiz.io (Monsieur Biz PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-724) | FR · 旧回执超期
-- [8n1.org (Nu::Simple Pastebin)](https://platforms.psyverse.fun/directory.html#entry-721) | EN · 辅助工具回读
-- [paste.grammicals.com (Grammicals PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-720) | EN · 旧回执超期
-- [ots.pfcloud.io (Pfcloud PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-719) | EN · 旧回执超期
-- [bin.lysator.liu.se (Lysator Wastebin)](https://platforms.psyverse.fun/directory.html#entry-718) | EN · 辅助工具回读
-- [bin.chimuc.com (ChiMuc PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-717) | VI · 旧回执超期
-- [paste.tech-port.de (Tech-Port Paste PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-716) | DE · 旧回执超期
-- [bin.vdx.sh (VDX Bin PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-713) | EN · 旧回执超期
-- [pb.fly.dev (Fly.dev PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-712) | EN · 旧回执超期
-- [lukisko.eu/privbin/ (MyBin PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-711) | EN · 旧回执超期
-- [secure.superior.nl/paste/ (Superior B.V. PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-710) | NL · 旧回执超期
-- [bin.habedieeh.re (EhrenBin PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-708) | DE · 旧回执超期
-- [paste.helkor.eu (Helkor.eu PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-705) | EN · 旧回执超期
-- [privatebin.zebandt.dev (Zebandt PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-704) | EN · 旧回执超期
-- [bin.jmayr.de (JMayr PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-703) | DE · 旧回执超期
-- [paste.i2pd.xyz (PurpleI2P PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-702) | EN · 旧回执超期
-- [privatebin.freinetz.ch (Freinetz CH PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-701) | DE · 旧回执超期
-- [paste.tecff.de (TecFF PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-698) | DE · 旧回执超期
-- [privatebin.unige.ch (UNIGE PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-697) | FR · 旧回执超期
-- [privatebin.is (PrivateBin.is)](https://platforms.psyverse.fun/directory.html#entry-696) | EN · 旧回执超期
-- [zbin.io (zbin.io PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-693) | EN · 旧回执超期
-- [notas.gatooscuro.xyz (Notas Gato Oscuro PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-692) | ES · 旧回执超期
-- [p.dousse.eu (DousseBin PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-691) | FR · 旧回执超期
-- [ots.ip-projects.de (IPP PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-690) | DE · 旧回执超期
-- [secrets.janjaapvandijk.nl (Janjaap van Dijk Secrets PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-689) | NL · 旧回执超期
-- [bin.2255.me (Roki's PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-688) | EN · 旧回执超期
-- [ots.kocsar.com (Kocsar PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-687) | EN · 旧回执超期
-- [paste.captain.webhop.org (Captain Webhop PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-686) | EN · 旧回执超期
-- [privatebin.kilya.net (Kilya PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-685) | EN · 旧回执超期
-- [pb.fbin.in (FBin PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-684) | EN · 旧回执超期
-- [hot.phat.wales (Hot Phat Wales PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-683) | EN · 旧回执超期
-- [vadian.cc (Vadian.cc PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-682) | EN · 旧回执超期
-- [paste.linxx.net (Linxx PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-681) | EN · 旧回执超期
-- [paste.apphoster.cc (AppHoster PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-680) | EN · 旧回执超期
-- [private.keokee.com (Keokee PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-679) | EN · 旧回执超期
-- [paste.encrypt.co.il (Encrypted Pastes PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-678) | EN · 旧回执超期
-- [pbin.app.nyara.cloud (Nyara.cloud PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-675) | EN · 旧回执超期
-- [bin.graveyard.sh (Graveyard.sh PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-672) | EN · 旧回执超期
-- [pastebin.kelsoncraft.net (Kelsoncraft PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-669) | EN · 旧回执超期
-- [bin.outv.im (Outv.im PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-668) | EN · 旧回执超期
-- [enjoys.rocks (RockBin PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-667) | EN · 旧回执超期
-- [privatebin.lol (PrivateBin.lol)](https://platforms.psyverse.fun/directory.html#entry-666) | EN · 旧回执超期
-- [paste.plus (Paste.plus PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-663) | EN · 旧回执超期
-- [pastie.io (Pastie.io)](https://platforms.psyverse.fun/directory.html#entry-658) | EN · 辅助工具回读
-- [paste.eccologic.net (Eccologic PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-657) | EN · 旧回执超期
-- [paste.fckswg.de (fckswgPaste PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-653) | DE · 旧回执超期
-- [paste.gstd.eu (gstd.eu PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-651) | EN · 旧回执超期
-- [paste.coalserver.de (Coalbin PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-650) | DE · 旧回执超期
-- [bin.6600.fyi (6600.fyi PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-648) | EN · 旧回执超期
-- [textbin.quick-space.de (Quick-Space TextBin)](https://platforms.psyverse.fun/directory.html#entry-647) | DE · 旧回执超期
-- [03c.de (03c.de PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-645) | DE · 工具未核实正文
-- [passwords.gestionalda.com (Alda Passwords PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-644) | ES · 旧回执超期
-- [defuse.ca (Defuse Security Encrypted Pastebin)](https://platforms.psyverse.fun/directory.html#entry-643) | EN · 辅助工具回读
-- [tools.beardic.cn/paste/ (Beardic PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-642) | ZH · 旧回执超期
-- [privatebin.seattlematrix.org (Seattle Matrix PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-641) | EN · 旧回执超期
-- [snip.dssr.ch (DSSR PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-640) | DE · 旧回执超期
-- [paste.nz (Paste.nz PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-639) | EN · 旧回执超期
-- [safepad.pagnozzi.info (SafePAD PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-638) | IT · 旧回执超期
-- [pastebin.hot-chilli.net (Hot-Chilli PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-636) | EN · 旧回执超期
-- [bin.senofo.de (Senofo PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-635) | DE · 旧回执超期
-- [paste.vonar.ch (Paste](https://platforms.psyverse.fun/directory.html#entry-634) | EN · 旧回执超期
-- [paste.elyday.net (Elyday MyPaste PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-633) | DE · 旧回执超期
-- [paste.webevolutions.ch (WebEvolutions PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-632) | FR · 旧回执超期
-- [paste.ethernia.net (Ethernia PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-631) | EN · 旧回执超期
-- [cpaste.org (CPaste PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-630) | EN · 旧回执超期
-- [notizen.freifunk-ba.de (Freifunk BA PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-627) | DE · 旧回执超期
-- [paste.omnios.org (OmniOS PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-626) | EN · 工具未核实正文
-- [0bin.xyz (Papyrus Paste)](https://platforms.psyverse.fun/directory.html#entry-625) | EN · 工具未核实正文
-- [anonpaste.org (AnonPaste PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-624) | EN · 旧回执超期
-- [nopaste.net (pcopy REST Clipboard)](https://platforms.psyverse.fun/directory.html#entry-622) | EN · 辅助工具回读
-- [privatebin.cc (PrivateBin.cc)](https://platforms.psyverse.fun/directory.html#entry-621) | EN · 旧回执超期
-- [geheimvandesmit.nl (SMIT PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-618) | NL · 旧回执超期
-- [privatebin.devol.it (Devol PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-617) | IT · 旧回执超期
-- [paste.myconan.net (MyConan Zeropaste)](https://platforms.psyverse.fun/directory.html#entry-616) | EN · 辅助工具回读
-- [pb.jaska.cc (Jaska PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-615) | EN · 旧回执超期
-- [privatebin.vaclavek.cloud (Vaclavek PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-614) | EN · 旧回执超期
-- [otp.media-kontor.com (Media-Kontor PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-613) | DE · 旧回执超期
-- [privatebin.app (Binero PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-612) | EN · 旧回执超期
-- [paste.mayhem.academy (Mayhem PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-611) | FR · 旧回执超期
-- [paste.lugons.org (LUGONS PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-610) | EN · 旧回执超期
-- [0bin.ch (Swiss 0bin PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-609) | DE · 旧回执超期
-- [paste.opendev.org (OpenDev LodgeIt)](https://platforms.psyverse.fun/directory.html#entry-607) | EN · 辅助工具回读
-- [paste.dvotx.org (dvotx PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-606) | EN · 旧回执超期
-- [privatebin.ch (Swiss PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-603) | EN · 旧回执超期
-- [bin.idrix.fr (IDRIX PrivateBin)](https://platforms.psyverse.fun/directory.html#entry-600) | FR · 旧回执超期
-- [paste.tr (Turkish Pastebin)](https://platforms.psyverse.fun/directory.html#entry-593) | TR · 辅助工具回读
-- [paste.coagul.org (COAGUL Goploader)](https://platforms.psyverse.fun/directory.html#entry-583) | FR · 工具未核实正文
-- [paste.fhrnet.eu (FHRNet Paste)](https://platforms.psyverse.fun/directory.html#entry-580) | EN · 辅助工具回读
-- [paste.org.cn (代码便利贴)](https://platforms.psyverse.fun/directory.html#entry-579) | ZH · 工具未核实正文
-- [paste.cat (Paste.cat)](https://platforms.psyverse.fun/directory.html#entry-577) | EN · 辅助工具回读
-- [mocki.io (Public Mock API)](https://platforms.psyverse.fun/directory.html#entry-576) | EN · 辅助工具回读
-- [paste.in.ua (piu Pastebin)](https://platforms.psyverse.fun/directory.html#entry-572) | EN · 辅助工具回读
-- [haste.rys.pw (Rys Hastebin)](https://platforms.psyverse.fun/directory.html#entry-571) | EN · 工具未核实正文
-- [paste.labymod.net (LabyMod Paste)](https://platforms.psyverse.fun/directory.html#entry-569) | EN · 工具未核实正文
-- [qu.ax](https://platforms.psyverse.fun/directory.html#entry-565) | EN · 辅助工具回读
-- [paste.fyi](https://platforms.psyverse.fun/directory.html#entry-562) | EN · 辅助工具回读
-- [paste.gentoozh.org (Gentoo-zh Paste)](https://platforms.psyverse.fun/directory.html#entry-561) | EN · 辅助工具回读
-- [wastebin.zip](https://platforms.psyverse.fun/directory.html#entry-558) | EN · 工具未核实正文
-- [freepastebin.com (FreePastebin)](https://platforms.psyverse.fun/directory.html#entry-557) | EN · 辅助工具回读
-- [nullpaste.org (NullPaste)](https://platforms.psyverse.fun/directory.html#entry-556) | EN · 工具未核实正文
-- [ptsv3.com (PTSV3)](https://platforms.psyverse.fun/directory.html#entry-555) | EN · 工具未核实正文
-- [tmpfiles.org (/tmp/files)](https://platforms.psyverse.fun/directory.html#entry-554) | EN · 工具未核实正文
-- [pastebin.cz (Pastebin.cz)](https://platforms.psyverse.fun/directory.html#entry-553) | EN · 辅助工具回读
-- [webhook.site](https://platforms.psyverse.fun/directory.html#entry-552) | EN · 工具未核实正文
-- [paste.pm](https://platforms.psyverse.fun/directory.html#entry-551) | EN · 辅助工具回读
-- [paste.jvnv.net (JVnV Pastebin)](https://platforms.psyverse.fun/directory.html#entry-544) | EN · 辅助工具回读
-- [copyandpaste.at](https://platforms.psyverse.fun/directory.html#entry-540) | EN · 工具未核实正文
-- [api.restful-api.dev](https://platforms.psyverse.fun/directory.html#entry-537) | EN · 辅助工具回读
-- [haste.potat.app](https://platforms.psyverse.fun/directory.html#entry-535) | EN · 工具未核实正文
-- [paste.trom.tf](https://platforms.psyverse.fun/directory.html#entry-533) | EN · 工具未核实正文
-- [p.ip.fi](https://platforms.psyverse.fun/directory.html#entry-529) | EN · 辅助工具回读
-- [paste.laravel.io](https://platforms.psyverse.fun/directory.html#entry-521) | EN · 辅助工具回读
-- [jsonkeeper.com](https://platforms.psyverse.fun/directory.html#entry-520) | EN · 辅助工具回读
-- [hastebin.de](https://platforms.psyverse.fun/directory.html#entry-518) | DE · 工具未核实正文
-- [snippet.host](https://platforms.psyverse.fun/directory.html#entry-517) | EN · 辅助工具回读
-- [p.iotek.org](https://platforms.psyverse.fun/directory.html#entry-515) | EN · 辅助工具回读
-- [haste.unbelievaboat.com](https://platforms.psyverse.fun/directory.html#entry-514) | EN · 工具未核实正文
-- [batbin.me](https://platforms.psyverse.fun/directory.html#entry-513) | EN · 辅助工具回读
-- [paste.enginehub.org](https://platforms.psyverse.fun/directory.html#entry-512) | EN · 辅助工具回读
-- [katb.in](https://platforms.psyverse.fun/directory.html#entry-511) | EN · 辅助工具回读
-- [paste.gentoo.zip](https://platforms.psyverse.fun/directory.html#entry-510) | EN · 辅助工具回读
-- [hst.sh](https://platforms.psyverse.fun/directory.html#entry-509) | EN · 工具未核实正文
-- [paste.osmc.tv](https://platforms.psyverse.fun/directory.html#entry-508) | EN · 辅助工具回读
-- [bin.birdflop.com](https://platforms.psyverse.fun/directory.html#entry-507) | EN · 工具未核实正文
-- [mclo.gs](https://platforms.psyverse.fun/directory.html#entry-506) | EN · 辅助工具回读
-- [pastes.dev](https://platforms.psyverse.fun/directory.html#entry-505) | EN · 工具未核实正文
-- [paste.gg](https://platforms.psyverse.fun/directory.html#entry-504) | EN · 工具未核实正文
-- [ShaderToy](https://platforms.psyverse.fun/directory.html#entry-412) | EN · 储备资源
-- [Raw Multilingual KO CDN](https://platforms.psyverse.fun/directory.html#entry-360) | KO · 合并或镜像
-- [Raw Multilingual JA CDN](https://platforms.psyverse.fun/directory.html#entry-359) | JA · 合并或镜像
-- [Raw Multilingual ES CDN](https://platforms.psyverse.fun/directory.html#entry-358) | ES · 合并或镜像
-- [Raw Multilingual DE CDN](https://platforms.psyverse.fun/directory.html#entry-357) | DE · 合并或镜像
-- [Raw Multilingual FR CDN](https://platforms.psyverse.fun/directory.html#entry-356) | FR · 合并或镜像
-- [GCore jsDelivr Manifest](https://platforms.psyverse.fun/directory.html#entry-333) | EN · 合并或镜像
-- [Fastly jsDelivr Manifest](https://platforms.psyverse.fun/directory.html#entry-332) | EN · 合并或镜像
-- [Statically Silicon CDN](https://platforms.psyverse.fun/directory.html#entry-331) | EN · 合并或镜像
-- [Statically Manifest CDN](https://platforms.psyverse.fun/directory.html#entry-330) | EN · 合并或镜像
-- [jsDelivr Silicon Mirror](https://platforms.psyverse.fun/directory.html#entry-329) | EN · 合并或镜像
-- [jsDelivr Manifest Mirror](https://platforms.psyverse.fun/directory.html#entry-328) | EN · 合并或镜像
-- [Raw Silicon CDN](https://platforms.psyverse.fun/directory.html#entry-327) | EN · 合并或镜像
-- [Raw Manifest CDN](https://platforms.psyverse.fun/directory.html#entry-326) | EN · 合并或镜像
-- [Statically CDN](https://platforms.psyverse.fun/directory.html#entry-310) | EN · 合并或镜像
-- [Paste.rs Rust Code & Text Drop](https://platforms.psyverse.fun/directory.html#entry-275) | EN · 合并或镜像
-- [CachyOS Paste](https://platforms.psyverse.fun/directory.html#entry-197) | RU · 工具未核实正文
-- [Paste2.org](https://platforms.psyverse.fun/directory.html#entry-196) | RU · 辅助工具回读
-- [Raw GitHub](https://platforms.psyverse.fun/directory.html#entry-97) | EN · 合并或镜像
-- [jsDelivr Global Open CDN](https://platforms.psyverse.fun/directory.html#entry-96) | EN · 合并或镜像
-- [paste.helpch.at](https://platforms.psyverse.fun/directory.html#entry-84) | EN · 工具未核实正文
-- [hastebin (zneix)](https://platforms.psyverse.fun/directory.html#entry-65) | EN · 工具未核实正文
-- [paste.openstack.org](https://platforms.psyverse.fun/directory.html#entry-64) | EN · 辅助工具回读
-- [paste.centos.org](https://platforms.psyverse.fun/directory.html#entry-63) | EN · 工具未核实正文
-- [paste.debian.net](https://platforms.psyverse.fun/directory.html#entry-62) | EN · 工具未核实正文
-- [pastemyst](https://platforms.psyverse.fun/directory.html#entry-61) | EN · 辅助工具回读
-- [cl1p.net](https://platforms.psyverse.fun/directory.html#entry-60) | EN · 工具未核实正文
-- [paste.sh](https://platforms.psyverse.fun/directory.html#entry-59) | EN · 工具未核实正文
-- [paste.c-net.org](https://platforms.psyverse.fun/directory.html#entry-52) | EN · 辅助工具回读
-- [dpaste.com](https://platforms.psyverse.fun/directory.html#entry-33) | EN · 工具未核实正文
-- [rentry.co](https://platforms.psyverse.fun/directory.html#entry-32) | EN · 实发已核验
-- [paste.rs](https://platforms.psyverse.fun/directory.html#entry-31) | EN · 工具未核实正文
 
 ## 文化与文献
 
