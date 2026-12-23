@@ -849,7 +849,7 @@
 - [WebComics](https://platforms.psyverse.fun/directory.html#entry-954) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 查找英语连载漫画，比较不同地区作品的译名和封面设计。
 - [WEBTOON](https://platforms.psyverse.fun/directory.html#entry-953) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 通过 CANVAS 了解原创条漫发布流程和移动端分镜。
 - [GlobalComix](https://platforms.psyverse.fun/directory.html#entry-952) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 浏览独立漫画、图像小说和系列作品，了解数字出版方式。
-- [Comic Fury（网页漫画托管）](https://platforms.psyverse.fun/directory.html#entry-951) | EN · 实发已核验 2026-12-22 新站建成，匿名回读正文匹配本轮标记，描述与分类公开可读。
+- [Comic Fury（网页漫画托管）](https://platforms.psyverse.fun/directory.html#entry-951) | EN · 实发已核验 2026-12-23 账号已完全激活（"You may now do everything on the site"），站点与描述公开可读。
 - [Tapas](https://platforms.psyverse.fun/directory.html#entry-950) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 浏览英语漫画与网络小说，比较不同题材的开篇和分集节奏。
 - [Blender Artists](https://platforms.psyverse.fun/directory.html#entry-949) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 展示 Blender 渲染作品，讨论角色建模、灯光和动画制作。
 - [pixiv](https://platforms.psyverse.fun/directory.html#entry-948) | JA · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 按日文标签查找插画、漫画和小说，了解角色题材的读者偏好。
