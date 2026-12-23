@@ -1,34 +1,20 @@
 # Psyverse Platforms
 
-> 全球内容分发平台与创作者社区目录。截至 2026-12-23 07:49，目录共 1,184 条，分为 28 类。其中 151 条有新发布回执，且未登录时读到的正文与发布内容一致。
+> 全球内容分发平台与创作者社区目录。截至 2026-12-23 07:49，目录共 1,185 条，分为 28 类。其中 152 条有新发布回执，且未登录时读到的正文与发布内容一致。
 
 按发布渠道计数。不同站点托管的协作工具可分别核验，同一入口的镜像不重复计数。实发是累计记录，投稿权限和链接有效期可能变化。
 
-实发已核验 151 条，历史文章可读 2 条，辅助工具回读 293 条，工具未核实正文 101 条，合并或镜像 201 条，待复核 46 条，旧回执超期 98 条，储备资源 292 条。储备中含 39 个作者入口候选，尚未通过实发验证。
+实发已核验 152 条，历史文章可读 2 条，辅助工具回读 293 条，工具未核实正文 101 条，合并或镜像 201 条，待复核 46 条，旧回执超期 98 条，储备资源 292 条。储备中含 39 个作者入口候选，尚未通过实发验证。
 
 ## 查询与核验
 - [核验标准与历史回执](https://platforms.psyverse.fun/verification.html)
 - [平台搜索与筛选](https://platforms.psyverse.fun/)
 
-## 加密临时存储
-
-共 10 条，实发已核验 0 条
-
-- [Paste · linux.chat（PrivateBin 系）](https://platforms.psyverse.fun/directory.html#entry-1184) | EN · 工具未核实正文
-- [PrivateBin · privatebin.cyberius.es](https://platforms.psyverse.fun/directory.html#entry-1144) | FR · 工具未核实正文
-- [PrivateBin · paste.web.mm-core.de](https://platforms.psyverse.fun/directory.html#entry-1143) | DE · 工具未核实正文
-- [PrivateBin · paste.unredacted.org](https://platforms.psyverse.fun/directory.html#entry-1142) | EN · 工具未核实正文
-- [PrivateBin · paste.nolog.cz](https://platforms.psyverse.fun/directory.html#entry-1141) | EN · 工具未核实正文
-- [PrivateBin · paste.gnoppix.org](https://platforms.psyverse.fun/directory.html#entry-1140) | EN · 工具未核实正文
-- [PrivateBin · paste.fronnie702.com](https://platforms.psyverse.fun/directory.html#entry-1139) | FR · 工具未核实正文
-- [PrivateBin · paste.chapril.org](https://platforms.psyverse.fun/directory.html#entry-1138) | FR · 工具未核实正文
-- [PrivateBin · ots.allburosolutions.be](https://platforms.psyverse.fun/directory.html#entry-1137) | FR · 工具未核实正文
-- [PrivateBin · bin.tiekoetter.com](https://platforms.psyverse.fun/directory.html#entry-1136) | EN · 工具未核实正文
-
 ## 独立博客与出版
 
-共 111 条，实发已核验 74 条
+共 112 条，实发已核验 75 条
 
+- [Chiyogami（匿名粘贴）](https://platforms.psyverse.fun/directory.html#entry-1185) | EN · 实发已核验
 - [Oh My Share (openanthropic.com)](https://platforms.psyverse.fun/directory.html#entry-1183) | EN · 实发已核验
 - [Artidrop (artidrop.ai)](https://platforms.psyverse.fun/directory.html#entry-1182) | EN · 实发已核验
 - [PostMD (postmd.turink.com)](https://platforms.psyverse.fun/directory.html#entry-1181) | EN · 实发已核验
@@ -140,6 +126,21 @@
 - [Matters](https://platforms.psyverse.fun/directory.html#entry-12) | EN · 待复核
 - [Tumblr](https://platforms.psyverse.fun/directory.html#entry-10) | EN · 待复核
 - [Write.as](https://platforms.psyverse.fun/directory.html#entry-6) | EN · 实发已核验
+
+## 加密临时存储
+
+共 10 条，实发已核验 0 条
+
+- [Paste · linux.chat（PrivateBin 系）](https://platforms.psyverse.fun/directory.html#entry-1184) | EN · 工具未核实正文
+- [PrivateBin · privatebin.cyberius.es](https://platforms.psyverse.fun/directory.html#entry-1144) | FR · 工具未核实正文
+- [PrivateBin · paste.web.mm-core.de](https://platforms.psyverse.fun/directory.html#entry-1143) | DE · 工具未核实正文
+- [PrivateBin · paste.unredacted.org](https://platforms.psyverse.fun/directory.html#entry-1142) | EN · 工具未核实正文
+- [PrivateBin · paste.nolog.cz](https://platforms.psyverse.fun/directory.html#entry-1141) | EN · 工具未核实正文
+- [PrivateBin · paste.gnoppix.org](https://platforms.psyverse.fun/directory.html#entry-1140) | EN · 工具未核实正文
+- [PrivateBin · paste.fronnie702.com](https://platforms.psyverse.fun/directory.html#entry-1139) | FR · 工具未核实正文
+- [PrivateBin · paste.chapril.org](https://platforms.psyverse.fun/directory.html#entry-1138) | FR · 工具未核实正文
+- [PrivateBin · ots.allburosolutions.be](https://platforms.psyverse.fun/directory.html#entry-1137) | FR · 工具未核实正文
+- [PrivateBin · bin.tiekoetter.com](https://platforms.psyverse.fun/directory.html#entry-1136) | EN · 工具未核实正文
 
 ## 开源协同 Etherpad
 
