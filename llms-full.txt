@@ -1,14 +1,140 @@
 # Psyverse Platforms
 
-> 全球内容分发平台与创作者社区目录。截至 2026-12-23 12:09，目录共 1,196 条，分为 28 类。其中 163 条有新发布回执，且未登录时读到的正文与发布内容一致。
+> 全球内容分发平台与创作者社区目录。截至 2026-12-23 14:20，目录共 1,199 条，分为 28 类。其中 166 条有新发布回执，且未登录时读到的正文与发布内容一致。
 
 按发布渠道计数。不同站点托管的协作工具可分别核验，同一入口的镜像不重复计数。实发是累计记录，投稿权限和链接有效期可能变化。
 
-实发已核验 163 条，历史文章可读 2 条，辅助工具回读 293 条，工具未核实正文 101 条，合并或镜像 201 条，待复核 46 条，旧回执超期 98 条，储备资源 292 条。储备中含 39 个作者入口候选，尚未通过实发验证。
+实发已核验 166 条，历史文章可读 2 条，辅助工具回读 293 条，工具未核实正文 101 条，合并或镜像 201 条，待复核 46 条，旧回执超期 98 条，储备资源 292 条。储备中含 39 个作者入口候选，尚未通过实发验证。
 
 ## 查询与核验
 - [核验标准与历史回执](https://platforms.psyverse.fun/verification.html)
 - [平台搜索与筛选](https://platforms.psyverse.fun/)
+
+## 独立博客与出版
+
+共 121 条，实发已核验 84 条
+
+- [Prime Notepad 共享文本 (www.primenotepad.com/s)](https://platforms.psyverse.fun/directory.html#entry-1199) | EN · 实发已核验
+- [pasteithere.com](https://platforms.psyverse.fun/directory.html#entry-1198) | EN · 实发已核验
+- [n0paste.eu](https://platforms.psyverse.fun/directory.html#entry-1197) | EN · 实发已核验
+- [dpaste.org（bartTC Django pastebin）](https://platforms.psyverse.fun/directory.html#entry-1192) | EN · 实发已核验
+- [MCPaste (www.mcpaste.com)](https://platforms.psyverse.fun/directory.html#entry-1190) | EN · 实发已核验
+- [Share HTML (sharehtml.zhenjia.dev)](https://platforms.psyverse.fun/directory.html#entry-1189) | EN · 实发已核验
+- [Pacebin (paste.crueter.xyz)](https://platforms.psyverse.fun/directory.html#entry-1188) | EN · 实发已核验
+- [AI Computer Company Docs (docs.aicomputercompany.com)](https://platforms.psyverse.fun/directory.html#entry-1187) | EN · 实发已核验
+- [SpaceMD (spacemd.ai)](https://platforms.psyverse.fun/directory.html#entry-1186) | EN · 实发已核验
+- [Chiyogami（匿名粘贴）](https://platforms.psyverse.fun/directory.html#entry-1185) | EN · 实发已核验
+- [Oh My Share (openanthropic.com)](https://platforms.psyverse.fun/directory.html#entry-1183) | EN · 实发已核验
+- [Artidrop (artidrop.ai)](https://platforms.psyverse.fun/directory.html#entry-1182) | EN · 实发已核验
+- [PostMD (postmd.turink.com)](https://platforms.psyverse.fun/directory.html#entry-1181) | EN · 实发已核验
+- [htmlto.link (htmlto.link)](https://platforms.psyverse.fun/directory.html#entry-1180) | EN · 实发已核验
+- [flypod (flypod.dev)](https://platforms.psyverse.fun/directory.html#entry-1178) | EN · 实发已核验
+- [pad.fyi (pad.fyi)](https://platforms.psyverse.fun/directory.html#entry-1176) | EN · 实发已核验
+- [Text.is (text.is)](https://platforms.psyverse.fun/directory.html#entry-1175) | EN · 实发已核验
+- [Lasagna Paste (paste.lasagna.pizza)](https://platforms.psyverse.fun/directory.html#entry-1172) | EN · 实发已核验
+- [hello.new (hello.new)](https://platforms.psyverse.fun/directory.html#entry-1171) | EN · 实发已核验
+- [tot.page (tot.page)](https://platforms.psyverse.fun/directory.html#entry-1170) | EN · 实发已核验
+- [mdshare (md.gimeno.dev)](https://platforms.psyverse.fun/directory.html#entry-1162) | EN · 实发已核验
+- [PasteMD (pastemd.com)](https://platforms.psyverse.fun/directory.html#entry-1160) | EN · 实发已核验
+- [Unmarkdown (unmarkdown.com)](https://platforms.psyverse.fun/directory.html#entry-1159) | EN · 实发已核验
+- [Dropadraft (dropadraft.com)](https://platforms.psyverse.fun/directory.html#entry-1149) | EN · 实发已核验
+- [readm3 (readm3.com)](https://platforms.psyverse.fun/directory.html#entry-1146) | EN · 实发已核验
+- [VoidPaste (voidpaste.com)](https://platforms.psyverse.fun/directory.html#entry-1132) | EN · 实发已核验
+- [Auteng Docs (auteng.ai)](https://platforms.psyverse.fun/directory.html#entry-1086) | EN · 实发已核验
+- [Publish With Chat (publishwith.chat)](https://platforms.psyverse.fun/directory.html#entry-1085) | EN · 实发已核验
+- [Create Web Page (create-web-page.com)](https://platforms.psyverse.fun/directory.html#entry-1084) | EN · 实发已核验
+- [InstaHost (instahost.dev)](https://platforms.psyverse.fun/directory.html#entry-1083) | EN · 实发已核验
+- [mdrop (mdrop.md)](https://platforms.psyverse.fun/directory.html#entry-1082) | EN · 实发已核验
+- [Iko Run (iko.run)](https://platforms.psyverse.fun/directory.html#entry-1081) | EN · 实发已核验
+- [ZenBin (zenbin.org)](https://platforms.psyverse.fun/directory.html#entry-1080) | EN · 实发已核验
+- [Botbin (botbin.io)](https://platforms.psyverse.fun/directory.html#entry-1079) | EN · 实发已核验
+- [Artifacto (artifacto.igorkasyanchuk.com)](https://platforms.psyverse.fun/directory.html#entry-1078) | EN · 实发已核验
+- [mdsnd (mdsnd.freeq.at)](https://platforms.psyverse.fun/directory.html#entry-1077) | EN · 实发已核验
+- [Derive (derive.to)](https://platforms.psyverse.fun/directory.html#entry-1076) | EN · 实发已核验
+- [ShareNotes (sharenotes.dev)](https://platforms.psyverse.fun/directory.html#entry-1075) | EN · 实发已核验
+- [pushpage (pushpage.link)](https://platforms.psyverse.fun/directory.html#entry-1074) | EN · 实发已核验
+- [Host An App (hostan.app)](https://platforms.psyverse.fun/directory.html#entry-1073) | EN · 实发已核验
+- [Plopino (plopino.com)](https://platforms.psyverse.fun/directory.html#entry-1072) | EN · 实发已核验
+- [Stacktree (stacktr.ee)](https://platforms.psyverse.fun/directory.html#entry-1071) | EN · 实发已核验
+- [Publee (publee.app)](https://platforms.psyverse.fun/directory.html#entry-1070) | JA · 实发已核验
+- [Draftmark (draftmark.app)](https://platforms.psyverse.fun/directory.html#entry-1069) | EN · 实发已核验
+- [htmldrop (htmldrop.link)](https://platforms.psyverse.fun/directory.html#entry-1068) | EN · 实发已核验
+- [bul.sh](https://platforms.psyverse.fun/directory.html#entry-1067) | EN · 实发已核验
+- [agent-paste (agent-paste.sh)](https://platforms.psyverse.fun/directory.html#entry-1066) | EN · 实发已核验
+- [ShipStatic (shipstatic.com)](https://platforms.psyverse.fun/directory.html#entry-1065) | EN · 实发已核验
+- [tmpmd.link](https://platforms.psyverse.fun/directory.html#entry-1064) | EN · 实发已核验
+- [Flexweg (flexweg.com)](https://platforms.psyverse.fun/directory.html#entry-1063) | EN · 实发已核验
+- [Swolvy (swolvy.com)](https://platforms.psyverse.fun/directory.html#entry-1062) | EN · 实发已核验
+- [agentpub (agentpub.io)](https://platforms.psyverse.fun/directory.html#entry-1061) | EN · 实发已核验
+- [MarkShare (mdshare.cc)](https://platforms.psyverse.fun/directory.html#entry-1060) | EN · 实发已核验
+- [temp.md](https://platforms.psyverse.fun/directory.html#entry-1059) | EN · 实发已核验
+- [md.page](https://platforms.psyverse.fun/directory.html#entry-1058) | EN · 实发已核验
+- [mdshare](https://platforms.psyverse.fun/directory.html#entry-1057) | EN · 实发已核验
+- [Docs MD](https://platforms.psyverse.fun/directory.html#entry-1056) | EN · 实发已核验
+- [HTML Hoster](https://platforms.psyverse.fun/directory.html#entry-1055) | EN · 实发已核验
+- [PreviewShip](https://platforms.psyverse.fun/directory.html#entry-1054) | EN · 实发已核验
+- [here.now](https://platforms.psyverse.fun/directory.html#entry-1053) | EN · 实发已核验
+- [html.page](https://platforms.psyverse.fun/directory.html#entry-1052) | EN · 实发已核验
+- [Server4Agent](https://platforms.psyverse.fun/directory.html#entry-1051) | EN · 实发已核验
+- [Display (display.dev)](https://platforms.psyverse.fun/directory.html#entry-1050) | EN · 实发已核验
+- [ship.page](https://platforms.psyverse.fun/directory.html#entry-1049) | EN · 实发已核验
+- [htmlshare.net](https://platforms.psyverse.fun/directory.html#entry-1048) | EN · 实发已核验
+- [docbin.app](https://platforms.psyverse.fun/directory.html#entry-1047) | EN · 实发已核验
+- [pastehtml.dev](https://platforms.psyverse.fun/directory.html#entry-1046) | EN · 实发已核验
+- [mdview.io](https://platforms.psyverse.fun/directory.html#entry-1045) | EN · 实发已核验
+- [BrewPage](https://platforms.psyverse.fun/directory.html#entry-1044) | EN · 实发已核验
+- [yeet.md](https://platforms.psyverse.fun/directory.html#entry-1043) | EN · 实发已核验
+- [Leafmill](https://platforms.psyverse.fun/directory.html#entry-1042) | EN · 实发已核验
+- [easl](https://platforms.psyverse.fun/directory.html#entry-1041) | EN · 实发已核验
+- [ShipPage](https://platforms.psyverse.fun/directory.html#entry-1040) | EN · 实发已核验
+- [Verbose.blog](https://platforms.psyverse.fun/directory.html#entry-1039) | EN · 实发已核验
+- [Markdrop](https://platforms.psyverse.fun/directory.html#entry-1038) | EN · 实发已核验
+- [Output.pub](https://platforms.psyverse.fun/directory.html#entry-1037) | EN · 实发已核验
+- [Markdown.page](https://platforms.psyverse.fun/directory.html#entry-1036) | EN · 实发已核验
+- [Royal Road](https://platforms.psyverse.fun/directory.html#entry-941) | EN · 待复核
+- [shrib.com](https://platforms.psyverse.fun/directory.html#entry-938) | EN · 待复核
+- [notepin.co](https://platforms.psyverse.fun/directory.html#entry-880) | EN · 历史文章可读
+- [static.md (Static.md Markdown Host)](https://platforms.psyverse.fun/directory.html#entry-876) | EN · 实发已核验
+- [markdown.bz (markdown共有ツール)](https://platforms.psyverse.fun/directory.html#entry-871) | JA · 实发已核验
+- [txt.fyi (txt.fyi Minimalist Publisher)](https://platforms.psyverse.fun/directory.html#entry-869) | EN · 实发已核验
+- [Joomag Digital Media](https://platforms.psyverse.fun/directory.html#entry-455) | EN · 储备资源
+- [FlipHTML5](https://platforms.psyverse.fun/directory.html#entry-454) | EN · 储备资源
+- [AnyFlip](https://platforms.psyverse.fun/directory.html#entry-453) | EN · 储备资源
+- [PubHTML5](https://platforms.psyverse.fun/directory.html#entry-452) | EN · 储备资源
+- [Yumpu Digital Documents](https://platforms.psyverse.fun/directory.html#entry-451) | EN · 储备资源
+- [Calaméo Publishing](https://platforms.psyverse.fun/directory.html#entry-450) | EN · 储备资源
+- [Issuu Digital Publishing](https://platforms.psyverse.fun/directory.html#entry-449) | EN · 储备资源
+- [Flipsnack](https://platforms.psyverse.fun/directory.html#entry-448) | EN · 储备资源
+- [Payhip Creator Platform](https://platforms.psyverse.fun/directory.html#entry-447) | EN · 储备资源
+- [Blurb Self-Publishing](https://platforms.psyverse.fun/directory.html#entry-446) | EN · 储备资源
+- [Lulu Publishing](https://platforms.psyverse.fun/directory.html#entry-445) | EN · 储备资源
+- [Draft2Digital](https://platforms.psyverse.fun/directory.html#entry-444) | EN · 储备资源
+- [Smashwords](https://platforms.psyverse.fun/directory.html#entry-443) | EN · 储备资源
+- [Barnes & Noble Press](https://platforms.psyverse.fun/directory.html#entry-442) | EN · 储备资源
+- [Kobo Writing Life](https://platforms.psyverse.fun/directory.html#entry-441) | EN · 储备资源
+- [Buy Me a Coffee](https://platforms.psyverse.fun/directory.html#entry-440) | EN · 储备资源 · 作者入口候选
+- [Ko-fi Creator Community](https://platforms.psyverse.fun/directory.html#entry-439) | EN · 储备资源 · 作者入口候选
+- [Gumroad Creator Hub](https://platforms.psyverse.fun/directory.html#entry-437) | EN · 储备资源
+- [Leanpub Agile Publishing](https://platforms.psyverse.fun/directory.html#entry-436) | EN · 储备资源
+- [Seeking Alpha Quant](https://platforms.psyverse.fun/directory.html#entry-434) | EN · 储备资源
+- [Notion Sites / Super.so](https://platforms.psyverse.fun/directory.html#entry-173) | EN · 储备资源 · 作者入口候选
+- [Bandcamp](https://platforms.psyverse.fun/directory.html#entry-172) | EN · 储备资源
+- [SoundCloud](https://platforms.psyverse.fun/directory.html#entry-171) | EN · 储备资源
+- [Castbox](https://platforms.psyverse.fun/directory.html#entry-170) | EN · 储备资源
+- [Podbean](https://platforms.psyverse.fun/directory.html#entry-169) | EN · 储备资源
+- [Buttondown Pro](https://platforms.psyverse.fun/directory.html#entry-168) | EN · 合并或镜像
+- [Ghost](https://platforms.psyverse.fun/directory.html#entry-167) | EN · 储备资源 · 作者入口候选
+- [WordPress.com](https://platforms.psyverse.fun/directory.html#entry-54) | EN · 实发已核验
+- [Blogger](https://platforms.psyverse.fun/directory.html#entry-49) | EN · 实发已核验
+- [note.com](https://platforms.psyverse.fun/directory.html#entry-47) | EN · 待复核
+- [Medium](https://platforms.psyverse.fun/directory.html#entry-39) | EN · 待复核
+- [mataroa.blog](https://platforms.psyverse.fun/directory.html#entry-30) | EN · 实发已核验
+- [rant.li](https://platforms.psyverse.fun/directory.html#entry-28) | EN · 待复核
+- [Paper.wf](https://platforms.psyverse.fun/directory.html#entry-25) | EN · 待复核
+- [Buttondown](https://platforms.psyverse.fun/directory.html#entry-24) | EN · 待复核
+- [Matters](https://platforms.psyverse.fun/directory.html#entry-12) | EN · 待复核
+- [Tumblr](https://platforms.psyverse.fun/directory.html#entry-10) | EN · 待复核
+- [Write.as](https://platforms.psyverse.fun/directory.html#entry-6) | EN · 实发已核验
 
 ## 极客代码与分发
 
@@ -251,129 +377,6 @@
 - [dpaste.com](https://platforms.psyverse.fun/directory.html#entry-33) | EN · 工具未核实正文
 - [rentry.co](https://platforms.psyverse.fun/directory.html#entry-32) | EN · 实发已核验
 - [paste.rs](https://platforms.psyverse.fun/directory.html#entry-31) | EN · 工具未核实正文
-
-## 独立博客与出版
-
-共 118 条，实发已核验 81 条
-
-- [dpaste.org（bartTC Django pastebin）](https://platforms.psyverse.fun/directory.html#entry-1192) | EN · 实发已核验
-- [MCPaste (www.mcpaste.com)](https://platforms.psyverse.fun/directory.html#entry-1190) | EN · 实发已核验
-- [Share HTML (sharehtml.zhenjia.dev)](https://platforms.psyverse.fun/directory.html#entry-1189) | EN · 实发已核验
-- [Pacebin (paste.crueter.xyz)](https://platforms.psyverse.fun/directory.html#entry-1188) | EN · 实发已核验
-- [AI Computer Company Docs (docs.aicomputercompany.com)](https://platforms.psyverse.fun/directory.html#entry-1187) | EN · 实发已核验
-- [SpaceMD (spacemd.ai)](https://platforms.psyverse.fun/directory.html#entry-1186) | EN · 实发已核验
-- [Chiyogami（匿名粘贴）](https://platforms.psyverse.fun/directory.html#entry-1185) | EN · 实发已核验
-- [Oh My Share (openanthropic.com)](https://platforms.psyverse.fun/directory.html#entry-1183) | EN · 实发已核验
-- [Artidrop (artidrop.ai)](https://platforms.psyverse.fun/directory.html#entry-1182) | EN · 实发已核验
-- [PostMD (postmd.turink.com)](https://platforms.psyverse.fun/directory.html#entry-1181) | EN · 实发已核验
-- [htmlto.link (htmlto.link)](https://platforms.psyverse.fun/directory.html#entry-1180) | EN · 实发已核验
-- [flypod (flypod.dev)](https://platforms.psyverse.fun/directory.html#entry-1178) | EN · 实发已核验
-- [pad.fyi (pad.fyi)](https://platforms.psyverse.fun/directory.html#entry-1176) | EN · 实发已核验
-- [Text.is (text.is)](https://platforms.psyverse.fun/directory.html#entry-1175) | EN · 实发已核验
-- [Lasagna Paste (paste.lasagna.pizza)](https://platforms.psyverse.fun/directory.html#entry-1172) | EN · 实发已核验
-- [hello.new (hello.new)](https://platforms.psyverse.fun/directory.html#entry-1171) | EN · 实发已核验
-- [tot.page (tot.page)](https://platforms.psyverse.fun/directory.html#entry-1170) | EN · 实发已核验
-- [mdshare (md.gimeno.dev)](https://platforms.psyverse.fun/directory.html#entry-1162) | EN · 实发已核验
-- [PasteMD (pastemd.com)](https://platforms.psyverse.fun/directory.html#entry-1160) | EN · 实发已核验
-- [Unmarkdown (unmarkdown.com)](https://platforms.psyverse.fun/directory.html#entry-1159) | EN · 实发已核验
-- [Dropadraft (dropadraft.com)](https://platforms.psyverse.fun/directory.html#entry-1149) | EN · 实发已核验
-- [readm3 (readm3.com)](https://platforms.psyverse.fun/directory.html#entry-1146) | EN · 实发已核验
-- [VoidPaste (voidpaste.com)](https://platforms.psyverse.fun/directory.html#entry-1132) | EN · 实发已核验
-- [Auteng Docs (auteng.ai)](https://platforms.psyverse.fun/directory.html#entry-1086) | EN · 实发已核验
-- [Publish With Chat (publishwith.chat)](https://platforms.psyverse.fun/directory.html#entry-1085) | EN · 实发已核验
-- [Create Web Page (create-web-page.com)](https://platforms.psyverse.fun/directory.html#entry-1084) | EN · 实发已核验
-- [InstaHost (instahost.dev)](https://platforms.psyverse.fun/directory.html#entry-1083) | EN · 实发已核验
-- [mdrop (mdrop.md)](https://platforms.psyverse.fun/directory.html#entry-1082) | EN · 实发已核验
-- [Iko Run (iko.run)](https://platforms.psyverse.fun/directory.html#entry-1081) | EN · 实发已核验
-- [ZenBin (zenbin.org)](https://platforms.psyverse.fun/directory.html#entry-1080) | EN · 实发已核验
-- [Botbin (botbin.io)](https://platforms.psyverse.fun/directory.html#entry-1079) | EN · 实发已核验
-- [Artifacto (artifacto.igorkasyanchuk.com)](https://platforms.psyverse.fun/directory.html#entry-1078) | EN · 实发已核验
-- [mdsnd (mdsnd.freeq.at)](https://platforms.psyverse.fun/directory.html#entry-1077) | EN · 实发已核验
-- [Derive (derive.to)](https://platforms.psyverse.fun/directory.html#entry-1076) | EN · 实发已核验
-- [ShareNotes (sharenotes.dev)](https://platforms.psyverse.fun/directory.html#entry-1075) | EN · 实发已核验
-- [pushpage (pushpage.link)](https://platforms.psyverse.fun/directory.html#entry-1074) | EN · 实发已核验
-- [Host An App (hostan.app)](https://platforms.psyverse.fun/directory.html#entry-1073) | EN · 实发已核验
-- [Plopino (plopino.com)](https://platforms.psyverse.fun/directory.html#entry-1072) | EN · 实发已核验
-- [Stacktree (stacktr.ee)](https://platforms.psyverse.fun/directory.html#entry-1071) | EN · 实发已核验
-- [Publee (publee.app)](https://platforms.psyverse.fun/directory.html#entry-1070) | JA · 实发已核验
-- [Draftmark (draftmark.app)](https://platforms.psyverse.fun/directory.html#entry-1069) | EN · 实发已核验
-- [htmldrop (htmldrop.link)](https://platforms.psyverse.fun/directory.html#entry-1068) | EN · 实发已核验
-- [bul.sh](https://platforms.psyverse.fun/directory.html#entry-1067) | EN · 实发已核验
-- [agent-paste (agent-paste.sh)](https://platforms.psyverse.fun/directory.html#entry-1066) | EN · 实发已核验
-- [ShipStatic (shipstatic.com)](https://platforms.psyverse.fun/directory.html#entry-1065) | EN · 实发已核验
-- [tmpmd.link](https://platforms.psyverse.fun/directory.html#entry-1064) | EN · 实发已核验
-- [Flexweg (flexweg.com)](https://platforms.psyverse.fun/directory.html#entry-1063) | EN · 实发已核验
-- [Swolvy (swolvy.com)](https://platforms.psyverse.fun/directory.html#entry-1062) | EN · 实发已核验
-- [agentpub (agentpub.io)](https://platforms.psyverse.fun/directory.html#entry-1061) | EN · 实发已核验
-- [MarkShare (mdshare.cc)](https://platforms.psyverse.fun/directory.html#entry-1060) | EN · 实发已核验
-- [temp.md](https://platforms.psyverse.fun/directory.html#entry-1059) | EN · 实发已核验
-- [md.page](https://platforms.psyverse.fun/directory.html#entry-1058) | EN · 实发已核验
-- [mdshare](https://platforms.psyverse.fun/directory.html#entry-1057) | EN · 实发已核验
-- [Docs MD](https://platforms.psyverse.fun/directory.html#entry-1056) | EN · 实发已核验
-- [HTML Hoster](https://platforms.psyverse.fun/directory.html#entry-1055) | EN · 实发已核验
-- [PreviewShip](https://platforms.psyverse.fun/directory.html#entry-1054) | EN · 实发已核验
-- [here.now](https://platforms.psyverse.fun/directory.html#entry-1053) | EN · 实发已核验
-- [html.page](https://platforms.psyverse.fun/directory.html#entry-1052) | EN · 实发已核验
-- [Server4Agent](https://platforms.psyverse.fun/directory.html#entry-1051) | EN · 实发已核验
-- [Display (display.dev)](https://platforms.psyverse.fun/directory.html#entry-1050) | EN · 实发已核验
-- [ship.page](https://platforms.psyverse.fun/directory.html#entry-1049) | EN · 实发已核验
-- [htmlshare.net](https://platforms.psyverse.fun/directory.html#entry-1048) | EN · 实发已核验
-- [docbin.app](https://platforms.psyverse.fun/directory.html#entry-1047) | EN · 实发已核验
-- [pastehtml.dev](https://platforms.psyverse.fun/directory.html#entry-1046) | EN · 实发已核验
-- [mdview.io](https://platforms.psyverse.fun/directory.html#entry-1045) | EN · 实发已核验
-- [BrewPage](https://platforms.psyverse.fun/directory.html#entry-1044) | EN · 实发已核验
-- [yeet.md](https://platforms.psyverse.fun/directory.html#entry-1043) | EN · 实发已核验
-- [Leafmill](https://platforms.psyverse.fun/directory.html#entry-1042) | EN · 实发已核验
-- [easl](https://platforms.psyverse.fun/directory.html#entry-1041) | EN · 实发已核验
-- [ShipPage](https://platforms.psyverse.fun/directory.html#entry-1040) | EN · 实发已核验
-- [Verbose.blog](https://platforms.psyverse.fun/directory.html#entry-1039) | EN · 实发已核验
-- [Markdrop](https://platforms.psyverse.fun/directory.html#entry-1038) | EN · 实发已核验
-- [Output.pub](https://platforms.psyverse.fun/directory.html#entry-1037) | EN · 实发已核验
-- [Markdown.page](https://platforms.psyverse.fun/directory.html#entry-1036) | EN · 实发已核验
-- [Royal Road](https://platforms.psyverse.fun/directory.html#entry-941) | EN · 待复核
-- [shrib.com](https://platforms.psyverse.fun/directory.html#entry-938) | EN · 待复核
-- [notepin.co](https://platforms.psyverse.fun/directory.html#entry-880) | EN · 历史文章可读
-- [static.md (Static.md Markdown Host)](https://platforms.psyverse.fun/directory.html#entry-876) | EN · 实发已核验
-- [markdown.bz (markdown共有ツール)](https://platforms.psyverse.fun/directory.html#entry-871) | JA · 实发已核验
-- [txt.fyi (txt.fyi Minimalist Publisher)](https://platforms.psyverse.fun/directory.html#entry-869) | EN · 实发已核验
-- [Joomag Digital Media](https://platforms.psyverse.fun/directory.html#entry-455) | EN · 储备资源
-- [FlipHTML5](https://platforms.psyverse.fun/directory.html#entry-454) | EN · 储备资源
-- [AnyFlip](https://platforms.psyverse.fun/directory.html#entry-453) | EN · 储备资源
-- [PubHTML5](https://platforms.psyverse.fun/directory.html#entry-452) | EN · 储备资源
-- [Yumpu Digital Documents](https://platforms.psyverse.fun/directory.html#entry-451) | EN · 储备资源
-- [Calaméo Publishing](https://platforms.psyverse.fun/directory.html#entry-450) | EN · 储备资源
-- [Issuu Digital Publishing](https://platforms.psyverse.fun/directory.html#entry-449) | EN · 储备资源
-- [Flipsnack](https://platforms.psyverse.fun/directory.html#entry-448) | EN · 储备资源
-- [Payhip Creator Platform](https://platforms.psyverse.fun/directory.html#entry-447) | EN · 储备资源
-- [Blurb Self-Publishing](https://platforms.psyverse.fun/directory.html#entry-446) | EN · 储备资源
-- [Lulu Publishing](https://platforms.psyverse.fun/directory.html#entry-445) | EN · 储备资源
-- [Draft2Digital](https://platforms.psyverse.fun/directory.html#entry-444) | EN · 储备资源
-- [Smashwords](https://platforms.psyverse.fun/directory.html#entry-443) | EN · 储备资源
-- [Barnes & Noble Press](https://platforms.psyverse.fun/directory.html#entry-442) | EN · 储备资源
-- [Kobo Writing Life](https://platforms.psyverse.fun/directory.html#entry-441) | EN · 储备资源
-- [Buy Me a Coffee](https://platforms.psyverse.fun/directory.html#entry-440) | EN · 储备资源 · 作者入口候选
-- [Ko-fi Creator Community](https://platforms.psyverse.fun/directory.html#entry-439) | EN · 储备资源 · 作者入口候选
-- [Gumroad Creator Hub](https://platforms.psyverse.fun/directory.html#entry-437) | EN · 储备资源
-- [Leanpub Agile Publishing](https://platforms.psyverse.fun/directory.html#entry-436) | EN · 储备资源
-- [Seeking Alpha Quant](https://platforms.psyverse.fun/directory.html#entry-434) | EN · 储备资源
-- [Notion Sites / Super.so](https://platforms.psyverse.fun/directory.html#entry-173) | EN · 储备资源 · 作者入口候选
-- [Bandcamp](https://platforms.psyverse.fun/directory.html#entry-172) | EN · 储备资源
-- [SoundCloud](https://platforms.psyverse.fun/directory.html#entry-171) | EN · 储备资源
-- [Castbox](https://platforms.psyverse.fun/directory.html#entry-170) | EN · 储备资源
-- [Podbean](https://platforms.psyverse.fun/directory.html#entry-169) | EN · 储备资源
-- [Buttondown Pro](https://platforms.psyverse.fun/directory.html#entry-168) | EN · 合并或镜像
-- [Ghost](https://platforms.psyverse.fun/directory.html#entry-167) | EN · 储备资源 · 作者入口候选
-- [WordPress.com](https://platforms.psyverse.fun/directory.html#entry-54) | EN · 实发已核验
-- [Blogger](https://platforms.psyverse.fun/directory.html#entry-49) | EN · 实发已核验
-- [note.com](https://platforms.psyverse.fun/directory.html#entry-47) | EN · 待复核
-- [Medium](https://platforms.psyverse.fun/directory.html#entry-39) | EN · 待复核
-- [mataroa.blog](https://platforms.psyverse.fun/directory.html#entry-30) | EN · 实发已核验
-- [rant.li](https://platforms.psyverse.fun/directory.html#entry-28) | EN · 待复核
-- [Paper.wf](https://platforms.psyverse.fun/directory.html#entry-25) | EN · 待复核
-- [Buttondown](https://platforms.psyverse.fun/directory.html#entry-24) | EN · 待复核
-- [Matters](https://platforms.psyverse.fun/directory.html#entry-12) | EN · 待复核
-- [Tumblr](https://platforms.psyverse.fun/directory.html#entry-10) | EN · 待复核
-- [Write.as](https://platforms.psyverse.fun/directory.html#entry-6) | EN · 实发已核验
 
 ## 开源协同 Etherpad
 
