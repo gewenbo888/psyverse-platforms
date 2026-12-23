@@ -1,14 +1,32 @@
 # Psyverse Platforms
 
-> 全球内容分发平台与创作者社区目录。截至 2026-12-23 14:20，目录共 1,202 条，分为 28 类。其中 169 条有新发布回执，且未登录时读到的正文与发布内容一致。
+> 全球内容分发平台与创作者社区目录。截至 2026-12-23 14:20，目录共 1,203 条，分为 28 类。其中 170 条有新发布回执，且未登录时读到的正文与发布内容一致。
 
 按发布渠道计数。不同站点托管的协作工具可分别核验，同一入口的镜像不重复计数。实发是累计记录，投稿权限和链接有效期可能变化。
 
-实发已核验 169 条，历史文章可读 2 条，辅助工具回读 293 条，工具未核实正文 101 条，合并或镜像 201 条，待复核 46 条，旧回执超期 98 条，储备资源 292 条。储备中含 39 个作者入口候选，尚未通过实发验证。
+实发已核验 170 条，历史文章可读 2 条，辅助工具回读 293 条，工具未核实正文 101 条，合并或镜像 201 条，待复核 46 条，旧回执超期 98 条，储备资源 292 条。储备中含 39 个作者入口候选，尚未通过实发验证。
 
 ## 查询与核验
 - [核验标准与历史回执](https://platforms.psyverse.fun/verification.html)
 - [平台搜索与筛选](https://platforms.psyverse.fun/)
+
+## 图库与设计
+
+共 13 条，实发已核验 1 条
+
+- [搜狐畅言图床（cy-pic.kuaizhan.com）](https://platforms.psyverse.fun/directory.html#entry-1203) | ZH · 实发已核验
+- [The League of Moveable Type](https://platforms.psyverse.fun/directory.html#entry-993) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 查看开源字体样张和排版示例。
+- [DaFont](https://platforms.psyverse.fun/directory.html#entry-992) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 按主题查找海报字体，注意区分个人使用和商业授权。
+- [Font Library](https://platforms.psyverse.fun/directory.html#entry-991) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 浏览字体家族和字样，核实嵌入与再分发许可。
+- [Google Fonts](https://platforms.psyverse.fun/directory.html#entry-990) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 按语言和字形预览字体，检查标题与正文字体搭配。
+- [Phosphor Icons](https://platforms.psyverse.fun/directory.html#entry-989) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 比较同一符号在不同字重和双色样式下的效果。
+- [Simple Icons](https://platforms.psyverse.fun/directory.html#entry-988) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 查找品牌标志的矢量版本与配色，另行核对商标规范。
+- [Heroicons](https://platforms.psyverse.fun/directory.html#entry-987) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 挑选轮廓或实心图标，复制 SVG 用于网页。
+- [Iconify](https://platforms.psyverse.fun/directory.html#entry-986) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 跨多个图标集搜索同一概念，对比造型和许可。
+- [Lucide](https://platforms.psyverse.fun/directory.html#entry-985) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 选择统一笔画的线性图标，调整尺寸和粗细。
+- [SVG Repo](https://platforms.psyverse.fun/directory.html#entry-984) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 按风格检索 SVG 图标，逐项查看许可证。
+- [Vecteezy](https://platforms.psyverse.fun/directory.html#entry-983) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 搜索矢量插画、照片和视频，按授权类型筛选。
+- [Unsplash](https://platforms.psyverse.fun/directory.html#entry-982) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 按场景和构图找照片，制作封面、分镜参考和情绪板。
 
 ## 极客代码与分发
 
@@ -805,23 +823,6 @@
 - [cgbookcase](https://platforms.psyverse.fun/directory.html#entry-996) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 按物体表面选择贴图，用于三维渲染。
 - [Poly Haven](https://platforms.psyverse.fun/directory.html#entry-995) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 寻找 HDRI 环境、模型和纹理，为场景搭建与布光做准备。
 - [ambientCG](https://platforms.psyverse.fun/directory.html#entry-994) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 按材质类别选择纹理、环境光贴图和模型。
-
-## 图库与设计
-
-共 12 条，实发已核验 0 条
-
-- [The League of Moveable Type](https://platforms.psyverse.fun/directory.html#entry-993) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 查看开源字体样张和排版示例。
-- [DaFont](https://platforms.psyverse.fun/directory.html#entry-992) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 按主题查找海报字体，注意区分个人使用和商业授权。
-- [Font Library](https://platforms.psyverse.fun/directory.html#entry-991) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 浏览字体家族和字样，核实嵌入与再分发许可。
-- [Google Fonts](https://platforms.psyverse.fun/directory.html#entry-990) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 按语言和字形预览字体，检查标题与正文字体搭配。
-- [Phosphor Icons](https://platforms.psyverse.fun/directory.html#entry-989) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 比较同一符号在不同字重和双色样式下的效果。
-- [Simple Icons](https://platforms.psyverse.fun/directory.html#entry-988) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 查找品牌标志的矢量版本与配色，另行核对商标规范。
-- [Heroicons](https://platforms.psyverse.fun/directory.html#entry-987) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 挑选轮廓或实心图标，复制 SVG 用于网页。
-- [Iconify](https://platforms.psyverse.fun/directory.html#entry-986) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 跨多个图标集搜索同一概念，对比造型和许可。
-- [Lucide](https://platforms.psyverse.fun/directory.html#entry-985) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 选择统一笔画的线性图标，调整尺寸和粗细。
-- [SVG Repo](https://platforms.psyverse.fun/directory.html#entry-984) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 按风格检索 SVG 图标，逐项查看许可证。
-- [Vecteezy](https://platforms.psyverse.fun/directory.html#entry-983) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 搜索矢量插画、照片和视频，按授权类型筛选。
-- [Unsplash](https://platforms.psyverse.fun/directory.html#entry-982) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 按场景和构图找照片，制作封面、分镜参考和情绪板。
 
 ## 影像素材
 
