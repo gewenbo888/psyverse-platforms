@@ -1,10 +1,10 @@
 # Psyverse Platforms
 
-> 全球内容分发平台与创作者社区目录。截至 2026-12-23 14:20，目录共 1,201 条，分为 28 类。其中 168 条有新发布回执，且未登录时读到的正文与发布内容一致。
+> 全球内容分发平台与创作者社区目录。截至 2026-12-23 14:20，目录共 1,202 条，分为 28 类。其中 169 条有新发布回执，且未登录时读到的正文与发布内容一致。
 
 按发布渠道计数。不同站点托管的协作工具可分别核验，同一入口的镜像不重复计数。实发是累计记录，投稿权限和链接有效期可能变化。
 
-实发已核验 168 条，历史文章可读 2 条，辅助工具回读 293 条，工具未核实正文 101 条，合并或镜像 201 条，待复核 46 条，旧回执超期 98 条，储备资源 292 条。储备中含 39 个作者入口候选，尚未通过实发验证。
+实发已核验 169 条，历史文章可读 2 条，辅助工具回读 293 条，工具未核实正文 101 条，合并或镜像 201 条，待复核 46 条，旧回执超期 98 条，储备资源 292 条。储备中含 39 个作者入口候选，尚未通过实发验证。
 
 ## 查询与核验
 - [核验标准与历史回执](https://platforms.psyverse.fun/verification.html)
@@ -12,8 +12,9 @@
 
 ## 极客代码与分发
 
-共 239 条，实发已核验 8 条
+共 240 条，实发已核验 9 条
 
+- [del.dog（Hastebin 实例）](https://platforms.psyverse.fun/directory.html#entry-1202) | EN · 实发已核验
 - [Snippets（Cloudflare Workers 粘贴站）](https://platforms.psyverse.fun/directory.html#entry-1201) | EN · 实发已核验
 - [DevBin（The Developer Den 粘贴站）](https://platforms.psyverse.fun/directory.html#entry-1200) | EN · 实发已核验
 - [AlmaLinux 官方 pinnwand](https://platforms.psyverse.fun/directory.html#entry-1196) | EN · 实发已核验
