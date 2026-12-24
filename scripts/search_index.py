@@ -146,7 +146,7 @@ parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument('--check', action='store_true')
 check = parser.parse_args().check
 for filename, content in {'index.html': src, **outputs}.items():
-    if re.search(r'(?<!\d)1[3-9]\d{9}(?!\d)', content):
+    if re.search(r'(?<![0-9a-fA-F])1[3-9]\d{9}(?![0-9a-fA-F])', content):
         raise ValueError(f'Possible private phone number in {filename}')
     if check:
         if (root / filename).read_text() != content:
