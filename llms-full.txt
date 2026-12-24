@@ -1,10 +1,10 @@
 # Psyverse Platforms
 
-> 全球内容分发平台与创作者社区目录。截至 2026-12-23 14:20，目录共 1,206 条，分为 28 类。其中 174 条有新发布回执，且未登录时读到的正文与发布内容一致。
+> 全球内容分发平台与创作者社区目录。截至 2026-12-23 14:20，目录共 1,206 条，分为 28 类。其中 153 条有新发布回执，且未登录时读到的正文与发布内容一致。
 
 按发布渠道计数。不同站点托管的协作工具可分别核验，同一入口的镜像不重复计数。实发是累计记录，投稿权限和链接有效期可能变化。
 
-实发已核验 174 条，历史文章可读 2 条，辅助工具回读 292 条，工具未核实正文 101 条，合并或镜像 201 条，待复核 46 条，旧回执超期 98 条，储备资源 292 条。储备中含 39 个作者入口候选，尚未通过实发验证。
+实发已核验 153 条，历史文章可读 2 条，辅助工具回读 292 条，工具未核实正文 101 条，合并或镜像 201 条，待复核 46 条，旧回执超期 119 条，储备资源 292 条。储备中含 39 个作者入口候选，尚未通过实发验证。
 
 ## 查询与核验
 - [核验标准与历史回执](https://platforms.psyverse.fun/verification.html)
@@ -257,7 +257,7 @@
 
 ## 独立博客与出版
 
-共 122 条，实发已核验 85 条
+共 122 条，实发已核验 70 条
 
 - [p.defau.lt（极简 pastebin）](https://platforms.psyverse.fun/directory.html#entry-1206) | EN · 实发已核验
 - [Prime Notepad 共享文本 (www.primenotepad.com/s)](https://platforms.psyverse.fun/directory.html#entry-1199) | EN · 实发已核验
@@ -287,50 +287,50 @@
 - [readm3 (readm3.com)](https://platforms.psyverse.fun/directory.html#entry-1146) | EN · 实发已核验
 - [VoidPaste (voidpaste.com)](https://platforms.psyverse.fun/directory.html#entry-1132) | EN · 实发已核验
 - [Auteng Docs (auteng.ai)](https://platforms.psyverse.fun/directory.html#entry-1086) | EN · 实发已核验
-- [Publish With Chat (publishwith.chat)](https://platforms.psyverse.fun/directory.html#entry-1085) | EN · 实发已核验
+- [Publish With Chat (publishwith.chat)](https://platforms.psyverse.fun/directory.html#entry-1085) | EN · 旧回执超期
 - [Create Web Page (create-web-page.com)](https://platforms.psyverse.fun/directory.html#entry-1084) | EN · 实发已核验
 - [InstaHost (instahost.dev)](https://platforms.psyverse.fun/directory.html#entry-1083) | EN · 实发已核验
-- [mdrop (mdrop.md)](https://platforms.psyverse.fun/directory.html#entry-1082) | EN · 实发已核验
+- [mdrop (mdrop.md)](https://platforms.psyverse.fun/directory.html#entry-1082) | EN · 旧回执超期
 - [Iko Run (iko.run)](https://platforms.psyverse.fun/directory.html#entry-1081) | EN · 实发已核验
 - [ZenBin (zenbin.org)](https://platforms.psyverse.fun/directory.html#entry-1080) | EN · 实发已核验
 - [Botbin (botbin.io)](https://platforms.psyverse.fun/directory.html#entry-1079) | EN · 实发已核验
 - [Artifacto (artifacto.igorkasyanchuk.com)](https://platforms.psyverse.fun/directory.html#entry-1078) | EN · 实发已核验
 - [mdsnd (mdsnd.freeq.at)](https://platforms.psyverse.fun/directory.html#entry-1077) | EN · 实发已核验
-- [Derive (derive.to)](https://platforms.psyverse.fun/directory.html#entry-1076) | EN · 实发已核验
+- [Derive (derive.to)](https://platforms.psyverse.fun/directory.html#entry-1076) | EN · 旧回执超期
 - [ShareNotes (sharenotes.dev)](https://platforms.psyverse.fun/directory.html#entry-1075) | EN · 实发已核验
-- [pushpage (pushpage.link)](https://platforms.psyverse.fun/directory.html#entry-1074) | EN · 实发已核验
+- [pushpage (pushpage.link)](https://platforms.psyverse.fun/directory.html#entry-1074) | EN · 旧回执超期
 - [Host An App (hostan.app)](https://platforms.psyverse.fun/directory.html#entry-1073) | EN · 实发已核验
 - [Plopino (plopino.com)](https://platforms.psyverse.fun/directory.html#entry-1072) | EN · 实发已核验
-- [Stacktree (stacktr.ee)](https://platforms.psyverse.fun/directory.html#entry-1071) | EN · 实发已核验
+- [Stacktree (stacktr.ee)](https://platforms.psyverse.fun/directory.html#entry-1071) | EN · 旧回执超期
 - [Publee (publee.app)](https://platforms.psyverse.fun/directory.html#entry-1070) | JA · 实发已核验
 - [Draftmark (draftmark.app)](https://platforms.psyverse.fun/directory.html#entry-1069) | EN · 实发已核验
 - [htmldrop (htmldrop.link)](https://platforms.psyverse.fun/directory.html#entry-1068) | EN · 实发已核验
 - [bul.sh](https://platforms.psyverse.fun/directory.html#entry-1067) | EN · 实发已核验
-- [agent-paste (agent-paste.sh)](https://platforms.psyverse.fun/directory.html#entry-1066) | EN · 实发已核验
-- [ShipStatic (shipstatic.com)](https://platforms.psyverse.fun/directory.html#entry-1065) | EN · 实发已核验
-- [tmpmd.link](https://platforms.psyverse.fun/directory.html#entry-1064) | EN · 实发已核验
+- [agent-paste (agent-paste.sh)](https://platforms.psyverse.fun/directory.html#entry-1066) | EN · 旧回执超期
+- [ShipStatic (shipstatic.com)](https://platforms.psyverse.fun/directory.html#entry-1065) | EN · 旧回执超期
+- [tmpmd.link](https://platforms.psyverse.fun/directory.html#entry-1064) | EN · 旧回执超期
 - [Flexweg (flexweg.com)](https://platforms.psyverse.fun/directory.html#entry-1063) | EN · 实发已核验
 - [Swolvy (swolvy.com)](https://platforms.psyverse.fun/directory.html#entry-1062) | EN · 实发已核验
-- [agentpub (agentpub.io)](https://platforms.psyverse.fun/directory.html#entry-1061) | EN · 实发已核验
+- [agentpub (agentpub.io)](https://platforms.psyverse.fun/directory.html#entry-1061) | EN · 旧回执超期
 - [MarkShare (mdshare.cc)](https://platforms.psyverse.fun/directory.html#entry-1060) | EN · 实发已核验
 - [temp.md](https://platforms.psyverse.fun/directory.html#entry-1059) | EN · 实发已核验
-- [md.page](https://platforms.psyverse.fun/directory.html#entry-1058) | EN · 实发已核验
+- [md.page](https://platforms.psyverse.fun/directory.html#entry-1058) | EN · 旧回执超期
 - [mdshare](https://platforms.psyverse.fun/directory.html#entry-1057) | EN · 实发已核验
 - [Docs MD](https://platforms.psyverse.fun/directory.html#entry-1056) | EN · 实发已核验
 - [HTML Hoster](https://platforms.psyverse.fun/directory.html#entry-1055) | EN · 实发已核验
 - [PreviewShip](https://platforms.psyverse.fun/directory.html#entry-1054) | EN · 实发已核验
-- [here.now](https://platforms.psyverse.fun/directory.html#entry-1053) | EN · 实发已核验
+- [here.now](https://platforms.psyverse.fun/directory.html#entry-1053) | EN · 旧回执超期
 - [html.page](https://platforms.psyverse.fun/directory.html#entry-1052) | EN · 实发已核验
-- [Server4Agent](https://platforms.psyverse.fun/directory.html#entry-1051) | EN · 实发已核验
+- [Server4Agent](https://platforms.psyverse.fun/directory.html#entry-1051) | EN · 旧回执超期
 - [Display (display.dev)](https://platforms.psyverse.fun/directory.html#entry-1050) | EN · 实发已核验
 - [ship.page](https://platforms.psyverse.fun/directory.html#entry-1049) | EN · 实发已核验
-- [htmlshare.net](https://platforms.psyverse.fun/directory.html#entry-1048) | EN · 实发已核验
+- [htmlshare.net](https://platforms.psyverse.fun/directory.html#entry-1048) | EN · 旧回执超期
 - [docbin.app](https://platforms.psyverse.fun/directory.html#entry-1047) | EN · 实发已核验
 - [pastehtml.dev](https://platforms.psyverse.fun/directory.html#entry-1046) | EN · 实发已核验
 - [mdview.io](https://platforms.psyverse.fun/directory.html#entry-1045) | EN · 实发已核验
 - [BrewPage](https://platforms.psyverse.fun/directory.html#entry-1044) | EN · 实发已核验
 - [yeet.md](https://platforms.psyverse.fun/directory.html#entry-1043) | EN · 实发已核验
-- [Leafmill](https://platforms.psyverse.fun/directory.html#entry-1042) | EN · 实发已核验
+- [Leafmill](https://platforms.psyverse.fun/directory.html#entry-1042) | EN · 旧回执超期
 - [easl](https://platforms.psyverse.fun/directory.html#entry-1041) | EN · 实发已核验
 - [ShipPage](https://platforms.psyverse.fun/directory.html#entry-1040) | EN · 实发已核验
 - [Verbose.blog](https://platforms.psyverse.fun/directory.html#entry-1039) | EN · 实发已核验
@@ -380,15 +380,15 @@
 - [Buttondown](https://platforms.psyverse.fun/directory.html#entry-24) | EN · 待复核
 - [Matters](https://platforms.psyverse.fun/directory.html#entry-12) | EN · 待复核
 - [Tumblr](https://platforms.psyverse.fun/directory.html#entry-10) | EN · 待复核
-- [Write.as](https://platforms.psyverse.fun/directory.html#entry-6) | EN · 实发已核验
+- [Write.as](https://platforms.psyverse.fun/directory.html#entry-6) | EN · 旧回执超期
 
 ## 图库与设计
 
-共 15 条，实发已核验 3 条
+共 15 条，实发已核验 2 条
 
 - [Imgur（全球最大图床）](https://platforms.psyverse.fun/directory.html#entry-1205) | EN · 实发已核验
 - [BeeImg（免费图床）](https://platforms.psyverse.fun/directory.html#entry-1204) | EN · 实发已核验
-- [搜狐畅言图床（cy-pic.kuaizhan.com）](https://platforms.psyverse.fun/directory.html#entry-1203) | ZH · 实发已核验
+- [搜狐畅言图床（cy-pic.kuaizhan.com）](https://platforms.psyverse.fun/directory.html#entry-1203) | ZH · 旧回执超期
 - [The League of Moveable Type](https://platforms.psyverse.fun/directory.html#entry-993) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 查看开源字体样张和排版示例。
 - [DaFont](https://platforms.psyverse.fun/directory.html#entry-992) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 按主题查找海报字体，注意区分个人使用和商业授权。
 - [Font Library](https://platforms.psyverse.fun/directory.html#entry-991) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 浏览字体家族和字样，核实嵌入与再分发许可。
@@ -404,7 +404,7 @@
 
 ## 开源协同 Etherpad
 
-共 247 条，实发已核验 18 条
+共 247 条，实发已核验 17 条
 
 - [Odoo Community Etherpad (pad.odoo-community.org)](https://platforms.psyverse.fun/directory.html#entry-1191) | EN · 实发已核验
 - [Etherpad · Distrilab (pad.distrilab.fr)](https://platforms.psyverse.fun/directory.html#entry-1179) | FR · 实发已核验
@@ -422,7 +422,7 @@
 - [Etherpad · unserpad.de](https://platforms.psyverse.fun/directory.html#entry-1152) | DE · 实发已核验
 - [Etherpad · scribora.co](https://platforms.psyverse.fun/directory.html#entry-1151) | EN · 实发已核验
 - [Etherpad · pads.ccc-ch.ch](https://platforms.psyverse.fun/directory.html#entry-1150) | DE · 实发已核验
-- [Etherpad · pad.churchx.de](https://platforms.psyverse.fun/directory.html#entry-1134) | DE · 实发已核验
+- [Etherpad · pad.churchx.de](https://platforms.psyverse.fun/directory.html#entry-1134) | DE · 旧回执超期
 - [Etherpad · pad.michalon.eu](https://platforms.psyverse.fun/directory.html#entry-1133) | FR · 实发已核验
 - [hedgedoc.c3d2.de](https://platforms.psyverse.fun/directory.html#entry-927) | DE · 工具未核实正文
 - [pad.ini.hu-berlin.de](https://platforms.psyverse.fun/directory.html#entry-926) | DE · 辅助工具回读
@@ -696,7 +696,7 @@
 
 ## 欧洲协作节点
 
-共 50 条，实发已核验 50 条
+共 50 条，实发已核验 46 条
 
 - [CodiMD · codimd.pirati.cz（Czech Pirate Party）](https://platforms.psyverse.fun/directory.html#entry-1155) | EN · 实发已核验
 - [HedgeDoc · md.cccgoe.de（CCC Göttingen）](https://platforms.psyverse.fun/directory.html#entry-1148) | DE · 实发已核验
@@ -707,7 +707,7 @@
 - [Etherpad · pad.yanapak.org](https://platforms.psyverse.fun/directory.html#entry-1130) | EN · 实发已核验
 - [Etherpad · pad.xpub.nl](https://platforms.psyverse.fun/directory.html#entry-1129) | NL · 实发已核验
 - [Etherpad · pad.sysdream.com](https://platforms.psyverse.fun/directory.html#entry-1128) | EN · 实发已核验
-- [Etherpad · pad.snailbox.de](https://platforms.psyverse.fun/directory.html#entry-1127) | DE · 实发已核验
+- [Etherpad · pad.snailbox.de](https://platforms.psyverse.fun/directory.html#entry-1127) | DE · 旧回执超期
 - [Etherpad · pad.portal.fzs.de](https://platforms.psyverse.fun/directory.html#entry-1126) | DE · 实发已核验
 - [Etherpad · pad.snowdrift.coop](https://platforms.psyverse.fun/directory.html#entry-1125) | EN · 实发已核验
 - [Etherpad · pad.pirateparty.org.au](https://platforms.psyverse.fun/directory.html#entry-1124) | EN · 实发已核验
@@ -729,7 +729,7 @@
 - [Etherpad · pad-public.etsi.org](https://platforms.psyverse.fun/directory.html#entry-1108) | EN · 实发已核验
 - [Etherpad · pad.aktivistisch.de](https://platforms.psyverse.fun/directory.html#entry-1107) | DE · 实发已核验
 - [Etherpad · p.p-node.org](https://platforms.psyverse.fun/directory.html#entry-1106) | EN · 实发已核验
-- [Etherpad · hil-etherpad-01.hawk.de](https://platforms.psyverse.fun/directory.html#entry-1105) | DE · 实发已核验
+- [Etherpad · hil-etherpad-01.hawk.de](https://platforms.psyverse.fun/directory.html#entry-1105) | DE · 旧回执超期
 - [Etherpad · etherpad.th-brandenburg.de](https://platforms.psyverse.fun/directory.html#entry-1104) | DE · 实发已核验
 - [Etherpad · fb.forma2plus.com](https://platforms.psyverse.fun/directory.html#entry-1103) | EN · 实发已核验
 - [Etherpad · etherpad02.univie.ac.at](https://platforms.psyverse.fun/directory.html#entry-1102) | DE · 实发已核验
@@ -743,10 +743,10 @@
 - [Etherpad · etherpad.k2-jugend.de](https://platforms.psyverse.fun/directory.html#entry-1094) | DE · 实发已核验
 - [Etherpad · etherpad.khsb-berlin.de](https://platforms.psyverse.fun/directory.html#entry-1093) | DE · 实发已核验
 - [Etherpad · etherpad.mtcloud.org](https://platforms.psyverse.fun/directory.html#entry-1092) | EN · 实发已核验
-- [Etherpad · etherpad.intelec.uni-passau.de](https://platforms.psyverse.fun/directory.html#entry-1091) | DE · 实发已核验
+- [Etherpad · etherpad.intelec.uni-passau.de](https://platforms.psyverse.fun/directory.html#entry-1091) | DE · 旧回执超期
 - [Etherpad · etherpad.fachschaften.rwth-aachen.de](https://platforms.psyverse.fun/directory.html#entry-1090) | DE · 实发已核验
 - [Etherpad · etherpad.jr286.net](https://platforms.psyverse.fun/directory.html#entry-1089) | EN · 实发已核验
-- [Etherpad · etherpad.europa-uni.de](https://platforms.psyverse.fun/directory.html#entry-1088) | DE · 实发已核验
+- [Etherpad · etherpad.europa-uni.de](https://platforms.psyverse.fun/directory.html#entry-1088) | DE · 旧回执超期
 - [Etherpad · bstest-rmq.biz-suite.de](https://platforms.psyverse.fun/directory.html#entry-1087) | DE · 实发已核验
 
 ## 文化与文献
