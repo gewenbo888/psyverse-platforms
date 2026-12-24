@@ -1,14 +1,316 @@
 # Psyverse Platforms
 
-> 全球内容分发平台与创作者社区目录。截至 2026-12-23 14:20，目录共 1,206 条，分为 28 类。其中 153 条有新发布回执，且未登录时读到的正文与发布内容一致。
+> 全球内容分发平台与创作者社区目录。截至 2026-12-23 14:20，目录共 1,256 条，分为 28 类。其中 203 条有新发布回执，且未登录时读到的正文与发布内容一致。
 
 按发布渠道计数。不同站点托管的协作工具可分别核验，同一入口的镜像不重复计数。实发是累计记录，投稿权限和链接有效期可能变化。
 
-实发已核验 153 条，历史文章可读 2 条，辅助工具回读 292 条，工具未核实正文 101 条，合并或镜像 201 条，待复核 46 条，旧回执超期 119 条，储备资源 292 条。储备中含 39 个作者入口候选，尚未通过实发验证。
+实发已核验 203 条，历史文章可读 2 条，辅助工具回读 292 条，工具未核实正文 101 条，合并或镜像 201 条，待复核 46 条，旧回执超期 119 条，储备资源 292 条。储备中含 39 个作者入口候选，尚未通过实发验证。
 
 ## 查询与核验
 - [核验标准与历史回执](https://platforms.psyverse.fun/verification.html)
 - [平台搜索与筛选](https://platforms.psyverse.fun/)
+
+## 开源协同 Etherpad
+
+共 297 条，实发已核验 67 条
+
+- [Etherpad · pad.ticoop.fr](https://platforms.psyverse.fun/directory.html#entry-1257) | FR · 实发已核验
+- [Etherpad · yopad.eu](https://platforms.psyverse.fun/directory.html#entry-1256) | EN · 实发已核验
+- [Etherpad · pad.constantvzw.org](https://platforms.psyverse.fun/directory.html#entry-1255) | EN · 实发已核验
+- [Etherpad · pad.oercamp.de](https://platforms.psyverse.fun/directory.html#entry-1254) | DE · 实发已核验
+- [Etherpad · pad.linuxhotel.de](https://platforms.psyverse.fun/directory.html#entry-1253) | DE · 实发已核验
+- [Etherpad · pad.pad.land](https://platforms.psyverse.fun/directory.html#entry-1252) | EN · 实发已核验
+- [Etherpad · pad.hadoly.fr](https://platforms.psyverse.fun/directory.html#entry-1251) | FR · 实发已核验
+- [Etherpad · pad.sfconservancy.org](https://platforms.psyverse.fun/directory.html#entry-1250) | EN · 实发已核验
+- [Etherpad · pad.tr0llhoehle.de](https://platforms.psyverse.fun/directory.html#entry-1249) | DE · 实发已核验
+- [Etherpad · pad.april.org](https://platforms.psyverse.fun/directory.html#entry-1248) | EN · 实发已核验
+- [Etherpad · etherpad.mit.edu](https://platforms.psyverse.fun/directory.html#entry-1247) | EN · 实发已核验
+- [Etherpad · pad.underworld.fr](https://platforms.psyverse.fun/directory.html#entry-1246) | FR · 实发已核验
+- [Etherpad · etherpad.th-luebeck.de](https://platforms.psyverse.fun/directory.html#entry-1245) | DE · 实发已核验
+- [Etherpad · pad.linux07.fr](https://platforms.psyverse.fun/directory.html#entry-1244) | FR · 实发已核验
+- [Etherpad · etherpad.appcivist.org](https://platforms.psyverse.fun/directory.html#entry-1243) | EN · 实发已核验
+- [Etherpad · etherpad.hsnr.de](https://platforms.psyverse.fun/directory.html#entry-1242) | DE · 实发已核验
+- [Etherpad · pad.devloprog.org](https://platforms.psyverse.fun/directory.html#entry-1241) | DE · 实发已核验
+- [Etherpad · pad.totalism.org](https://platforms.psyverse.fun/directory.html#entry-1240) | EN · 实发已核验
+- [Etherpad · pad.carpentries.org](https://platforms.psyverse.fun/directory.html#entry-1239) | EN · 实发已核验
+- [Etherpad · pad.archive.pixelache.ac](https://platforms.psyverse.fun/directory.html#entry-1238) | EN · 实发已核验
+- [Etherpad · pad.futuretic.fr](https://platforms.psyverse.fun/directory.html#entry-1237) | FR · 实发已核验
+- [Etherpad · pad.fs.tum.de](https://platforms.psyverse.fun/directory.html#entry-1236) | DE · 实发已核验
+- [Etherpad · pad.elearning.uni-bremen.de](https://platforms.psyverse.fun/directory.html#entry-1235) | DE · 实发已核验
+- [Etherpad · pad.vmk.zhdk.ch](https://platforms.psyverse.fun/directory.html#entry-1234) | DE · 实发已核验
+- [Etherpad · pad.ccc-mannheim.de](https://platforms.psyverse.fun/directory.html#entry-1233) | DE · 实发已核验
+- [Etherpad · pad.fridaysforfuture.is](https://platforms.psyverse.fun/directory.html#entry-1232) | FR · 实发已核验
+- [Etherpad · etherpad.integrations.element.io](https://platforms.psyverse.fun/directory.html#entry-1231) | EN · 实发已核验
+- [Etherpad · pad.graz.social](https://platforms.psyverse.fun/directory.html#entry-1230) | EN · 实发已核验
+- [Etherpad · magicboard.in](https://platforms.psyverse.fun/directory.html#entry-1229) | EN · 实发已核验
+- [Etherpad · etherpad.rezo-rm.fr](https://platforms.psyverse.fun/directory.html#entry-1228) | FR · 实发已核验
+- [Etherpad · pads.domainepublic.net](https://platforms.psyverse.fun/directory.html#entry-1227) | EN · 实发已核验
+- [Etherpad · etherpad.fh-brandenburg.de](https://platforms.psyverse.fun/directory.html#entry-1226) | DE · 实发已核验
+- [Etherpad · magicboard.in](https://platforms.psyverse.fun/directory.html#entry-1225) | EN · 实发已核验
+- [Etherpad · cryptpad.uni-due.de](https://platforms.psyverse.fun/directory.html#entry-1224) | DE · 实发已核验
+- [Etherpad · cryptpad.uni-duisburg-essen.de](https://platforms.psyverse.fun/directory.html#entry-1223) | DE · 实发已核验
+- [Etherpad · static.34.47.12.49.clients.your-server.de](https://platforms.psyverse.fun/directory.html#entry-1222) | DE · 实发已核验
+- [Etherpad · defective.work](https://platforms.psyverse.fun/directory.html#entry-1221) | EN · 实发已核验
+- [Etherpad · etherpad.uni-duisburg-essen.de](https://platforms.psyverse.fun/directory.html#entry-1220) | DE · 实发已核验
+- [Etherpad · tools.netuk.org](https://platforms.psyverse.fun/directory.html#entry-1219) | EN · 实发已核验
+- [Etherpad · vps.kolleegium.ch](https://platforms.psyverse.fun/directory.html#entry-1218) | DE · 实发已核验
+- [Etherpad · vps-b5e73e59.vps.ovh.us](https://platforms.psyverse.fun/directory.html#entry-1217) | FR · 实发已核验
+- [Etherpad · drafts.sgeconsulting.com](https://platforms.psyverse.fun/directory.html#entry-1216) | EN · 实发已核验
+- [Etherpad · pads.hillhacks.in](https://platforms.psyverse.fun/directory.html#entry-1215) | EN · 实发已核验
+- [Etherpad · iepad.ntu.edu.sg](https://platforms.psyverse.fun/directory.html#entry-1214) | EN · 实发已核验
+- [Etherpad · etherpad.f-si.org](https://platforms.psyverse.fun/directory.html#entry-1213) | EN · 实发已核验
+- [Etherpad · static.13.7.27.37.clients.your-server.de](https://platforms.psyverse.fun/directory.html#entry-1212) | DE · 实发已核验
+- [Etherpad · os042.os.ic.unicamp.br](https://platforms.psyverse.fun/directory.html#entry-1211) | EN · 实发已核验
+- [Etherpad · pad.rz.tu-ilmenau.de](https://platforms.psyverse.fun/directory.html#entry-1210) | DE · 实发已核验
+- [Etherpad · plant.dead.garden](https://platforms.psyverse.fun/directory.html#entry-1209) | DE · 实发已核验
+- [Etherpad · usys-client201.ethz.ch](https://platforms.psyverse.fun/directory.html#entry-1208) | DE · 实发已核验
+- [Odoo Community Etherpad (pad.odoo-community.org)](https://platforms.psyverse.fun/directory.html#entry-1191) | EN · 实发已核验
+- [Etherpad · Distrilab (pad.distrilab.fr)](https://platforms.psyverse.fun/directory.html#entry-1179) | FR · 实发已核验
+- [Etherpad · D-INFK ETH Zürich (etherpad.inf.ethz.ch)](https://platforms.psyverse.fun/directory.html#entry-1177) | DE · 实发已核验
+- [Etherpad · Lleialtat Santsenca (pad.lleialtat.cat)](https://platforms.psyverse.fun/directory.html#entry-1169) | ES · 实发已核验
+- [Etherpad · Critical Publishing (pad.criticalpublishing.ch)](https://platforms.psyverse.fun/directory.html#entry-1168) | DE · 实发已核验
+- [Etherpad · pad.actin.cn](https://platforms.psyverse.fun/directory.html#entry-1167) | ZH · 实发已核验
+- [Etherpad · Padding Piratensommer (pad.piratensommer.de)](https://platforms.psyverse.fun/directory.html#entry-1164) | DE · 实发已核验
+- [Etherpad · ButterPad (pad.buttercontent.com)](https://platforms.psyverse.fun/directory.html#entry-1163) | EN · 实发已核验
+- [Etherpad · pad.o-e-r.de](https://platforms.psyverse.fun/directory.html#entry-1161) | DE · 实发已核验
+- [Etherpad · pad.indie.host](https://platforms.psyverse.fun/directory.html#entry-1157) | FR · 实发已核验
+- [Etherpad · pad.eigenlab.org](https://platforms.psyverse.fun/directory.html#entry-1156) | EN · 实发已核验
+- [Etherpad · pads.brainstore.com](https://platforms.psyverse.fun/directory.html#entry-1154) | EN · 实发已核验
+- [Etherpad · pad.die-partei.net](https://platforms.psyverse.fun/directory.html#entry-1153) | DE · 实发已核验
+- [Etherpad · unserpad.de](https://platforms.psyverse.fun/directory.html#entry-1152) | DE · 实发已核验
+- [Etherpad · scribora.co](https://platforms.psyverse.fun/directory.html#entry-1151) | EN · 实发已核验
+- [Etherpad · pads.ccc-ch.ch](https://platforms.psyverse.fun/directory.html#entry-1150) | DE · 实发已核验
+- [Etherpad · pad.churchx.de](https://platforms.psyverse.fun/directory.html#entry-1134) | DE · 旧回执超期
+- [Etherpad · pad.michalon.eu](https://platforms.psyverse.fun/directory.html#entry-1133) | FR · 实发已核验
+- [hedgedoc.c3d2.de](https://platforms.psyverse.fun/directory.html#entry-927) | DE · 工具未核实正文
+- [pad.ini.hu-berlin.de](https://platforms.psyverse.fun/directory.html#entry-926) | DE · 辅助工具回读
+- [pad.queerweg.de](https://platforms.psyverse.fun/directory.html#entry-925) | DE · 辅助工具回读
+- [pad.godot.foundation](https://platforms.psyverse.fun/directory.html#entry-924) | EN · 辅助工具回读
+- [pad.yeswiki.net](https://platforms.psyverse.fun/directory.html#entry-923) | EN · 辅助工具回读
+- [pad.apps.mzclp.de](https://platforms.psyverse.fun/directory.html#entry-922) | DE · 辅助工具回读
+- [ep.mafiasi.de](https://platforms.psyverse.fun/directory.html#entry-921) | DE · 辅助工具回读
+- [pad.wechange.de](https://platforms.psyverse.fun/directory.html#entry-920) | DE · 辅助工具回读
+- [pad.technikkultur-erfurt.de](https://platforms.psyverse.fun/directory.html#entry-919) | DE · 辅助工具回读
+- [pad.ghlm.fr](https://platforms.psyverse.fun/directory.html#entry-918) | FR · 辅助工具回读
+- [etherpad.bildung-rp.de](https://platforms.psyverse.fun/directory.html#entry-917) | DE · 辅助工具回读
+- [inetpad.informatik.htw-dresden.de](https://platforms.psyverse.fun/directory.html#entry-916) | DE · 辅助工具回读
+- [pad.philipphinz.eu](https://platforms.psyverse.fun/directory.html#entry-915) | EN · 辅助工具回读
+- [epad-1rz.itmz.hs-rm.de](https://platforms.psyverse.fun/directory.html#entry-914) | DE · 辅助工具回读
+- [pad.dresi.wtf](https://platforms.psyverse.fun/directory.html#entry-913) | EN · 辅助工具回读
+- [pad.quarterm.de](https://platforms.psyverse.fun/directory.html#entry-912) | DE · 辅助工具回读
+- [ipad.informatik.htw-dresden.de](https://platforms.psyverse.fun/directory.html#entry-911) | DE · 辅助工具回读
+- [pad-test.someserver.de](https://platforms.psyverse.fun/directory.html#entry-910) | DE · 辅助工具回读
+- [pad.rpi-virtuell.de](https://platforms.psyverse.fun/directory.html#entry-909) | DE · 辅助工具回读
+- [etherpad.servus.at](https://platforms.psyverse.fun/directory.html#entry-908) | DE · 辅助工具回读
+- [pad.parley.be](https://platforms.psyverse.fun/directory.html#entry-907) | EN · 辅助工具回读
+- [etherpad.studiumdigitale.uni-frankfurt.de](https://platforms.psyverse.fun/directory.html#entry-906) | DE · 辅助工具回读
+- [etherpad.eloc-www.uni-wuppertal.de](https://platforms.psyverse.fun/directory.html#entry-905) | DE · 辅助工具回读
+- [pad.workshopproject.wiki](https://platforms.psyverse.fun/directory.html#entry-904) | EN · 辅助工具回读
+- [pad.pnpde.social](https://platforms.psyverse.fun/directory.html#entry-903) | EN · 辅助工具回读
+- [pad.yauter.net](https://platforms.psyverse.fun/directory.html#entry-902) | EN · 辅助工具回读
+- [etherpad.i0.tf](https://platforms.psyverse.fun/directory.html#entry-901) | EN · 辅助工具回读
+- [pad.tyk.nu](https://platforms.psyverse.fun/directory.html#entry-900) | EN · 辅助工具回读
+- [pad.fs-et.de](https://platforms.psyverse.fun/directory.html#entry-899) | DE · 辅助工具回读
+- [etherpad.in2p3.fr](https://platforms.psyverse.fun/directory.html#entry-898) | FR · 辅助工具回读
+- [planning.allisrael.news](https://platforms.psyverse.fun/directory.html#entry-897) | EN · 辅助工具回读
+- [lw-pad.hosting.uni-hildesheim.de](https://platforms.psyverse.fun/directory.html#entry-896) | DE · 辅助工具回读
+- [etherpad.ibn.ie](https://platforms.psyverse.fun/directory.html#entry-895) | EN · 辅助工具回读
+- [etherpad.janun.de](https://platforms.psyverse.fun/directory.html#entry-894) | DE · 辅助工具回读
+- [etherpad-7wlje-u40674.vm.elestio.app](https://platforms.psyverse.fun/directory.html#entry-893) | EN · 辅助工具回读
+- [pad.elumeo.com](https://platforms.psyverse.fun/directory.html#entry-892) | EN · 辅助工具回读
+- [etherpad.blablalinux.be](https://platforms.psyverse.fun/directory.html#entry-891) | EN · 工具未核实正文
+- [coolguycolin.duckdns.org](https://platforms.psyverse.fun/directory.html#entry-890) | EN · 辅助工具回读
+- [etherpad.biz-suite.io](https://platforms.psyverse.fun/directory.html#entry-889) | EN · 辅助工具回读
+- [notes.openmrs.org](https://platforms.psyverse.fun/directory.html#entry-888) | EN · 辅助工具回读
+- [etherpad.ecedon.uni-oldenburg.de](https://platforms.psyverse.fun/directory.html#entry-887) | DE · 辅助工具回读
+- [etherpad.canvas.sfu.ca](https://platforms.psyverse.fun/directory.html#entry-886) | EN · 辅助工具回读
+- [giapad.dev.mur.at](https://platforms.psyverse.fun/directory.html#entry-885) | DE · 辅助工具回读
+- [etherpad-new.its.sfu.ca](https://platforms.psyverse.fun/directory.html#entry-884) | EN · 辅助工具回读
+- [pad.r010.space](https://platforms.psyverse.fun/directory.html#entry-883) | EN · 辅助工具回读
+- [etherpad.mnag.ch](https://platforms.psyverse.fun/directory.html#entry-882) | EN · 辅助工具回读
+- [pads.relearn.be](https://platforms.psyverse.fun/directory.html#entry-881) | EN · 辅助工具回读
+- [pad.gfsc.community (Geeks for Social Change HedgeDoc)](https://platforms.psyverse.fun/directory.html#entry-875) | EN · 辅助工具回读
+- [etherpad.coachzone.info (CoachZone Etherpad)](https://platforms.psyverse.fun/directory.html#entry-873) | DE · 辅助工具回读
+- [pad.lenfant.eu (L'Enfant Etherpad)](https://platforms.psyverse.fun/directory.html#entry-872) | FR · 辅助工具回读
+- [ether.kp-idvs.de (Ko-Pad Etherpad)](https://platforms.psyverse.fun/directory.html#entry-870) | DE · 辅助工具回读
+- [pad.ea.rkmuc.de (Rotes Kreuz München Etherpad)](https://platforms.psyverse.fun/directory.html#entry-867) | DE · 辅助工具回读
+- [pad.ffdus.de (Freifunk Düsseldorf Etherpad)](https://platforms.psyverse.fun/directory.html#entry-866) | DE · 辅助工具回读
+- [pad.webconex.io (Webconex Pad Etherpad)](https://platforms.psyverse.fun/directory.html#entry-865) | FR · 辅助工具回读
+- [etherpad.studicloud.uni-rostock.de (Uni Rostock StudiCloud Etherpad)](https://platforms.psyverse.fun/directory.html#entry-864) | DE · 辅助工具回读
+- [epad.hs-rm.de (HS RheinMain Etherpad)](https://platforms.psyverse.fun/directory.html#entry-863) | DE · 辅助工具回读
+- [pad.kmz-hok.de (KMZ Hohenlohekreis Etherpad)](https://platforms.psyverse.fun/directory.html#entry-862) | DE · 辅助工具回读
+- [pad.kolleegium.ch (Kolleegium Schweiz Etherpad)](https://platforms.psyverse.fun/directory.html#entry-861) | DE · 辅助工具回读
+- [pad.opentechstrategies.com (Open Tech Strategies Etherpad)](https://platforms.psyverse.fun/directory.html#entry-860) | EN · 工具未核实正文
+- [pad.paul.zhdk.ch (ZHdK Etherpad Paul)](https://platforms.psyverse.fun/directory.html#entry-858) | DE · 辅助工具回读
+- [pad.gym-hartberg.ac.at (GymPad Hartberg)](https://platforms.psyverse.fun/directory.html#entry-857) | DE · 辅助工具回读
+- [pad.leiden.digital (Leiden Digital Etherpad)](https://platforms.psyverse.fun/directory.html#entry-855) | NL · 辅助工具回读
+- [e-learning.iww.thm.de (THM Etherpad)](https://platforms.psyverse.fun/directory.html#entry-852) | DE · 辅助工具回读
+- [pad.sesamath.net (Sésamath Etherpad)](https://platforms.psyverse.fun/directory.html#entry-851) | FR · 辅助工具回读
+- [pad.inf.re (Inf.re Etherpad)](https://platforms.psyverse.fun/directory.html#entry-849) | FR · 辅助工具回读
+- [pad.drk-education.de (DRK Education Etherpad)](https://platforms.psyverse.fun/directory.html#entry-848) | DE · 辅助工具回读
+- [etherpad.avf-works.de (AVF Works Etherpad)](https://platforms.psyverse.fun/directory.html#entry-846) | DE · 辅助工具回读
+- [etherpad.ag-technik.de (AG-Technik Etherpad)](https://platforms.psyverse.fun/directory.html#entry-845) | DE · 辅助工具回读
+- [etherpad.spracheninstitut.eu (Spracheninstitut Etherpad)](https://platforms.psyverse.fun/directory.html#entry-843) | DE · 辅助工具回读
+- [etherpad.hawk.de (HAWK Hochschule Etherpad)](https://platforms.psyverse.fun/directory.html#entry-842) | DE · 辅助工具回读
+- [etherpad.dialogueperspectives.org (Dialogue Perspectives Etherpad)](https://platforms.psyverse.fun/directory.html#entry-840) | EN · 辅助工具回读
+- [ep.ilias.aekwl.de (ÄKWL ILIAS Etherpad)](https://platforms.psyverse.fun/directory.html#entry-839) | DE · 辅助工具回读
+- [ieddocs.ethz.ch (ETH Zürich IED Etherpad)](https://platforms.psyverse.fun/directory.html#entry-838) | DE · 辅助工具回读
+- [etherpad.lernplattform.fah.nrw.de (FAH NRW Etherpad)](https://platforms.psyverse.fun/directory.html#entry-837) | DE · 辅助工具回读
+- [pad.schmid-translations.com (Schriftdolmetschpad)](https://platforms.psyverse.fun/directory.html#entry-834) | DE · 辅助工具回读
+- [pad.elearningdienst.de (elearningdienst.de Etherpad)](https://platforms.psyverse.fun/directory.html#entry-825) | DE · 辅助工具回读
+- [etherpad.develop-modular.com (think modular Etherpad)](https://platforms.psyverse.fun/directory.html#entry-824) | EN · 辅助工具回读
+- [pad.ppdelft.nl (Piratenpartij Delft Pad)](https://platforms.psyverse.fun/directory.html#entry-823) | NL · 辅助工具回读
+- [etherpad.specerijen.space (Specerijen Etherpad)](https://platforms.psyverse.fun/directory.html#entry-819) | NL · 辅助工具回读
+- [abc.daten-sauer.de (Daten-Sauer Etherpad)](https://platforms.psyverse.fun/directory.html#entry-817) | DE · 辅助工具回读
+- [pad-legacy.someserver.de (Someserver Legacy Etherpad)](https://platforms.psyverse.fun/directory.html#entry-816) | DE · 辅助工具回读
+- [pad.mikjaer.com (Mikjaer Etherpad)](https://platforms.psyverse.fun/directory.html#entry-815) | EN · 辅助工具回读
+- [doc.oro-soft.com (Oro-soft Etherpad)](https://platforms.psyverse.fun/directory.html#entry-814) | EN · 辅助工具回读
+- [etherpad.meier-tkn.de (Meier-TKN Etherpad)](https://platforms.psyverse.fun/directory.html#entry-813) | DE · 辅助工具回读
+- [etherpad.core.boruapps.com (BoruApps Etherpad)](https://platforms.psyverse.fun/directory.html#entry-812) | EN · 辅助工具回读
+- [etherpad.immersyv.com (FPOV Immersyv Etherpad)](https://platforms.psyverse.fun/directory.html#entry-811) | EN · 辅助工具回读
+- [collab.csslabdev.com (CSSLabDev Etherpad)](https://platforms.psyverse.fun/directory.html#entry-810) | EN · 辅助工具回读
+- [pad.resecurity.com (ReSecurity ThePad Etherpad)](https://platforms.psyverse.fun/directory.html#entry-809) | EN · 辅助工具回读
+- [pad.eja-aalen.de (EJA-Etherpad Evangelisches Jugendwerk Bezirk Aalen)](https://platforms.psyverse.fun/directory.html#entry-808) | DE · 辅助工具回读
+- [etherpad.debalance.de (Debalance.de Etherpad)](https://platforms.psyverse.fun/directory.html#entry-807) | DE · 辅助工具回读
+- [pad.cryptler.com (Cryptler Pads Etherpad)](https://platforms.psyverse.fun/directory.html#entry-806) | EN · 辅助工具回读
+- [pad.confederationpaysanne.fr (Confédération Paysanne Etherpad)](https://platforms.psyverse.fun/directory.html#entry-803) | FR · 辅助工具回读
+- [pad.void.gr (Voidpad Etherpad)](https://platforms.psyverse.fun/directory.html#entry-802) | EL · 辅助工具回读
+- [pad.mikutano.co.tz (eMikutano-Pad Tanzania Etherpad)](https://platforms.psyverse.fun/directory.html#entry-801) | SW · 辅助工具回读
+- [etherpad.lkcamp.dev (LKCAMP Brazil Etherpad)](https://platforms.psyverse.fun/directory.html#entry-800) | PT · 辅助工具回读
+- [pad.demokratische-ki.de (Demokratische KI Etherpad)](https://platforms.psyverse.fun/directory.html#entry-798) | DE · 辅助工具回读
+- [etherpad.hackersanddesigners.nl (Hackers & Designers Etherpad)](https://platforms.psyverse.fun/directory.html#entry-797) | NL · 辅助工具回读
+- [pad.jnnk.uber.space (Jnnk Uberspace Etherpad)](https://platforms.psyverse.fun/directory.html#entry-792) | DE · 辅助工具回读
+- [tinycolab.com (Tiny Colab Etherpad)](https://platforms.psyverse.fun/directory.html#entry-791) | EN · 辅助工具回读
+- [pad.netuk.org (NetUK Etherpad)](https://platforms.psyverse.fun/directory.html#entry-790) | EN · 辅助工具回读
+- [e.opnxng.com (Opnxng Notes Etherpad)](https://platforms.psyverse.fun/directory.html#entry-789) | EN · 辅助工具回读
+- [pad.pirateparty.gr (Pirate Party Greece Etherpad)](https://platforms.psyverse.fun/directory.html#entry-788) | EL · 辅助工具回读
+- [pads.gi.de (Gesellschaft für Informatik Etherpad)](https://platforms.psyverse.fun/directory.html#entry-787) | DE · 辅助工具回读
+- [pad.finf.uni-hannover.de (Uni Hannover HedgeDoc)](https://platforms.psyverse.fun/directory.html#entry-783) | DE · 辅助工具回读
+- [pad.htugraz.at (HTU Graz Etherpad)](https://platforms.psyverse.fun/directory.html#entry-782) | DE · 辅助工具回读
+- [etherpad.uni-due.de (Universität Duisburg-Essen Etherpad)](https://platforms.psyverse.fun/directory.html#entry-781) | DE · 辅助工具回读
+- [gms-sulzbach.cc (GMS Sulzbach Etherpad)](https://platforms.psyverse.fun/directory.html#entry-780) | DE · 辅助工具回读
+- [search.2gdigital.com (2G Digital Etherpad)](https://platforms.psyverse.fun/directory.html#entry-779) | EN · 辅助工具回读
+- [pad.vistream.online (ViStreamPad Etherpad)](https://platforms.psyverse.fun/directory.html#entry-778) | DE · 辅助工具回读
+- [etherpad.futurecampus.eu (FutureCampus EU Etherpad)](https://platforms.psyverse.fun/directory.html#entry-777) | EN · 辅助工具回读
+- [digitalhomesteading.net (Digital Homesteading Etherpad)](https://platforms.psyverse.fun/directory.html#entry-776) | EN · 辅助工具回读
+- [btrvx174.rz.uni-bayreuth.de (Universität Bayreuth Etherpad)](https://platforms.psyverse.fun/directory.html#entry-775) | DE · 辅助工具回读
+- [etherpad.uni-wuppertal.de (Universität Wuppertal Etherpad)](https://platforms.psyverse.fun/directory.html#entry-774) | DE · 辅助工具回读
+- [write.udk-berlin.de (UdK Berlin Etherpad)](https://platforms.psyverse.fun/directory.html#entry-773) | DE · 辅助工具回读
+- [543976.xyz (My Etherpad Server)](https://platforms.psyverse.fun/directory.html#entry-771) | EN · 辅助工具回读
+- [ether.migula.net (Migula.net Etherpad)](https://platforms.psyverse.fun/directory.html#entry-770) | EN · 辅助工具回读
+- [etherpad.rs-kru.de (RS-Kru Etherpad)](https://platforms.psyverse.fun/directory.html#entry-769) | DE · 辅助工具回读
+- [etherpad.greylightprojects.org (Greylight Projects Etherpad)](https://platforms.psyverse.fun/directory.html#entry-768) | EN · 辅助工具回读
+- [etherpad.apps.itanord.de (ITAnord Etherpad)](https://platforms.psyverse.fun/directory.html#entry-767) | DE · 辅助工具回读
+- [etherpad.nvltt.eu (NVLTT EU Etherpad)](https://platforms.psyverse.fun/directory.html#entry-754) | EN · 辅助工具回读
+- [etherpad.beginnen.org (Angepasste Computertechnik Etherpad)](https://platforms.psyverse.fun/directory.html#entry-751) | DE · 辅助工具回读
+- [etherpad.apps.in-ulm.de (IN-ULM e.V. Etherpad)](https://platforms.psyverse.fun/directory.html#entry-749) | DE · 辅助工具回读
+- [etherpad.unredacted.org (Unredacted.org Etherpad)](https://platforms.psyverse.fun/directory.html#entry-748) | EN · 辅助工具回读
+- [etherpad.gemeinschaftsredaktion.de (Gemeinschaftsredaktion Etherpad)](https://platforms.psyverse.fun/directory.html#entry-747) | DE · 辅助工具回读
+- [notes.dw.tools (Datawrapper Notes Etherpad)](https://platforms.psyverse.fun/directory.html#entry-745) | EN · 辅助工具回读
+- [pad.schovat.net (Schovat.net Etherpad)](https://platforms.psyverse.fun/directory.html#entry-744) | EN · 辅助工具回读
+- [etherpad.juhokusti.fi (Horghpad Etherpad)](https://platforms.psyverse.fun/directory.html#entry-743) | EN · 辅助工具回读
+- [pad.xes.cat (XES Catalunya Etherpad)](https://platforms.psyverse.fun/directory.html#entry-740) | ES · 辅助工具回读
+- [etherpad.thesharez.one (TheSharez Etherpad)](https://platforms.psyverse.fun/directory.html#entry-738) | EN · 辅助工具回读
+- [etherpad.indieweb.org (IndieWeb Etherpad)](https://platforms.psyverse.fun/directory.html#entry-737) | EN · 辅助工具回读
+- [epad.schule.social (schule.social Etherpad)](https://platforms.psyverse.fun/directory.html#entry-736) | DE · 辅助工具回读
+- [etherpad.visio.core-us.fr (Core-US France Etherpad)](https://platforms.psyverse.fun/directory.html#entry-735) | FR · 辅助工具回读
+- [etherpad.systeme-e.de (Evangelische Medienarbeit Etherpad)](https://platforms.psyverse.fun/directory.html#entry-734) | DE · 辅助工具回读
+- [etherpad.n33.eu (n33.eu Etherpad)](https://platforms.psyverse.fun/directory.html#entry-732) | DE · 辅助工具回读
+- [pad.gerade.org (Gerade.org Etherpad)](https://platforms.psyverse.fun/directory.html#entry-729) | DE · 辅助工具回读
+- [etherpad.uschool.vn (uSchool Vietnam Etherpad)](https://platforms.psyverse.fun/directory.html#entry-726) | VI · 辅助工具回读
+- [pad.energie-partagee.org (Énergie Partagée Etherpad)](https://platforms.psyverse.fun/directory.html#entry-725) | FR · 辅助工具回读
+- [ether.infho.eu (InfHo Etherpad)](https://platforms.psyverse.fun/directory.html#entry-723) | DE · 辅助工具回读
+- [pad.fsfw-dresden.de (FSFW Dresden Etherpad)](https://platforms.psyverse.fun/directory.html#entry-722) | DE · 辅助工具回读
+- [pad.anjara.eu (Anjara Etherpad)](https://platforms.psyverse.fun/directory.html#entry-715) | FR · 工具未核实正文
+- [pad.redcubesummer.de (RedCubeSummer Etherpad)](https://platforms.psyverse.fun/directory.html#entry-714) | DE · 辅助工具回读
+- [pad.i2e.fsr.haw-hamburg.de (HAW Hamburg FSR I2E Etherpad)](https://platforms.psyverse.fun/directory.html#entry-709) | DE · 辅助工具回读
+- [pad.die-linke.cloud (Die Linke Cloud Etherpad)](https://platforms.psyverse.fun/directory.html#entry-707) | DE · 辅助工具回读
+- [etherpad.geschwinder.net (Geschwinder Etherpad)](https://platforms.psyverse.fun/directory.html#entry-706) | DE · 辅助工具回读
+- [pad.computhings.be (Computhings Etherpad)](https://platforms.psyverse.fun/directory.html#entry-700) | FR · 辅助工具回读
+- [devpad.moodle.org (Moodle DevPad Etherpad)](https://platforms.psyverse.fun/directory.html#entry-699) | EN · 辅助工具回读
+- [pad.jel.gay (Jel.gay Etherpad)](https://platforms.psyverse.fun/directory.html#entry-695) | EN · 辅助工具回读
+- [pad.paulstefan.de (PaulStefan Etherpad)](https://platforms.psyverse.fun/directory.html#entry-694) | DE · 辅助工具回读
+- [pads.osp.kitchen (OSP's Etherpad)](https://platforms.psyverse.fun/directory.html#entry-677) | EN · 辅助工具回读
+- [etherpad.gorans.org (Goran's Etherpad)](https://platforms.psyverse.fun/directory.html#entry-676) | EN · 辅助工具回读
+- [etherpad.ops.uvlists.org (UVlists.org Etherpad)](https://platforms.psyverse.fun/directory.html#entry-674) | EN · 辅助工具回读
+- [pad.fablab-neuenstadt.de (FabLab Neuenstadt Etherpad)](https://platforms.psyverse.fun/directory.html#entry-673) | DE · 辅助工具回读
+- [pad.filai.re (Filai Réunion Etherpad)](https://platforms.psyverse.fun/directory.html#entry-671) | FR · 辅助工具回读
+- [notes.ohie.org (OpenHIE Notes Etherpad)](https://platforms.psyverse.fun/directory.html#entry-670) | EN · 辅助工具回读
+- [notes.sh0rt.si (Sh0rt.si Notes Etherpad)](https://platforms.psyverse.fun/directory.html#entry-665) | EN · 辅助工具回读
+- [pad.telepono.info (Telepono Etherpad)](https://platforms.psyverse.fun/directory.html#entry-664) | EN · 辅助工具回读
+- [pad.lfavole.fr (Lfavole France Etherpad)](https://platforms.psyverse.fun/directory.html#entry-662) | FR · 辅助工具回读
+- [etherpad.its.sfu.ca (SFU ITS Etherpad)](https://platforms.psyverse.fun/directory.html#entry-661) | EN · 工具未核实正文
+- [etherpad.bastli.ethz.ch (Bastli ETH Zürich Etherpad)](https://platforms.psyverse.fun/directory.html#entry-660) | DE · 工具未核实正文
+- [pads.univ-grenoble-alpes.fr (Etherpad UGA)](https://platforms.psyverse.fun/directory.html#entry-659) | FR · 辅助工具回读
+- [pad.kmz-emmendingen.de (KMZ Emmendingen Etherpad)](https://platforms.psyverse.fun/directory.html#entry-656) | DE · 辅助工具回读
+- [pads.congresodelospueblos.net (El Etherpad del C d P)](https://platforms.psyverse.fun/directory.html#entry-655) | ES · 辅助工具回读
+- [pad.solidaires35.fr (Pads Solidaires 35 Etherpad)](https://platforms.psyverse.fun/directory.html#entry-654) | FR · 辅助工具回读
+- [etherpad.communitydata.science (Community Data Science Etherpad)](https://platforms.psyverse.fun/directory.html#entry-652) | EN · 辅助工具回读
+- [pad.gattini.ninja (Gattini Ninja Etherpad)](https://platforms.psyverse.fun/directory.html#entry-649) | EN · 辅助工具回读
+- [etherpad.osuosl.org (OSUOSL Etherpad)](https://platforms.psyverse.fun/directory.html#entry-646) | EN · 辅助工具回读
+- [pad.efn.no (EFN Norway Etherpad)](https://platforms.psyverse.fun/directory.html#entry-637) | EN · 辅助工具回读
+- [hedgedoc.ffmuc.net (FFMUC HedgeDoc)](https://platforms.psyverse.fun/directory.html#entry-629) | DE · 辅助工具回读
+- [pad.etherpad.org (Etherpad Official)](https://platforms.psyverse.fun/directory.html#entry-628) | EN · 辅助工具回读
+- [etherpad.lfnetworking.org (LFN Etherpad)](https://platforms.psyverse.fun/directory.html#entry-623) | EN · 辅助工具回读
+- [tourbe.es (Tourbe.es Etherpad)](https://platforms.psyverse.fun/directory.html#entry-620) | ES · 辅助工具回读
+- [pad.labjor.unicamp.br (Labjor Unicamp)](https://platforms.psyverse.fun/directory.html#entry-619) | PT · 辅助工具回读
+- [pad.lassul.us (lassul.us HedgeDoc)](https://platforms.psyverse.fun/directory.html#entry-608) | EN · 辅助工具回读
+- [md.ccc-mannheim.de (CCC Mannheim)](https://platforms.psyverse.fun/directory.html#entry-605) | DE · 辅助工具回读
+- [md.warpzone.ms (Warpzone Münster)](https://platforms.psyverse.fun/directory.html#entry-604) | DE · 辅助工具回读
+- [md.darmstadt.ccc.de (CCC Darmstadt)](https://platforms.psyverse.fun/directory.html#entry-602) | DE · 工具未核实正文
+- [md.coredump.ch (Coredump Hackerspace)](https://platforms.psyverse.fun/directory.html#entry-601) | DE · 辅助工具回读
+- [pad.allmende.io (Allmende Pads)](https://platforms.psyverse.fun/directory.html#entry-599) | DE · 辅助工具回读
+- [pad.mittelab.org (Mittelab Trieste)](https://platforms.psyverse.fun/directory.html#entry-598) | IT · 辅助工具回读
+- [pad.unistra.fr (Université de Strasbourg)](https://platforms.psyverse.fun/directory.html#entry-597) | FR · 辅助工具回读
+- [etherpad.fsmpi.rwth-aachen.de (RWTH Aachen FSMPI)](https://platforms.psyverse.fun/directory.html#entry-596) | DE · 辅助工具回读
+- [pad.crans.org (Crans ENS Paris-Saclay)](https://platforms.psyverse.fun/directory.html#entry-595) | FR · 辅助工具回读
+- [etherpad.asta.rwth-aachen.de (RWTH Aachen AStA)](https://platforms.psyverse.fun/directory.html#entry-594) | DE · 辅助工具回读
+- [pad.attraktor.org (Attraktor Hamburg)](https://platforms.psyverse.fun/directory.html#entry-592) | DE · 辅助工具回读
+- [pad.fablab-nuernberg.de (FabLab Nürnberg)](https://platforms.psyverse.fun/directory.html#entry-591) | DE · 辅助工具回读
+- [pad.k-space.ee (k-space.ee Tallinn)](https://platforms.psyverse.fun/directory.html#entry-590) | EN · 辅助工具回读
+- [pad.bitlair.nl (Bitlair Amersfoort)](https://platforms.psyverse.fun/directory.html#entry-589) | NL · 辅助工具回读
+- [pad.techinc.nl (TechInc Amsterdam)](https://platforms.psyverse.fun/directory.html#entry-588) | NL · 辅助工具回读
+- [pad.fixme.ch (Fixme Hackerspace)](https://platforms.psyverse.fun/directory.html#entry-587) | FR · 辅助工具回读
+- [pad.toolbox-bodensee.de (Toolbox Bodensee e.V.)](https://platforms.psyverse.fun/directory.html#entry-586) | DE · 辅助工具回读
+- [pad.in-berlin.de (IN-Berlin e.V.)](https://platforms.psyverse.fun/directory.html#entry-585) | DE · 辅助工具回读
+- [pad.kbu.freifunk.net (Freifunk KBU)](https://platforms.psyverse.fun/directory.html#entry-584) | DE · 辅助工具回读
+- [pad.un-hack-bar.de (UN-Hack-Bar)](https://platforms.psyverse.fun/directory.html#entry-582) | DE · 辅助工具回读
+- [pad.hacksaar.de (HackSaar)](https://platforms.psyverse.fun/directory.html#entry-581) | DE · 辅助工具回读
+- [pad.freeshell.de](https://platforms.psyverse.fun/directory.html#entry-575) | DE · 辅助工具回读
+- [pad.milkywan.fr (MilkyPad)](https://platforms.psyverse.fun/directory.html#entry-574) | FR · 辅助工具回读
+- [pads.aliens-lyon.fr (AliENS ENS Lyon)](https://platforms.psyverse.fun/directory.html#entry-573) | FR · 辅助工具回读
+- [pad.asta.uni-luebeck.de](https://platforms.psyverse.fun/directory.html#entry-567) | DE · 辅助工具回读
+- [pad.kmz-tbb.de](https://platforms.psyverse.fun/directory.html#entry-566) | DE · 辅助工具回读
+- [pad.adminforge.de](https://platforms.psyverse.fun/directory.html#entry-532) | DE · 辅助工具回读
+- [pad.ubports.com](https://platforms.psyverse.fun/directory.html#entry-527) | EN · 辅助工具回读
+- [etherpad.opendev.org](https://platforms.psyverse.fun/directory.html#entry-525) | EN · 辅助工具回读
+- [pad.fachschaften.org](https://platforms.psyverse.fun/directory.html#entry-519) | DE · 辅助工具回读
+- [etherpad.opensuse.org](https://platforms.psyverse.fun/directory.html#entry-516) | EN · 辅助工具回读
+- [pad.freifunk-stuttgart.de](https://platforms.psyverse.fun/directory.html#entry-94) | DE · 辅助工具回读
+- [pad.sindominio.net](https://platforms.psyverse.fun/directory.html#entry-93) | ES · 辅助工具回读
+- [etherpad.pp-international.net](https://platforms.psyverse.fun/directory.html#entry-92) | EN · 辅助工具回读
+- [pad.piratenpartei.at](https://platforms.psyverse.fun/directory.html#entry-91) | DE · 辅助工具回读
+- [pad.puscii.nl](https://platforms.psyverse.fun/directory.html#entry-90) | NL · 工具未核实正文
+- [pad.parinux.org](https://platforms.psyverse.fun/directory.html#entry-88) | FR · 辅助工具回读
+- [pad.coagul.org](https://platforms.psyverse.fun/directory.html#entry-87) | FR · 辅助工具回读
+- [pad.libre-service.eu](https://platforms.psyverse.fun/directory.html#entry-86) | FR · 辅助工具回读
+- [pad.tetalab.org](https://platforms.psyverse.fun/directory.html#entry-85) | FR · 辅助工具回读
+- [pad.stratum0.org](https://platforms.psyverse.fun/directory.html#entry-83) | DE · 辅助工具回读
+- [pad.kaz.bzh](https://platforms.psyverse.fun/directory.html#entry-82) | FR · 辅助工具回读
+- [pad.picasoft.net](https://platforms.psyverse.fun/directory.html#entry-81) | FR · 辅助工具回读
+- [pad.infini.fr](https://platforms.psyverse.fun/directory.html#entry-80) | FR · 辅助工具回读
+- [pad.sans-nuage.fr](https://platforms.psyverse.fun/directory.html#entry-79) | FR · 辅助工具回读
+- [pad.lqdn.fr](https://platforms.psyverse.fun/directory.html#entry-78) | FR · 辅助工具回读
+- [pad.colibris-outilslibres.org](https://platforms.psyverse.fun/directory.html#entry-77) | FR · 辅助工具回读
+- [pad.gresille.org](https://platforms.psyverse.fun/directory.html#entry-76) | FR · 辅助工具回读
+- [pad.tetaneutral.net](https://platforms.psyverse.fun/directory.html#entry-75) | FR · 辅助工具回读
+- [annuel.framapad.org](https://platforms.psyverse.fun/directory.html#entry-74) | FR · 辅助工具回读
+- [pad.chapril.org](https://platforms.psyverse.fun/directory.html#entry-73) | FR · 辅助工具回读
+- [board.net](https://platforms.psyverse.fun/directory.html#entry-72) | EN · 辅助工具回读
+- [pad.disroot.org](https://platforms.psyverse.fun/directory.html#entry-69) | EN · 辅助工具回读
+- [pad.systemli.org](https://platforms.psyverse.fun/directory.html#entry-68) | EN · 工具未核实正文
+- [etherpad.wikimedia.org](https://platforms.psyverse.fun/directory.html#entry-67) | EN · 工具未核实正文
+- [pad.riseup.net](https://platforms.psyverse.fun/directory.html#entry-66) | EN · 工具未核实正文
 
 ## 极客代码与分发
 
@@ -401,258 +703,6 @@
 - [SVG Repo](https://platforms.psyverse.fun/directory.html#entry-984) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 按风格检索 SVG 图标，逐项查看许可证。
 - [Vecteezy](https://platforms.psyverse.fun/directory.html#entry-983) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 搜索矢量插画、照片和视频，按授权类型筛选。
 - [Unsplash](https://platforms.psyverse.fun/directory.html#entry-982) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 按场景和构图找照片，制作封面、分镜参考和情绪板。
-
-## 开源协同 Etherpad
-
-共 247 条，实发已核验 17 条
-
-- [Odoo Community Etherpad (pad.odoo-community.org)](https://platforms.psyverse.fun/directory.html#entry-1191) | EN · 实发已核验
-- [Etherpad · Distrilab (pad.distrilab.fr)](https://platforms.psyverse.fun/directory.html#entry-1179) | FR · 实发已核验
-- [Etherpad · D-INFK ETH Zürich (etherpad.inf.ethz.ch)](https://platforms.psyverse.fun/directory.html#entry-1177) | DE · 实发已核验
-- [Etherpad · Lleialtat Santsenca (pad.lleialtat.cat)](https://platforms.psyverse.fun/directory.html#entry-1169) | ES · 实发已核验
-- [Etherpad · Critical Publishing (pad.criticalpublishing.ch)](https://platforms.psyverse.fun/directory.html#entry-1168) | DE · 实发已核验
-- [Etherpad · pad.actin.cn](https://platforms.psyverse.fun/directory.html#entry-1167) | ZH · 实发已核验
-- [Etherpad · Padding Piratensommer (pad.piratensommer.de)](https://platforms.psyverse.fun/directory.html#entry-1164) | DE · 实发已核验
-- [Etherpad · ButterPad (pad.buttercontent.com)](https://platforms.psyverse.fun/directory.html#entry-1163) | EN · 实发已核验
-- [Etherpad · pad.o-e-r.de](https://platforms.psyverse.fun/directory.html#entry-1161) | DE · 实发已核验
-- [Etherpad · pad.indie.host](https://platforms.psyverse.fun/directory.html#entry-1157) | FR · 实发已核验
-- [Etherpad · pad.eigenlab.org](https://platforms.psyverse.fun/directory.html#entry-1156) | EN · 实发已核验
-- [Etherpad · pads.brainstore.com](https://platforms.psyverse.fun/directory.html#entry-1154) | EN · 实发已核验
-- [Etherpad · pad.die-partei.net](https://platforms.psyverse.fun/directory.html#entry-1153) | DE · 实发已核验
-- [Etherpad · unserpad.de](https://platforms.psyverse.fun/directory.html#entry-1152) | DE · 实发已核验
-- [Etherpad · scribora.co](https://platforms.psyverse.fun/directory.html#entry-1151) | EN · 实发已核验
-- [Etherpad · pads.ccc-ch.ch](https://platforms.psyverse.fun/directory.html#entry-1150) | DE · 实发已核验
-- [Etherpad · pad.churchx.de](https://platforms.psyverse.fun/directory.html#entry-1134) | DE · 旧回执超期
-- [Etherpad · pad.michalon.eu](https://platforms.psyverse.fun/directory.html#entry-1133) | FR · 实发已核验
-- [hedgedoc.c3d2.de](https://platforms.psyverse.fun/directory.html#entry-927) | DE · 工具未核实正文
-- [pad.ini.hu-berlin.de](https://platforms.psyverse.fun/directory.html#entry-926) | DE · 辅助工具回读
-- [pad.queerweg.de](https://platforms.psyverse.fun/directory.html#entry-925) | DE · 辅助工具回读
-- [pad.godot.foundation](https://platforms.psyverse.fun/directory.html#entry-924) | EN · 辅助工具回读
-- [pad.yeswiki.net](https://platforms.psyverse.fun/directory.html#entry-923) | EN · 辅助工具回读
-- [pad.apps.mzclp.de](https://platforms.psyverse.fun/directory.html#entry-922) | DE · 辅助工具回读
-- [ep.mafiasi.de](https://platforms.psyverse.fun/directory.html#entry-921) | DE · 辅助工具回读
-- [pad.wechange.de](https://platforms.psyverse.fun/directory.html#entry-920) | DE · 辅助工具回读
-- [pad.technikkultur-erfurt.de](https://platforms.psyverse.fun/directory.html#entry-919) | DE · 辅助工具回读
-- [pad.ghlm.fr](https://platforms.psyverse.fun/directory.html#entry-918) | FR · 辅助工具回读
-- [etherpad.bildung-rp.de](https://platforms.psyverse.fun/directory.html#entry-917) | DE · 辅助工具回读
-- [inetpad.informatik.htw-dresden.de](https://platforms.psyverse.fun/directory.html#entry-916) | DE · 辅助工具回读
-- [pad.philipphinz.eu](https://platforms.psyverse.fun/directory.html#entry-915) | EN · 辅助工具回读
-- [epad-1rz.itmz.hs-rm.de](https://platforms.psyverse.fun/directory.html#entry-914) | DE · 辅助工具回读
-- [pad.dresi.wtf](https://platforms.psyverse.fun/directory.html#entry-913) | EN · 辅助工具回读
-- [pad.quarterm.de](https://platforms.psyverse.fun/directory.html#entry-912) | DE · 辅助工具回读
-- [ipad.informatik.htw-dresden.de](https://platforms.psyverse.fun/directory.html#entry-911) | DE · 辅助工具回读
-- [pad-test.someserver.de](https://platforms.psyverse.fun/directory.html#entry-910) | DE · 辅助工具回读
-- [pad.rpi-virtuell.de](https://platforms.psyverse.fun/directory.html#entry-909) | DE · 辅助工具回读
-- [etherpad.servus.at](https://platforms.psyverse.fun/directory.html#entry-908) | DE · 辅助工具回读
-- [pad.parley.be](https://platforms.psyverse.fun/directory.html#entry-907) | EN · 辅助工具回读
-- [etherpad.studiumdigitale.uni-frankfurt.de](https://platforms.psyverse.fun/directory.html#entry-906) | DE · 辅助工具回读
-- [etherpad.eloc-www.uni-wuppertal.de](https://platforms.psyverse.fun/directory.html#entry-905) | DE · 辅助工具回读
-- [pad.workshopproject.wiki](https://platforms.psyverse.fun/directory.html#entry-904) | EN · 辅助工具回读
-- [pad.pnpde.social](https://platforms.psyverse.fun/directory.html#entry-903) | EN · 辅助工具回读
-- [pad.yauter.net](https://platforms.psyverse.fun/directory.html#entry-902) | EN · 辅助工具回读
-- [etherpad.i0.tf](https://platforms.psyverse.fun/directory.html#entry-901) | EN · 辅助工具回读
-- [pad.tyk.nu](https://platforms.psyverse.fun/directory.html#entry-900) | EN · 辅助工具回读
-- [pad.fs-et.de](https://platforms.psyverse.fun/directory.html#entry-899) | DE · 辅助工具回读
-- [etherpad.in2p3.fr](https://platforms.psyverse.fun/directory.html#entry-898) | FR · 辅助工具回读
-- [planning.allisrael.news](https://platforms.psyverse.fun/directory.html#entry-897) | EN · 辅助工具回读
-- [lw-pad.hosting.uni-hildesheim.de](https://platforms.psyverse.fun/directory.html#entry-896) | DE · 辅助工具回读
-- [etherpad.ibn.ie](https://platforms.psyverse.fun/directory.html#entry-895) | EN · 辅助工具回读
-- [etherpad.janun.de](https://platforms.psyverse.fun/directory.html#entry-894) | DE · 辅助工具回读
-- [etherpad-7wlje-u40674.vm.elestio.app](https://platforms.psyverse.fun/directory.html#entry-893) | EN · 辅助工具回读
-- [pad.elumeo.com](https://platforms.psyverse.fun/directory.html#entry-892) | EN · 辅助工具回读
-- [etherpad.blablalinux.be](https://platforms.psyverse.fun/directory.html#entry-891) | EN · 工具未核实正文
-- [coolguycolin.duckdns.org](https://platforms.psyverse.fun/directory.html#entry-890) | EN · 辅助工具回读
-- [etherpad.biz-suite.io](https://platforms.psyverse.fun/directory.html#entry-889) | EN · 辅助工具回读
-- [notes.openmrs.org](https://platforms.psyverse.fun/directory.html#entry-888) | EN · 辅助工具回读
-- [etherpad.ecedon.uni-oldenburg.de](https://platforms.psyverse.fun/directory.html#entry-887) | DE · 辅助工具回读
-- [etherpad.canvas.sfu.ca](https://platforms.psyverse.fun/directory.html#entry-886) | EN · 辅助工具回读
-- [giapad.dev.mur.at](https://platforms.psyverse.fun/directory.html#entry-885) | DE · 辅助工具回读
-- [etherpad-new.its.sfu.ca](https://platforms.psyverse.fun/directory.html#entry-884) | EN · 辅助工具回读
-- [pad.r010.space](https://platforms.psyverse.fun/directory.html#entry-883) | EN · 辅助工具回读
-- [etherpad.mnag.ch](https://platforms.psyverse.fun/directory.html#entry-882) | EN · 辅助工具回读
-- [pads.relearn.be](https://platforms.psyverse.fun/directory.html#entry-881) | EN · 辅助工具回读
-- [pad.gfsc.community (Geeks for Social Change HedgeDoc)](https://platforms.psyverse.fun/directory.html#entry-875) | EN · 辅助工具回读
-- [etherpad.coachzone.info (CoachZone Etherpad)](https://platforms.psyverse.fun/directory.html#entry-873) | DE · 辅助工具回读
-- [pad.lenfant.eu (L'Enfant Etherpad)](https://platforms.psyverse.fun/directory.html#entry-872) | FR · 辅助工具回读
-- [ether.kp-idvs.de (Ko-Pad Etherpad)](https://platforms.psyverse.fun/directory.html#entry-870) | DE · 辅助工具回读
-- [pad.ea.rkmuc.de (Rotes Kreuz München Etherpad)](https://platforms.psyverse.fun/directory.html#entry-867) | DE · 辅助工具回读
-- [pad.ffdus.de (Freifunk Düsseldorf Etherpad)](https://platforms.psyverse.fun/directory.html#entry-866) | DE · 辅助工具回读
-- [pad.webconex.io (Webconex Pad Etherpad)](https://platforms.psyverse.fun/directory.html#entry-865) | FR · 辅助工具回读
-- [etherpad.studicloud.uni-rostock.de (Uni Rostock StudiCloud Etherpad)](https://platforms.psyverse.fun/directory.html#entry-864) | DE · 辅助工具回读
-- [epad.hs-rm.de (HS RheinMain Etherpad)](https://platforms.psyverse.fun/directory.html#entry-863) | DE · 辅助工具回读
-- [pad.kmz-hok.de (KMZ Hohenlohekreis Etherpad)](https://platforms.psyverse.fun/directory.html#entry-862) | DE · 辅助工具回读
-- [pad.kolleegium.ch (Kolleegium Schweiz Etherpad)](https://platforms.psyverse.fun/directory.html#entry-861) | DE · 辅助工具回读
-- [pad.opentechstrategies.com (Open Tech Strategies Etherpad)](https://platforms.psyverse.fun/directory.html#entry-860) | EN · 工具未核实正文
-- [pad.paul.zhdk.ch (ZHdK Etherpad Paul)](https://platforms.psyverse.fun/directory.html#entry-858) | DE · 辅助工具回读
-- [pad.gym-hartberg.ac.at (GymPad Hartberg)](https://platforms.psyverse.fun/directory.html#entry-857) | DE · 辅助工具回读
-- [pad.leiden.digital (Leiden Digital Etherpad)](https://platforms.psyverse.fun/directory.html#entry-855) | NL · 辅助工具回读
-- [e-learning.iww.thm.de (THM Etherpad)](https://platforms.psyverse.fun/directory.html#entry-852) | DE · 辅助工具回读
-- [pad.sesamath.net (Sésamath Etherpad)](https://platforms.psyverse.fun/directory.html#entry-851) | FR · 辅助工具回读
-- [pad.inf.re (Inf.re Etherpad)](https://platforms.psyverse.fun/directory.html#entry-849) | FR · 辅助工具回读
-- [pad.drk-education.de (DRK Education Etherpad)](https://platforms.psyverse.fun/directory.html#entry-848) | DE · 辅助工具回读
-- [etherpad.avf-works.de (AVF Works Etherpad)](https://platforms.psyverse.fun/directory.html#entry-846) | DE · 辅助工具回读
-- [etherpad.ag-technik.de (AG-Technik Etherpad)](https://platforms.psyverse.fun/directory.html#entry-845) | DE · 辅助工具回读
-- [etherpad.spracheninstitut.eu (Spracheninstitut Etherpad)](https://platforms.psyverse.fun/directory.html#entry-843) | DE · 辅助工具回读
-- [etherpad.hawk.de (HAWK Hochschule Etherpad)](https://platforms.psyverse.fun/directory.html#entry-842) | DE · 辅助工具回读
-- [etherpad.dialogueperspectives.org (Dialogue Perspectives Etherpad)](https://platforms.psyverse.fun/directory.html#entry-840) | EN · 辅助工具回读
-- [ep.ilias.aekwl.de (ÄKWL ILIAS Etherpad)](https://platforms.psyverse.fun/directory.html#entry-839) | DE · 辅助工具回读
-- [ieddocs.ethz.ch (ETH Zürich IED Etherpad)](https://platforms.psyverse.fun/directory.html#entry-838) | DE · 辅助工具回读
-- [etherpad.lernplattform.fah.nrw.de (FAH NRW Etherpad)](https://platforms.psyverse.fun/directory.html#entry-837) | DE · 辅助工具回读
-- [pad.schmid-translations.com (Schriftdolmetschpad)](https://platforms.psyverse.fun/directory.html#entry-834) | DE · 辅助工具回读
-- [pad.elearningdienst.de (elearningdienst.de Etherpad)](https://platforms.psyverse.fun/directory.html#entry-825) | DE · 辅助工具回读
-- [etherpad.develop-modular.com (think modular Etherpad)](https://platforms.psyverse.fun/directory.html#entry-824) | EN · 辅助工具回读
-- [pad.ppdelft.nl (Piratenpartij Delft Pad)](https://platforms.psyverse.fun/directory.html#entry-823) | NL · 辅助工具回读
-- [etherpad.specerijen.space (Specerijen Etherpad)](https://platforms.psyverse.fun/directory.html#entry-819) | NL · 辅助工具回读
-- [abc.daten-sauer.de (Daten-Sauer Etherpad)](https://platforms.psyverse.fun/directory.html#entry-817) | DE · 辅助工具回读
-- [pad-legacy.someserver.de (Someserver Legacy Etherpad)](https://platforms.psyverse.fun/directory.html#entry-816) | DE · 辅助工具回读
-- [pad.mikjaer.com (Mikjaer Etherpad)](https://platforms.psyverse.fun/directory.html#entry-815) | EN · 辅助工具回读
-- [doc.oro-soft.com (Oro-soft Etherpad)](https://platforms.psyverse.fun/directory.html#entry-814) | EN · 辅助工具回读
-- [etherpad.meier-tkn.de (Meier-TKN Etherpad)](https://platforms.psyverse.fun/directory.html#entry-813) | DE · 辅助工具回读
-- [etherpad.core.boruapps.com (BoruApps Etherpad)](https://platforms.psyverse.fun/directory.html#entry-812) | EN · 辅助工具回读
-- [etherpad.immersyv.com (FPOV Immersyv Etherpad)](https://platforms.psyverse.fun/directory.html#entry-811) | EN · 辅助工具回读
-- [collab.csslabdev.com (CSSLabDev Etherpad)](https://platforms.psyverse.fun/directory.html#entry-810) | EN · 辅助工具回读
-- [pad.resecurity.com (ReSecurity ThePad Etherpad)](https://platforms.psyverse.fun/directory.html#entry-809) | EN · 辅助工具回读
-- [pad.eja-aalen.de (EJA-Etherpad Evangelisches Jugendwerk Bezirk Aalen)](https://platforms.psyverse.fun/directory.html#entry-808) | DE · 辅助工具回读
-- [etherpad.debalance.de (Debalance.de Etherpad)](https://platforms.psyverse.fun/directory.html#entry-807) | DE · 辅助工具回读
-- [pad.cryptler.com (Cryptler Pads Etherpad)](https://platforms.psyverse.fun/directory.html#entry-806) | EN · 辅助工具回读
-- [pad.confederationpaysanne.fr (Confédération Paysanne Etherpad)](https://platforms.psyverse.fun/directory.html#entry-803) | FR · 辅助工具回读
-- [pad.void.gr (Voidpad Etherpad)](https://platforms.psyverse.fun/directory.html#entry-802) | EL · 辅助工具回读
-- [pad.mikutano.co.tz (eMikutano-Pad Tanzania Etherpad)](https://platforms.psyverse.fun/directory.html#entry-801) | SW · 辅助工具回读
-- [etherpad.lkcamp.dev (LKCAMP Brazil Etherpad)](https://platforms.psyverse.fun/directory.html#entry-800) | PT · 辅助工具回读
-- [pad.demokratische-ki.de (Demokratische KI Etherpad)](https://platforms.psyverse.fun/directory.html#entry-798) | DE · 辅助工具回读
-- [etherpad.hackersanddesigners.nl (Hackers & Designers Etherpad)](https://platforms.psyverse.fun/directory.html#entry-797) | NL · 辅助工具回读
-- [pad.jnnk.uber.space (Jnnk Uberspace Etherpad)](https://platforms.psyverse.fun/directory.html#entry-792) | DE · 辅助工具回读
-- [tinycolab.com (Tiny Colab Etherpad)](https://platforms.psyverse.fun/directory.html#entry-791) | EN · 辅助工具回读
-- [pad.netuk.org (NetUK Etherpad)](https://platforms.psyverse.fun/directory.html#entry-790) | EN · 辅助工具回读
-- [e.opnxng.com (Opnxng Notes Etherpad)](https://platforms.psyverse.fun/directory.html#entry-789) | EN · 辅助工具回读
-- [pad.pirateparty.gr (Pirate Party Greece Etherpad)](https://platforms.psyverse.fun/directory.html#entry-788) | EL · 辅助工具回读
-- [pads.gi.de (Gesellschaft für Informatik Etherpad)](https://platforms.psyverse.fun/directory.html#entry-787) | DE · 辅助工具回读
-- [pad.finf.uni-hannover.de (Uni Hannover HedgeDoc)](https://platforms.psyverse.fun/directory.html#entry-783) | DE · 辅助工具回读
-- [pad.htugraz.at (HTU Graz Etherpad)](https://platforms.psyverse.fun/directory.html#entry-782) | DE · 辅助工具回读
-- [etherpad.uni-due.de (Universität Duisburg-Essen Etherpad)](https://platforms.psyverse.fun/directory.html#entry-781) | DE · 辅助工具回读
-- [gms-sulzbach.cc (GMS Sulzbach Etherpad)](https://platforms.psyverse.fun/directory.html#entry-780) | DE · 辅助工具回读
-- [search.2gdigital.com (2G Digital Etherpad)](https://platforms.psyverse.fun/directory.html#entry-779) | EN · 辅助工具回读
-- [pad.vistream.online (ViStreamPad Etherpad)](https://platforms.psyverse.fun/directory.html#entry-778) | DE · 辅助工具回读
-- [etherpad.futurecampus.eu (FutureCampus EU Etherpad)](https://platforms.psyverse.fun/directory.html#entry-777) | EN · 辅助工具回读
-- [digitalhomesteading.net (Digital Homesteading Etherpad)](https://platforms.psyverse.fun/directory.html#entry-776) | EN · 辅助工具回读
-- [btrvx174.rz.uni-bayreuth.de (Universität Bayreuth Etherpad)](https://platforms.psyverse.fun/directory.html#entry-775) | DE · 辅助工具回读
-- [etherpad.uni-wuppertal.de (Universität Wuppertal Etherpad)](https://platforms.psyverse.fun/directory.html#entry-774) | DE · 辅助工具回读
-- [write.udk-berlin.de (UdK Berlin Etherpad)](https://platforms.psyverse.fun/directory.html#entry-773) | DE · 辅助工具回读
-- [543976.xyz (My Etherpad Server)](https://platforms.psyverse.fun/directory.html#entry-771) | EN · 辅助工具回读
-- [ether.migula.net (Migula.net Etherpad)](https://platforms.psyverse.fun/directory.html#entry-770) | EN · 辅助工具回读
-- [etherpad.rs-kru.de (RS-Kru Etherpad)](https://platforms.psyverse.fun/directory.html#entry-769) | DE · 辅助工具回读
-- [etherpad.greylightprojects.org (Greylight Projects Etherpad)](https://platforms.psyverse.fun/directory.html#entry-768) | EN · 辅助工具回读
-- [etherpad.apps.itanord.de (ITAnord Etherpad)](https://platforms.psyverse.fun/directory.html#entry-767) | DE · 辅助工具回读
-- [etherpad.nvltt.eu (NVLTT EU Etherpad)](https://platforms.psyverse.fun/directory.html#entry-754) | EN · 辅助工具回读
-- [etherpad.beginnen.org (Angepasste Computertechnik Etherpad)](https://platforms.psyverse.fun/directory.html#entry-751) | DE · 辅助工具回读
-- [etherpad.apps.in-ulm.de (IN-ULM e.V. Etherpad)](https://platforms.psyverse.fun/directory.html#entry-749) | DE · 辅助工具回读
-- [etherpad.unredacted.org (Unredacted.org Etherpad)](https://platforms.psyverse.fun/directory.html#entry-748) | EN · 辅助工具回读
-- [etherpad.gemeinschaftsredaktion.de (Gemeinschaftsredaktion Etherpad)](https://platforms.psyverse.fun/directory.html#entry-747) | DE · 辅助工具回读
-- [notes.dw.tools (Datawrapper Notes Etherpad)](https://platforms.psyverse.fun/directory.html#entry-745) | EN · 辅助工具回读
-- [pad.schovat.net (Schovat.net Etherpad)](https://platforms.psyverse.fun/directory.html#entry-744) | EN · 辅助工具回读
-- [etherpad.juhokusti.fi (Horghpad Etherpad)](https://platforms.psyverse.fun/directory.html#entry-743) | EN · 辅助工具回读
-- [pad.xes.cat (XES Catalunya Etherpad)](https://platforms.psyverse.fun/directory.html#entry-740) | ES · 辅助工具回读
-- [etherpad.thesharez.one (TheSharez Etherpad)](https://platforms.psyverse.fun/directory.html#entry-738) | EN · 辅助工具回读
-- [etherpad.indieweb.org (IndieWeb Etherpad)](https://platforms.psyverse.fun/directory.html#entry-737) | EN · 辅助工具回读
-- [epad.schule.social (schule.social Etherpad)](https://platforms.psyverse.fun/directory.html#entry-736) | DE · 辅助工具回读
-- [etherpad.visio.core-us.fr (Core-US France Etherpad)](https://platforms.psyverse.fun/directory.html#entry-735) | FR · 辅助工具回读
-- [etherpad.systeme-e.de (Evangelische Medienarbeit Etherpad)](https://platforms.psyverse.fun/directory.html#entry-734) | DE · 辅助工具回读
-- [etherpad.n33.eu (n33.eu Etherpad)](https://platforms.psyverse.fun/directory.html#entry-732) | DE · 辅助工具回读
-- [pad.gerade.org (Gerade.org Etherpad)](https://platforms.psyverse.fun/directory.html#entry-729) | DE · 辅助工具回读
-- [etherpad.uschool.vn (uSchool Vietnam Etherpad)](https://platforms.psyverse.fun/directory.html#entry-726) | VI · 辅助工具回读
-- [pad.energie-partagee.org (Énergie Partagée Etherpad)](https://platforms.psyverse.fun/directory.html#entry-725) | FR · 辅助工具回读
-- [ether.infho.eu (InfHo Etherpad)](https://platforms.psyverse.fun/directory.html#entry-723) | DE · 辅助工具回读
-- [pad.fsfw-dresden.de (FSFW Dresden Etherpad)](https://platforms.psyverse.fun/directory.html#entry-722) | DE · 辅助工具回读
-- [pad.anjara.eu (Anjara Etherpad)](https://platforms.psyverse.fun/directory.html#entry-715) | FR · 工具未核实正文
-- [pad.redcubesummer.de (RedCubeSummer Etherpad)](https://platforms.psyverse.fun/directory.html#entry-714) | DE · 辅助工具回读
-- [pad.i2e.fsr.haw-hamburg.de (HAW Hamburg FSR I2E Etherpad)](https://platforms.psyverse.fun/directory.html#entry-709) | DE · 辅助工具回读
-- [pad.die-linke.cloud (Die Linke Cloud Etherpad)](https://platforms.psyverse.fun/directory.html#entry-707) | DE · 辅助工具回读
-- [etherpad.geschwinder.net (Geschwinder Etherpad)](https://platforms.psyverse.fun/directory.html#entry-706) | DE · 辅助工具回读
-- [pad.computhings.be (Computhings Etherpad)](https://platforms.psyverse.fun/directory.html#entry-700) | FR · 辅助工具回读
-- [devpad.moodle.org (Moodle DevPad Etherpad)](https://platforms.psyverse.fun/directory.html#entry-699) | EN · 辅助工具回读
-- [pad.jel.gay (Jel.gay Etherpad)](https://platforms.psyverse.fun/directory.html#entry-695) | EN · 辅助工具回读
-- [pad.paulstefan.de (PaulStefan Etherpad)](https://platforms.psyverse.fun/directory.html#entry-694) | DE · 辅助工具回读
-- [pads.osp.kitchen (OSP's Etherpad)](https://platforms.psyverse.fun/directory.html#entry-677) | EN · 辅助工具回读
-- [etherpad.gorans.org (Goran's Etherpad)](https://platforms.psyverse.fun/directory.html#entry-676) | EN · 辅助工具回读
-- [etherpad.ops.uvlists.org (UVlists.org Etherpad)](https://platforms.psyverse.fun/directory.html#entry-674) | EN · 辅助工具回读
-- [pad.fablab-neuenstadt.de (FabLab Neuenstadt Etherpad)](https://platforms.psyverse.fun/directory.html#entry-673) | DE · 辅助工具回读
-- [pad.filai.re (Filai Réunion Etherpad)](https://platforms.psyverse.fun/directory.html#entry-671) | FR · 辅助工具回读
-- [notes.ohie.org (OpenHIE Notes Etherpad)](https://platforms.psyverse.fun/directory.html#entry-670) | EN · 辅助工具回读
-- [notes.sh0rt.si (Sh0rt.si Notes Etherpad)](https://platforms.psyverse.fun/directory.html#entry-665) | EN · 辅助工具回读
-- [pad.telepono.info (Telepono Etherpad)](https://platforms.psyverse.fun/directory.html#entry-664) | EN · 辅助工具回读
-- [pad.lfavole.fr (Lfavole France Etherpad)](https://platforms.psyverse.fun/directory.html#entry-662) | FR · 辅助工具回读
-- [etherpad.its.sfu.ca (SFU ITS Etherpad)](https://platforms.psyverse.fun/directory.html#entry-661) | EN · 工具未核实正文
-- [etherpad.bastli.ethz.ch (Bastli ETH Zürich Etherpad)](https://platforms.psyverse.fun/directory.html#entry-660) | DE · 工具未核实正文
-- [pads.univ-grenoble-alpes.fr (Etherpad UGA)](https://platforms.psyverse.fun/directory.html#entry-659) | FR · 辅助工具回读
-- [pad.kmz-emmendingen.de (KMZ Emmendingen Etherpad)](https://platforms.psyverse.fun/directory.html#entry-656) | DE · 辅助工具回读
-- [pads.congresodelospueblos.net (El Etherpad del C d P)](https://platforms.psyverse.fun/directory.html#entry-655) | ES · 辅助工具回读
-- [pad.solidaires35.fr (Pads Solidaires 35 Etherpad)](https://platforms.psyverse.fun/directory.html#entry-654) | FR · 辅助工具回读
-- [etherpad.communitydata.science (Community Data Science Etherpad)](https://platforms.psyverse.fun/directory.html#entry-652) | EN · 辅助工具回读
-- [pad.gattini.ninja (Gattini Ninja Etherpad)](https://platforms.psyverse.fun/directory.html#entry-649) | EN · 辅助工具回读
-- [etherpad.osuosl.org (OSUOSL Etherpad)](https://platforms.psyverse.fun/directory.html#entry-646) | EN · 辅助工具回读
-- [pad.efn.no (EFN Norway Etherpad)](https://platforms.psyverse.fun/directory.html#entry-637) | EN · 辅助工具回读
-- [hedgedoc.ffmuc.net (FFMUC HedgeDoc)](https://platforms.psyverse.fun/directory.html#entry-629) | DE · 辅助工具回读
-- [pad.etherpad.org (Etherpad Official)](https://platforms.psyverse.fun/directory.html#entry-628) | EN · 辅助工具回读
-- [etherpad.lfnetworking.org (LFN Etherpad)](https://platforms.psyverse.fun/directory.html#entry-623) | EN · 辅助工具回读
-- [tourbe.es (Tourbe.es Etherpad)](https://platforms.psyverse.fun/directory.html#entry-620) | ES · 辅助工具回读
-- [pad.labjor.unicamp.br (Labjor Unicamp)](https://platforms.psyverse.fun/directory.html#entry-619) | PT · 辅助工具回读
-- [pad.lassul.us (lassul.us HedgeDoc)](https://platforms.psyverse.fun/directory.html#entry-608) | EN · 辅助工具回读
-- [md.ccc-mannheim.de (CCC Mannheim)](https://platforms.psyverse.fun/directory.html#entry-605) | DE · 辅助工具回读
-- [md.warpzone.ms (Warpzone Münster)](https://platforms.psyverse.fun/directory.html#entry-604) | DE · 辅助工具回读
-- [md.darmstadt.ccc.de (CCC Darmstadt)](https://platforms.psyverse.fun/directory.html#entry-602) | DE · 工具未核实正文
-- [md.coredump.ch (Coredump Hackerspace)](https://platforms.psyverse.fun/directory.html#entry-601) | DE · 辅助工具回读
-- [pad.allmende.io (Allmende Pads)](https://platforms.psyverse.fun/directory.html#entry-599) | DE · 辅助工具回读
-- [pad.mittelab.org (Mittelab Trieste)](https://platforms.psyverse.fun/directory.html#entry-598) | IT · 辅助工具回读
-- [pad.unistra.fr (Université de Strasbourg)](https://platforms.psyverse.fun/directory.html#entry-597) | FR · 辅助工具回读
-- [etherpad.fsmpi.rwth-aachen.de (RWTH Aachen FSMPI)](https://platforms.psyverse.fun/directory.html#entry-596) | DE · 辅助工具回读
-- [pad.crans.org (Crans ENS Paris-Saclay)](https://platforms.psyverse.fun/directory.html#entry-595) | FR · 辅助工具回读
-- [etherpad.asta.rwth-aachen.de (RWTH Aachen AStA)](https://platforms.psyverse.fun/directory.html#entry-594) | DE · 辅助工具回读
-- [pad.attraktor.org (Attraktor Hamburg)](https://platforms.psyverse.fun/directory.html#entry-592) | DE · 辅助工具回读
-- [pad.fablab-nuernberg.de (FabLab Nürnberg)](https://platforms.psyverse.fun/directory.html#entry-591) | DE · 辅助工具回读
-- [pad.k-space.ee (k-space.ee Tallinn)](https://platforms.psyverse.fun/directory.html#entry-590) | EN · 辅助工具回读
-- [pad.bitlair.nl (Bitlair Amersfoort)](https://platforms.psyverse.fun/directory.html#entry-589) | NL · 辅助工具回读
-- [pad.techinc.nl (TechInc Amsterdam)](https://platforms.psyverse.fun/directory.html#entry-588) | NL · 辅助工具回读
-- [pad.fixme.ch (Fixme Hackerspace)](https://platforms.psyverse.fun/directory.html#entry-587) | FR · 辅助工具回读
-- [pad.toolbox-bodensee.de (Toolbox Bodensee e.V.)](https://platforms.psyverse.fun/directory.html#entry-586) | DE · 辅助工具回读
-- [pad.in-berlin.de (IN-Berlin e.V.)](https://platforms.psyverse.fun/directory.html#entry-585) | DE · 辅助工具回读
-- [pad.kbu.freifunk.net (Freifunk KBU)](https://platforms.psyverse.fun/directory.html#entry-584) | DE · 辅助工具回读
-- [pad.un-hack-bar.de (UN-Hack-Bar)](https://platforms.psyverse.fun/directory.html#entry-582) | DE · 辅助工具回读
-- [pad.hacksaar.de (HackSaar)](https://platforms.psyverse.fun/directory.html#entry-581) | DE · 辅助工具回读
-- [pad.freeshell.de](https://platforms.psyverse.fun/directory.html#entry-575) | DE · 辅助工具回读
-- [pad.milkywan.fr (MilkyPad)](https://platforms.psyverse.fun/directory.html#entry-574) | FR · 辅助工具回读
-- [pads.aliens-lyon.fr (AliENS ENS Lyon)](https://platforms.psyverse.fun/directory.html#entry-573) | FR · 辅助工具回读
-- [pad.asta.uni-luebeck.de](https://platforms.psyverse.fun/directory.html#entry-567) | DE · 辅助工具回读
-- [pad.kmz-tbb.de](https://platforms.psyverse.fun/directory.html#entry-566) | DE · 辅助工具回读
-- [pad.adminforge.de](https://platforms.psyverse.fun/directory.html#entry-532) | DE · 辅助工具回读
-- [pad.ubports.com](https://platforms.psyverse.fun/directory.html#entry-527) | EN · 辅助工具回读
-- [etherpad.opendev.org](https://platforms.psyverse.fun/directory.html#entry-525) | EN · 辅助工具回读
-- [pad.fachschaften.org](https://platforms.psyverse.fun/directory.html#entry-519) | DE · 辅助工具回读
-- [etherpad.opensuse.org](https://platforms.psyverse.fun/directory.html#entry-516) | EN · 辅助工具回读
-- [pad.freifunk-stuttgart.de](https://platforms.psyverse.fun/directory.html#entry-94) | DE · 辅助工具回读
-- [pad.sindominio.net](https://platforms.psyverse.fun/directory.html#entry-93) | ES · 辅助工具回读
-- [etherpad.pp-international.net](https://platforms.psyverse.fun/directory.html#entry-92) | EN · 辅助工具回读
-- [pad.piratenpartei.at](https://platforms.psyverse.fun/directory.html#entry-91) | DE · 辅助工具回读
-- [pad.puscii.nl](https://platforms.psyverse.fun/directory.html#entry-90) | NL · 工具未核实正文
-- [pad.parinux.org](https://platforms.psyverse.fun/directory.html#entry-88) | FR · 辅助工具回读
-- [pad.coagul.org](https://platforms.psyverse.fun/directory.html#entry-87) | FR · 辅助工具回读
-- [pad.libre-service.eu](https://platforms.psyverse.fun/directory.html#entry-86) | FR · 辅助工具回读
-- [pad.tetalab.org](https://platforms.psyverse.fun/directory.html#entry-85) | FR · 辅助工具回读
-- [pad.stratum0.org](https://platforms.psyverse.fun/directory.html#entry-83) | DE · 辅助工具回读
-- [pad.kaz.bzh](https://platforms.psyverse.fun/directory.html#entry-82) | FR · 辅助工具回读
-- [pad.picasoft.net](https://platforms.psyverse.fun/directory.html#entry-81) | FR · 辅助工具回读
-- [pad.infini.fr](https://platforms.psyverse.fun/directory.html#entry-80) | FR · 辅助工具回读
-- [pad.sans-nuage.fr](https://platforms.psyverse.fun/directory.html#entry-79) | FR · 辅助工具回读
-- [pad.lqdn.fr](https://platforms.psyverse.fun/directory.html#entry-78) | FR · 辅助工具回读
-- [pad.colibris-outilslibres.org](https://platforms.psyverse.fun/directory.html#entry-77) | FR · 辅助工具回读
-- [pad.gresille.org](https://platforms.psyverse.fun/directory.html#entry-76) | FR · 辅助工具回读
-- [pad.tetaneutral.net](https://platforms.psyverse.fun/directory.html#entry-75) | FR · 辅助工具回读
-- [annuel.framapad.org](https://platforms.psyverse.fun/directory.html#entry-74) | FR · 辅助工具回读
-- [pad.chapril.org](https://platforms.psyverse.fun/directory.html#entry-73) | FR · 辅助工具回读
-- [board.net](https://platforms.psyverse.fun/directory.html#entry-72) | EN · 辅助工具回读
-- [pad.disroot.org](https://platforms.psyverse.fun/directory.html#entry-69) | EN · 辅助工具回读
-- [pad.systemli.org](https://platforms.psyverse.fun/directory.html#entry-68) | EN · 工具未核实正文
-- [etherpad.wikimedia.org](https://platforms.psyverse.fun/directory.html#entry-67) | EN · 工具未核实正文
-- [pad.riseup.net](https://platforms.psyverse.fun/directory.html#entry-66) | EN · 工具未核实正文
 
 ## 加密临时存储
 
