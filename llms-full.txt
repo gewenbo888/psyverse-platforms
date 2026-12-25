@@ -1,10 +1,10 @@
 # Psyverse Platforms
 
-> 全球内容分发平台与创作者社区目录。截至 2026-12-25 08:10，目录共 1,337 条，分为 28 类。其中 229 条有新发布回执，且未登录时读到的正文与发布内容一致。
+> 全球内容分发平台与创作者社区目录。截至 2026-12-25 08:42，目录共 1,340 条，分为 28 类。其中 232 条有新发布回执，且未登录时读到的正文与发布内容一致。
 
 按发布渠道计数。不同站点托管的协作工具可分别核验，同一入口的镜像不重复计数。实发是累计记录，投稿权限和链接有效期可能变化。
 
-实发已核验 229 条，历史文章可读 2 条，辅助工具回读 291 条，工具未核实正文 216 条，合并或镜像 201 条，待复核 46 条，旧回执超期 60 条，储备资源 292 条。储备中含 39 个作者入口候选，尚未通过实发验证。
+实发已核验 232 条，历史文章可读 2 条，辅助工具回读 291 条，工具未核实正文 216 条，合并或镜像 201 条，待复核 46 条，旧回执超期 60 条，储备资源 292 条。储备中含 39 个作者入口候选，尚未通过实发验证。
 
 ## 查询与核验
 - [核验标准与历史回执](https://platforms.psyverse.fun/verification.html)
@@ -12,8 +12,11 @@
 
 ## 独立博客与出版
 
-共 130 条，实发已核验 74 条
+共 133 条，实发已核验 77 条
 
+- [BuildOnV / V (buildonv.com)](https://platforms.psyverse.fun/directory.html#entry-1341) | EN · 实发已核验
+- [HTMLAnnotate (htmlannotate.com)](https://platforms.psyverse.fun/directory.html#entry-1340) | EN · 实发已核验
+- [83blue (upload.83blue.com)](https://platforms.psyverse.fun/directory.html#entry-1339) | EN · 实发已核验
 - [Gatedpage (gatedpage.com)](https://platforms.psyverse.fun/directory.html#entry-1338) | EN · 实发已核验
 - [Taslak (taslak.dev)](https://platforms.psyverse.fun/directory.html#entry-1337) | EN · 实发已核验
 - [DeployQC (deployqc.com)](https://platforms.psyverse.fun/directory.html#entry-1336) | FR · 实发已核验
