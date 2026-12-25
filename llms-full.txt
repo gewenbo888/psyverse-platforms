@@ -1,10 +1,10 @@
 # Psyverse Platforms
 
-> 全球内容分发平台与创作者社区目录。截至 2026-12-25 18:48，目录共 1,369 条，分为 28 类。其中 261 条有新发布回执，且未登录时读到的正文与发布内容一致。
+> 全球内容分发平台与创作者社区目录。截至 2026-12-25 18:48，目录共 1,369 条，分为 28 类。其中 262 条有新发布回执，且未登录时读到的正文与发布内容一致。
 
 按发布渠道计数。不同站点托管的协作工具可分别核验，同一入口的镜像不重复计数。实发是累计记录，投稿权限和链接有效期可能变化。
 
-实发已核验 261 条，历史文章可读 2 条，辅助工具回读 291 条，工具未核实正文 216 条，合并或镜像 201 条，待复核 46 条，旧回执超期 60 条，储备资源 292 条。储备中含 39 个作者入口候选，尚未通过实发验证。
+实发已核验 262 条，历史文章可读 2 条，辅助工具回读 290 条，工具未核实正文 216 条，合并或镜像 201 条，待复核 46 条，旧回执超期 60 条，储备资源 292 条。储备中含 39 个作者入口候选，尚未通过实发验证。
 
 ## 查询与核验
 - [核验标准与历史回执](https://platforms.psyverse.fun/verification.html)
@@ -172,7 +172,7 @@
 
 ## 极客代码与分发
 
-共 244 条，实发已核验 15 条
+共 244 条，实发已核验 16 条
 
 - [Paste for #haskell (paste.tomsmeding.com)](https://platforms.psyverse.fun/directory.html#entry-1369) | EN · 实发已核验
 - [Lossy Paste (paste.lossy.network)](https://platforms.psyverse.fun/directory.html#entry-1365) | EN · 实发已核验
@@ -351,7 +351,7 @@
 - [paste.org.cn (代码便利贴)](https://platforms.psyverse.fun/directory.html#entry-579) | ZH · 工具未核实正文
 - [paste.cat (Paste.cat)](https://platforms.psyverse.fun/directory.html#entry-577) | EN · 辅助工具回读
 - [mocki.io (Public Mock API)](https://platforms.psyverse.fun/directory.html#entry-576) | EN · 辅助工具回读
-- [paste.in.ua (piu Pastebin)](https://platforms.psyverse.fun/directory.html#entry-572) | EN · 辅助工具回读
+- [paste.in.ua (piu Pastebin)](https://platforms.psyverse.fun/directory.html#entry-572) | UK · 实发已核验
 - [haste.rys.pw (Rys Hastebin)](https://platforms.psyverse.fun/directory.html#entry-571) | EN · 工具未核实正文
 - [paste.labymod.net (LabyMod Paste)](https://platforms.psyverse.fun/directory.html#entry-569) | EN · 工具未核实正文
 - [qu.ax](https://platforms.psyverse.fun/directory.html#entry-565) | EN · 辅助工具回读
