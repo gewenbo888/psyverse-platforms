@@ -1,10 +1,10 @@
 # Psyverse Platforms
 
-> 全球内容分发平台与创作者社区目录。截至 2026-12-25 18:48，目录共 1,370 条，分为 28 类。其中 263 条有新发布回执，且未登录时读到的正文与发布内容一致。
+> 全球内容分发平台与创作者社区目录。截至 2026-12-25 18:48，目录共 1,371 条，分为 28 类。其中 264 条有新发布回执，且未登录时读到的正文与发布内容一致。
 
 按发布渠道计数。不同站点托管的协作工具可分别核验，同一入口的镜像不重复计数。实发是累计记录，投稿权限和链接有效期可能变化。
 
-实发已核验 263 条，历史文章可读 2 条，辅助工具回读 290 条，工具未核实正文 216 条，合并或镜像 201 条，待复核 46 条，旧回执超期 60 条，储备资源 292 条。储备中含 39 个作者入口候选，尚未通过实发验证。
+实发已核验 264 条，历史文章可读 2 条，辅助工具回读 290 条，工具未核实正文 216 条，合并或镜像 201 条，待复核 46 条，旧回执超期 60 条，储备资源 292 条。储备中含 39 个作者入口候选，尚未通过实发验证。
 
 ## 查询与核验
 - [核验标准与历史回执](https://platforms.psyverse.fun/verification.html)
@@ -12,8 +12,9 @@
 
 ## 独立博客与出版
 
-共 156 条，实发已核验 100 条
+共 157 条，实发已核验 101 条
 
+- [Paceflow Pastebin（临时文本分享）](https://platforms.psyverse.fun/directory.html#entry-1372) | EN · 实发已核验
 - [Toolsina（日本文本分享）](https://platforms.psyverse.fun/directory.html#entry-1371) | JA · 实发已核验
 - [Fylo Host（HTML 托管）](https://platforms.psyverse.fun/directory.html#entry-1370) | EN · 实发已核验
 - [RelayWiki (relaywiki.com)](https://platforms.psyverse.fun/directory.html#entry-1367) | EN · 实发已核验
