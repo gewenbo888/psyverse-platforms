@@ -1,111 +1,22 @@
 # Psyverse Platforms
 
-> 全球内容分发平台与创作者社区目录。截至 2026-12-26 15:46，目录共 1,375 条，分为 28 类。其中 267 条有新发布回执，且未登录时读到的正文与发布内容一致。
+> 全球内容分发平台与创作者社区目录。截至 2026-12-26 16:16，目录共 1,378 条，分为 28 类。其中 270 条有新发布回执，且未登录时读到的正文与发布内容一致。
 
 按发布渠道计数。不同站点托管的协作工具可分别核验，同一入口的镜像不重复计数。实发是累计记录，投稿权限和链接有效期可能变化。
 
-实发已核验 267 条，历史文章可读 2 条，辅助工具回读 290 条，工具未核实正文 217 条，合并或镜像 201 条，待复核 46 条，旧回执超期 60 条，储备资源 292 条。储备中含 39 个作者入口候选，尚未通过实发验证。
+实发已核验 270 条，历史文章可读 2 条，辅助工具回读 290 条，工具未核实正文 217 条，合并或镜像 201 条，待复核 46 条，旧回执超期 60 条，储备资源 292 条。储备中含 39 个作者入口候选，尚未通过实发验证。
 
 ## 查询与核验
 - [核验标准与历史回执](https://platforms.psyverse.fun/verification.html)
 - [平台搜索与筛选](https://platforms.psyverse.fun/)
 
-## 去中心化与抗审查
-
-共 87 条，实发已核验 4 条
-
-- [ntf-ai.app](https://platforms.psyverse.fun/directory.html#entry-1376) | EN · 工具未核实正文
-- [ntfy.hostux.net (Hostux ntfy)](https://platforms.psyverse.fun/directory.html#entry-1335) | EN · 工具未核实正文
-- [ntfy.envs.net](https://platforms.psyverse.fun/directory.html#entry-940) | EN · 工具未核实正文
-- [offchain.pub](https://platforms.psyverse.fun/directory.html#entry-879) | EN · 合并或镜像
-- [no.str.cr](https://platforms.psyverse.fun/directory.html#entry-878) | EN · 合并或镜像
-- [ntfy.fediverse.radio (Fediverse Radio ntfy)](https://platforms.psyverse.fun/directory.html#entry-859) | EN · 工具未核实正文
-- [ntfy.nanoy.fr (Nanoy ntfy)](https://platforms.psyverse.fun/directory.html#entry-847) | FR · 工具未核实正文
-- [notify.utilibre.org](https://platforms.psyverse.fun/directory.html#entry-560) | EN · 工具未核实正文
-- [ntfy.mzte.de](https://platforms.psyverse.fun/directory.html#entry-559) | DE · 工具未核实正文
-- [ntfy.tedomum.fr (TeDomum ntfy)](https://platforms.psyverse.fun/directory.html#entry-539) | FR · 工具未核实正文
-- [ntfy.uk](https://platforms.psyverse.fun/directory.html#entry-534) | EN · 工具未核实正文
-- [ntfy.private.coffee](https://platforms.psyverse.fun/directory.html#entry-530) | EN · 工具未核实正文
-- [ntfy.bsd.cafe](https://platforms.psyverse.fun/directory.html#entry-528) | EN · 工具未核实正文
-- [ntfy.nerdvpn.de](https://platforms.psyverse.fun/directory.html#entry-503) | EN · 工具未核实正文
-- [ntfy.adminforge.de](https://platforms.psyverse.fun/directory.html#entry-502) | EN · 工具未核实正文
-- [Psyverse Omniverse Apex (500终极枢纽)](https://platforms.psyverse.fun/directory.html#entry-500) | EN · 合并或镜像
-- [Freqtrade Algorithmic Community](https://platforms.psyverse.fun/directory.html#entry-430) | EN · 储备资源
-- [Hummingbot Community](https://platforms.psyverse.fun/directory.html#entry-429) | EN · 储备资源
-- [Free Software Foundation (FSF)](https://platforms.psyverse.fun/directory.html#entry-374) | EN · 储备资源
-- [Open Source Initiative (OSI)](https://platforms.psyverse.fun/directory.html#entry-373) | EN · 储备资源
-- [Psyverse Multi-Modal Nexus](https://platforms.psyverse.fun/directory.html#entry-365) | EN · 储备资源
-- [Nostr Sovereign Profile (Listr.lol)](https://platforms.psyverse.fun/directory.html#entry-285) | EN · 合并或镜像
-- [Nostr Sovereign Profile (Badges.page)](https://platforms.psyverse.fun/directory.html#entry-284) | EN · 合并或镜像
-- [Nostr Sovereign Profile (Nostr Directory)](https://platforms.psyverse.fun/directory.html#entry-268) | EN · 合并或镜像
-- [Nostr Sovereign Profile (Wherostr)](https://platforms.psyverse.fun/directory.html#entry-267) | EN · 合并或镜像
-- [Nostr Sovereign Profile (ZapLife)](https://platforms.psyverse.fun/directory.html#entry-266) | EN · 合并或镜像
-- [Nostr Sovereign Profile (NostrCheck)](https://platforms.psyverse.fun/directory.html#entry-265) | EN · 合并或镜像
-- [Nostr Sovereign Profile (Yakihonne)](https://platforms.psyverse.fun/directory.html#entry-264) | EN · 合并或镜像
-- [Nostr Sovereign Profile (Coracle)](https://platforms.psyverse.fun/directory.html#entry-257) | EN · 合并或镜像
-- [Nostr Sovereign Profile (Zap.stream)](https://platforms.psyverse.fun/directory.html#entry-256) | EN · 合并或镜像
-- [Nostr Sovereign Profile (Highlighter)](https://platforms.psyverse.fun/directory.html#entry-255) | EN · 合并或镜像
-- [Nostr Sovereign Profile (Lumina)](https://platforms.psyverse.fun/directory.html#entry-254) | EN · 合并或镜像
-- [Nostr Sovereign Profile (Yondar)](https://platforms.psyverse.fun/directory.html#entry-253) | EN · 合并或镜像
-- [Nostr Sovereign Profile (Jumble)](https://platforms.psyverse.fun/directory.html#entry-252) | EN · 合并或镜像
-- [Nostr Sovereign Profile (Nostter)](https://platforms.psyverse.fun/directory.html#entry-251) | EN · 合并或镜像
-- [Nostr Sovereign Profile (Iris)](https://platforms.psyverse.fun/directory.html#entry-249) | EN · 合并或镜像
-- [Nostr Sovereign Profile (Snort)](https://platforms.psyverse.fun/directory.html#entry-248) | EN · 合并或镜像
-- [Nostr Sovereign Profile (Primal)](https://platforms.psyverse.fun/directory.html#entry-247) | EN · 合并或镜像
-- [Nostr Sovereign Profile (Nostr.at)](https://platforms.psyverse.fun/directory.html#entry-246) | EN · 合并或镜像
-- [Lumina Rocks Nostr Client](https://platforms.psyverse.fun/directory.html#entry-220) | EN · 合并或镜像
-- [Nostr.at Gateway](https://platforms.psyverse.fun/directory.html#entry-219) | EN · 合并或镜像
-- [Yondar Nostr Web Client](https://platforms.psyverse.fun/directory.html#entry-218) | EN · 合并或镜像
-- [Nostr Nos.today Gateway](https://platforms.psyverse.fun/directory.html#entry-217) | AR · 合并或镜像
-- [Nostr Zap.stream Client](https://platforms.psyverse.fun/directory.html#entry-216) | EN · 合并或镜像
-- [Nostr Highlighter Client](https://platforms.psyverse.fun/directory.html#entry-215) | EN · 合并或镜像
-- [Surge.sh Dispatch Node](https://platforms.psyverse.fun/directory.html#entry-212) | EL · 合并或镜像
-- [Surge.sh Atlas Node](https://platforms.psyverse.fun/directory.html#entry-202) | AR · 合并或镜像
-- [Nostr Noogle Gateway](https://platforms.psyverse.fun/directory.html#entry-201) | YO · 合并或镜像
-- [Nostr Hamstr Client](https://platforms.psyverse.fun/directory.html#entry-199) | EN · 合并或镜像
-- [Nostr Jumble Client](https://platforms.psyverse.fun/directory.html#entry-198) | EN · 合并或镜像
-- [YakiHonne Web3 Publishing](https://platforms.psyverse.fun/directory.html#entry-193) | EN · 合并或镜像
-- [Nostr Iris Client (iris.to)](https://platforms.psyverse.fun/directory.html#entry-192) | EN · 合并或镜像
-- [Nostr Coracle Client](https://platforms.psyverse.fun/directory.html#entry-189) | EN · 合并或镜像
-- [Bluesky WhiteWind](https://platforms.psyverse.fun/directory.html#entry-184) | EN · 实发已核验
-- [Nostr Habla.news](https://platforms.psyverse.fun/directory.html#entry-183) | EN · 合并或镜像
-- [Mirror.xyz / Paragraph](https://platforms.psyverse.fun/directory.html#entry-182) | EN · 储备资源 · 作者入口候选
-- [Snapshot Governance](https://platforms.psyverse.fun/directory.html#entry-132) | EN · 储备资源
-- [Ethereum Magicians](https://platforms.psyverse.fun/directory.html#entry-131) | EN · 储备资源
-- [TradingView Ideas](https://platforms.psyverse.fun/directory.html#entry-130) | EN · 储备资源 · 作者入口候选
-- [CoinMarketCap Community](https://platforms.psyverse.fun/directory.html#entry-129) | EN · 储备资源 · 作者入口候选
-- [Zealy](https://platforms.psyverse.fun/directory.html#entry-128) | EN · 储备资源
-- [Galxe Community](https://platforms.psyverse.fun/directory.html#entry-127) | EN · 储备资源
-- [Damus / Nostr (njump.me)](https://platforms.psyverse.fun/directory.html#entry-126) | EN · 合并或镜像
-- [DeBank Stream](https://platforms.psyverse.fun/directory.html#entry-125) | EN · 储备资源 · 作者入口候选
-- [Lens Protocol / Hey](https://platforms.psyverse.fun/directory.html#entry-124) | EN · 储备资源 · 作者入口候选
-- [Farcaster / Warpcast](https://platforms.psyverse.fun/directory.html#entry-123) | EN · 储备资源 · 作者入口候选
-- [Bluesky](https://platforms.psyverse.fun/directory.html#entry-55) | EN · 实发已核验
-- [Nostr NIP-23 长文](https://platforms.psyverse.fun/directory.html#entry-53) | EN · 实发已核验
-- [Mastodon defcon.social](https://platforms.psyverse.fun/directory.html#entry-50) | EN · 待复核
-- [Nostr primal.net](https://platforms.psyverse.fun/directory.html#entry-46) | EN · 合并或镜像
-- [Nostr nostter.app](https://platforms.psyverse.fun/directory.html#entry-45) | EN · 合并或镜像
-- [Nostr snort.social](https://platforms.psyverse.fun/directory.html#entry-44) | EN · 合并或镜像
-- [Friendica inne.city](https://platforms.psyverse.fun/directory.html#entry-41) | EN · 待复核
-- [Friendica world](https://platforms.psyverse.fun/directory.html#entry-40) | EN · 待复核
-- [toot.wales](https://platforms.psyverse.fun/directory.html#entry-29) | EN · 待复核
-- [Mastodon mastodon.bida.im](https://platforms.psyverse.fun/directory.html#entry-23) | EN · 待复核
-- [Mastodon qlub.social](https://platforms.psyverse.fun/directory.html#entry-22) | FR · 待复核
-- [Mastodon 101010.pl](https://platforms.psyverse.fun/directory.html#entry-21) | EN · 待复核
-- [Mastodon mastodon.au](https://platforms.psyverse.fun/directory.html#entry-20) | EN · 待复核
-- [Mastodon social.vivaldi.net](https://platforms.psyverse.fun/directory.html#entry-19) | EN · 待复核
-- [Mastodon glasgow.social](https://platforms.psyverse.fun/directory.html#entry-18) | EN · 待复核
-- [Mastodon mstdn.plus](https://platforms.psyverse.fun/directory.html#entry-17) | EN · 待复核
-- [Mastodon mstdn.party](https://platforms.psyverse.fun/directory.html#entry-16) | EN · 待复核
-- [Mastodon piaille.fr](https://platforms.psyverse.fun/directory.html#entry-15) | FR · 待复核
-- [Mastodon ieji.de](https://platforms.psyverse.fun/directory.html#entry-14) | DE · 待复核
-- [Mastodon tilde.zone](https://platforms.psyverse.fun/directory.html#entry-13) | EN · 待复核
-- [Telegraph (×20语言)](https://platforms.psyverse.fun/directory.html#entry-1) | EN · 实发已核验
-
 ## 极客代码与分发
 
-共 246 条，实发已核验 18 条
+共 249 条，实发已核验 21 条
 
+- [Stikked](https://platforms.psyverse.fun/directory.html#entry-1379) | EN · 实发已核验
+- [Stikked](https://platforms.psyverse.fun/directory.html#entry-1378) | EN · 实发已核验
+- [PasteFox (pastefox.com)](https://platforms.psyverse.fun/directory.html#entry-1377) | EN · 实发已核验
 - [past3bin.de](https://platforms.psyverse.fun/directory.html#entry-1375) | DE · 实发已核验
 - [Stikked](https://platforms.psyverse.fun/directory.html#entry-1374) | PL · 实发已核验
 - [Paste for #haskell (paste.tomsmeding.com)](https://platforms.psyverse.fun/directory.html#entry-1369) | EN · 实发已核验
@@ -352,6 +263,98 @@
 - [dpaste.com](https://platforms.psyverse.fun/directory.html#entry-33) | EN · 工具未核实正文
 - [rentry.co](https://platforms.psyverse.fun/directory.html#entry-32) | EN · 实发已核验
 - [paste.rs](https://platforms.psyverse.fun/directory.html#entry-31) | EN · 工具未核实正文
+
+## 去中心化与抗审查
+
+共 87 条，实发已核验 4 条
+
+- [ntf-ai.app](https://platforms.psyverse.fun/directory.html#entry-1376) | EN · 工具未核实正文
+- [ntfy.hostux.net (Hostux ntfy)](https://platforms.psyverse.fun/directory.html#entry-1335) | EN · 工具未核实正文
+- [ntfy.envs.net](https://platforms.psyverse.fun/directory.html#entry-940) | EN · 工具未核实正文
+- [offchain.pub](https://platforms.psyverse.fun/directory.html#entry-879) | EN · 合并或镜像
+- [no.str.cr](https://platforms.psyverse.fun/directory.html#entry-878) | EN · 合并或镜像
+- [ntfy.fediverse.radio (Fediverse Radio ntfy)](https://platforms.psyverse.fun/directory.html#entry-859) | EN · 工具未核实正文
+- [ntfy.nanoy.fr (Nanoy ntfy)](https://platforms.psyverse.fun/directory.html#entry-847) | FR · 工具未核实正文
+- [notify.utilibre.org](https://platforms.psyverse.fun/directory.html#entry-560) | EN · 工具未核实正文
+- [ntfy.mzte.de](https://platforms.psyverse.fun/directory.html#entry-559) | DE · 工具未核实正文
+- [ntfy.tedomum.fr (TeDomum ntfy)](https://platforms.psyverse.fun/directory.html#entry-539) | FR · 工具未核实正文
+- [ntfy.uk](https://platforms.psyverse.fun/directory.html#entry-534) | EN · 工具未核实正文
+- [ntfy.private.coffee](https://platforms.psyverse.fun/directory.html#entry-530) | EN · 工具未核实正文
+- [ntfy.bsd.cafe](https://platforms.psyverse.fun/directory.html#entry-528) | EN · 工具未核实正文
+- [ntfy.nerdvpn.de](https://platforms.psyverse.fun/directory.html#entry-503) | EN · 工具未核实正文
+- [ntfy.adminforge.de](https://platforms.psyverse.fun/directory.html#entry-502) | EN · 工具未核实正文
+- [Psyverse Omniverse Apex (500终极枢纽)](https://platforms.psyverse.fun/directory.html#entry-500) | EN · 合并或镜像
+- [Freqtrade Algorithmic Community](https://platforms.psyverse.fun/directory.html#entry-430) | EN · 储备资源
+- [Hummingbot Community](https://platforms.psyverse.fun/directory.html#entry-429) | EN · 储备资源
+- [Free Software Foundation (FSF)](https://platforms.psyverse.fun/directory.html#entry-374) | EN · 储备资源
+- [Open Source Initiative (OSI)](https://platforms.psyverse.fun/directory.html#entry-373) | EN · 储备资源
+- [Psyverse Multi-Modal Nexus](https://platforms.psyverse.fun/directory.html#entry-365) | EN · 储备资源
+- [Nostr Sovereign Profile (Listr.lol)](https://platforms.psyverse.fun/directory.html#entry-285) | EN · 合并或镜像
+- [Nostr Sovereign Profile (Badges.page)](https://platforms.psyverse.fun/directory.html#entry-284) | EN · 合并或镜像
+- [Nostr Sovereign Profile (Nostr Directory)](https://platforms.psyverse.fun/directory.html#entry-268) | EN · 合并或镜像
+- [Nostr Sovereign Profile (Wherostr)](https://platforms.psyverse.fun/directory.html#entry-267) | EN · 合并或镜像
+- [Nostr Sovereign Profile (ZapLife)](https://platforms.psyverse.fun/directory.html#entry-266) | EN · 合并或镜像
+- [Nostr Sovereign Profile (NostrCheck)](https://platforms.psyverse.fun/directory.html#entry-265) | EN · 合并或镜像
+- [Nostr Sovereign Profile (Yakihonne)](https://platforms.psyverse.fun/directory.html#entry-264) | EN · 合并或镜像
+- [Nostr Sovereign Profile (Coracle)](https://platforms.psyverse.fun/directory.html#entry-257) | EN · 合并或镜像
+- [Nostr Sovereign Profile (Zap.stream)](https://platforms.psyverse.fun/directory.html#entry-256) | EN · 合并或镜像
+- [Nostr Sovereign Profile (Highlighter)](https://platforms.psyverse.fun/directory.html#entry-255) | EN · 合并或镜像
+- [Nostr Sovereign Profile (Lumina)](https://platforms.psyverse.fun/directory.html#entry-254) | EN · 合并或镜像
+- [Nostr Sovereign Profile (Yondar)](https://platforms.psyverse.fun/directory.html#entry-253) | EN · 合并或镜像
+- [Nostr Sovereign Profile (Jumble)](https://platforms.psyverse.fun/directory.html#entry-252) | EN · 合并或镜像
+- [Nostr Sovereign Profile (Nostter)](https://platforms.psyverse.fun/directory.html#entry-251) | EN · 合并或镜像
+- [Nostr Sovereign Profile (Iris)](https://platforms.psyverse.fun/directory.html#entry-249) | EN · 合并或镜像
+- [Nostr Sovereign Profile (Snort)](https://platforms.psyverse.fun/directory.html#entry-248) | EN · 合并或镜像
+- [Nostr Sovereign Profile (Primal)](https://platforms.psyverse.fun/directory.html#entry-247) | EN · 合并或镜像
+- [Nostr Sovereign Profile (Nostr.at)](https://platforms.psyverse.fun/directory.html#entry-246) | EN · 合并或镜像
+- [Lumina Rocks Nostr Client](https://platforms.psyverse.fun/directory.html#entry-220) | EN · 合并或镜像
+- [Nostr.at Gateway](https://platforms.psyverse.fun/directory.html#entry-219) | EN · 合并或镜像
+- [Yondar Nostr Web Client](https://platforms.psyverse.fun/directory.html#entry-218) | EN · 合并或镜像
+- [Nostr Nos.today Gateway](https://platforms.psyverse.fun/directory.html#entry-217) | AR · 合并或镜像
+- [Nostr Zap.stream Client](https://platforms.psyverse.fun/directory.html#entry-216) | EN · 合并或镜像
+- [Nostr Highlighter Client](https://platforms.psyverse.fun/directory.html#entry-215) | EN · 合并或镜像
+- [Surge.sh Dispatch Node](https://platforms.psyverse.fun/directory.html#entry-212) | EL · 合并或镜像
+- [Surge.sh Atlas Node](https://platforms.psyverse.fun/directory.html#entry-202) | AR · 合并或镜像
+- [Nostr Noogle Gateway](https://platforms.psyverse.fun/directory.html#entry-201) | YO · 合并或镜像
+- [Nostr Hamstr Client](https://platforms.psyverse.fun/directory.html#entry-199) | EN · 合并或镜像
+- [Nostr Jumble Client](https://platforms.psyverse.fun/directory.html#entry-198) | EN · 合并或镜像
+- [YakiHonne Web3 Publishing](https://platforms.psyverse.fun/directory.html#entry-193) | EN · 合并或镜像
+- [Nostr Iris Client (iris.to)](https://platforms.psyverse.fun/directory.html#entry-192) | EN · 合并或镜像
+- [Nostr Coracle Client](https://platforms.psyverse.fun/directory.html#entry-189) | EN · 合并或镜像
+- [Bluesky WhiteWind](https://platforms.psyverse.fun/directory.html#entry-184) | EN · 实发已核验
+- [Nostr Habla.news](https://platforms.psyverse.fun/directory.html#entry-183) | EN · 合并或镜像
+- [Mirror.xyz / Paragraph](https://platforms.psyverse.fun/directory.html#entry-182) | EN · 储备资源 · 作者入口候选
+- [Snapshot Governance](https://platforms.psyverse.fun/directory.html#entry-132) | EN · 储备资源
+- [Ethereum Magicians](https://platforms.psyverse.fun/directory.html#entry-131) | EN · 储备资源
+- [TradingView Ideas](https://platforms.psyverse.fun/directory.html#entry-130) | EN · 储备资源 · 作者入口候选
+- [CoinMarketCap Community](https://platforms.psyverse.fun/directory.html#entry-129) | EN · 储备资源 · 作者入口候选
+- [Zealy](https://platforms.psyverse.fun/directory.html#entry-128) | EN · 储备资源
+- [Galxe Community](https://platforms.psyverse.fun/directory.html#entry-127) | EN · 储备资源
+- [Damus / Nostr (njump.me)](https://platforms.psyverse.fun/directory.html#entry-126) | EN · 合并或镜像
+- [DeBank Stream](https://platforms.psyverse.fun/directory.html#entry-125) | EN · 储备资源 · 作者入口候选
+- [Lens Protocol / Hey](https://platforms.psyverse.fun/directory.html#entry-124) | EN · 储备资源 · 作者入口候选
+- [Farcaster / Warpcast](https://platforms.psyverse.fun/directory.html#entry-123) | EN · 储备资源 · 作者入口候选
+- [Bluesky](https://platforms.psyverse.fun/directory.html#entry-55) | EN · 实发已核验
+- [Nostr NIP-23 长文](https://platforms.psyverse.fun/directory.html#entry-53) | EN · 实发已核验
+- [Mastodon defcon.social](https://platforms.psyverse.fun/directory.html#entry-50) | EN · 待复核
+- [Nostr primal.net](https://platforms.psyverse.fun/directory.html#entry-46) | EN · 合并或镜像
+- [Nostr nostter.app](https://platforms.psyverse.fun/directory.html#entry-45) | EN · 合并或镜像
+- [Nostr snort.social](https://platforms.psyverse.fun/directory.html#entry-44) | EN · 合并或镜像
+- [Friendica inne.city](https://platforms.psyverse.fun/directory.html#entry-41) | EN · 待复核
+- [Friendica world](https://platforms.psyverse.fun/directory.html#entry-40) | EN · 待复核
+- [toot.wales](https://platforms.psyverse.fun/directory.html#entry-29) | EN · 待复核
+- [Mastodon mastodon.bida.im](https://platforms.psyverse.fun/directory.html#entry-23) | EN · 待复核
+- [Mastodon qlub.social](https://platforms.psyverse.fun/directory.html#entry-22) | FR · 待复核
+- [Mastodon 101010.pl](https://platforms.psyverse.fun/directory.html#entry-21) | EN · 待复核
+- [Mastodon mastodon.au](https://platforms.psyverse.fun/directory.html#entry-20) | EN · 待复核
+- [Mastodon social.vivaldi.net](https://platforms.psyverse.fun/directory.html#entry-19) | EN · 待复核
+- [Mastodon glasgow.social](https://platforms.psyverse.fun/directory.html#entry-18) | EN · 待复核
+- [Mastodon mstdn.plus](https://platforms.psyverse.fun/directory.html#entry-17) | EN · 待复核
+- [Mastodon mstdn.party](https://platforms.psyverse.fun/directory.html#entry-16) | EN · 待复核
+- [Mastodon piaille.fr](https://platforms.psyverse.fun/directory.html#entry-15) | FR · 待复核
+- [Mastodon ieji.de](https://platforms.psyverse.fun/directory.html#entry-14) | DE · 待复核
+- [Mastodon tilde.zone](https://platforms.psyverse.fun/directory.html#entry-13) | EN · 待复核
+- [Telegraph (×20语言)](https://platforms.psyverse.fun/directory.html#entry-1) | EN · 实发已核验
 
 ## 独立博客与出版
 
