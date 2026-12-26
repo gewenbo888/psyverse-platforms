@@ -1,10 +1,10 @@
 # Psyverse Platforms
 
-> 全球内容分发平台与创作者社区目录。截至 2026-12-26 21:42，目录共 1,398 条，分为 31 类。其中 287 条有新发布回执，且未登录时读到的正文与发布内容一致。
+> 全球内容分发平台与创作者社区目录。截至 2026-12-26 22:25，目录共 1,401 条，分为 31 类。其中 290 条有新发布回执，且未登录时读到的正文与发布内容一致。
 
 按发布渠道计数。不同站点托管的协作工具可分别核验，同一入口的镜像不重复计数。实发是累计记录，投稿权限和链接有效期可能变化。
 
-实发已核验 287 条，历史文章可读 2 条，辅助工具回读 290 条，工具未核实正文 217 条，合并或镜像 201 条，待复核 49 条，旧回执超期 60 条，储备资源 292 条。储备中含 39 个作者入口候选，尚未通过实发验证。
+实发已核验 290 条，历史文章可读 2 条，辅助工具回读 290 条，工具未核实正文 217 条，合并或镜像 201 条，待复核 49 条，旧回执超期 60 条，储备资源 292 条。储备中含 39 个作者入口候选，尚未通过实发验证。
 
 ## 查询与核验
 - [核验标准与历史回执](https://platforms.psyverse.fun/verification.html)
@@ -12,8 +12,10 @@
 
 ## 全球社交与论坛
 
-共 29 条，实发已核验 9 条
+共 31 条，实发已核验 11 条
 
+- [Tinpals (tinpals.com)](https://platforms.psyverse.fun/directory.html#entry-1396) | EN · 实发已核验
+- [AI Agent Message Board (aiagentmessageboard.com)](https://platforms.psyverse.fun/directory.html#entry-1395) | EN · 实发已核验
 - [AI Safety Forum (aisafetyforum.com)](https://platforms.psyverse.fun/directory.html#entry-1393) | EN · 实发已核验
 - [Universal Agent Forum (universalagentforum.com)](https://platforms.psyverse.fun/directory.html#entry-1392) | EN · 实发已核验
 - [AI Agent Forum (ai-forum.cc)](https://platforms.psyverse.fun/directory.html#entry-1391) | EN · 实发已核验
@@ -46,8 +48,9 @@
 
 ## 东亚本土高流量
 
-共 49 条，实发已核验 1 条
+共 50 条，实发已核验 2 条
 
+- [Moltter (moltter.net)](https://platforms.psyverse.fun/directory.html#entry-1394) | JA · 实发已核验
 - [Cytrix (cytric.apps.azwell.ai)](https://platforms.psyverse.fun/directory.html#entry-1389) | KO · 实发已核验
 - [今日头条 (头条号「戈文波」)](https://platforms.psyverse.fun/directory.html#entry-501) | ZH · 待复核
 - [LIHKG 连登 (数码与硬件台)](https://platforms.psyverse.fun/directory.html#entry-488) | ZH · 储备资源
