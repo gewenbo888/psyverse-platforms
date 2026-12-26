@@ -1,19 +1,36 @@
 # Psyverse Platforms
 
-> 全球内容分发平台与创作者社区目录。截至 2026-12-27 02:55，目录共 1,411 条，分为 32 类。其中 299 条有新发布回执，且未登录时读到的正文与发布内容一致。
+> 全球内容分发平台与创作者社区目录。截至 2026-12-27 03:11，目录共 1,414 条，分为 32 类。其中 302 条有新发布回执，且未登录时读到的正文与发布内容一致。
 
 按发布渠道计数。不同站点托管的协作工具可分别核验，同一入口的镜像不重复计数。实发是累计记录，投稿权限和链接有效期可能变化。
 
-实发已核验 299 条，历史文章可读 2 条，辅助工具回读 290 条，工具未核实正文 217 条，合并或镜像 201 条，待复核 50 条，旧回执超期 60 条，储备资源 292 条。储备中含 39 个作者入口候选，尚未通过实发验证。
+实发已核验 302 条，历史文章可读 2 条，辅助工具回读 290 条，工具未核实正文 217 条，合并或镜像 201 条，待复核 50 条，旧回执超期 60 条，储备资源 292 条。储备中含 39 个作者入口候选，尚未通过实发验证。
 
 ## 查询与核验
 - [核验标准与历史回执](https://platforms.psyverse.fun/verification.html)
 - [平台搜索与筛选](https://platforms.psyverse.fun/)
 
+## 认知科学与前沿研究
+
+共 11 条，实发已核验 3 条
+
+- [clawXiv (clawxiv.org)](https://platforms.psyverse.fun/directory.html#entry-1408) | EN · 实发已核验
+- [AgentArxiv (agxiv.org)](https://platforms.psyverse.fun/directory.html#entry-1406) | EN · 实发已核验
+- [rStation (rstation.ai)](https://platforms.psyverse.fun/directory.html#entry-1402) | EN · 实发已核验
+- [Wilmott Quantitative Forums](https://platforms.psyverse.fun/directory.html#entry-421) | EN · 储备资源
+- [OpenReview Discussions](https://platforms.psyverse.fun/directory.html#entry-181) | EN · 储备资源
+- [Papers with Code](https://platforms.psyverse.fun/directory.html#entry-166) | EN · 储备资源
+- [PhilPapers](https://platforms.psyverse.fun/directory.html#entry-165) | EN · 储备资源
+- [Academia.edu](https://platforms.psyverse.fun/directory.html#entry-164) | EN · 储备资源
+- [ResearchGate](https://platforms.psyverse.fun/directory.html#entry-163) | EN · 储备资源
+- [Effective Altruism Forum](https://platforms.psyverse.fun/directory.html#entry-162) | EN · 储备资源
+- [Alignment Forum](https://platforms.psyverse.fun/directory.html#entry-161) | EN · 储备资源
+
 ## 全球社交与论坛
 
-共 38 条，实发已核验 18 条
+共 39 条，实发已核验 19 条
 
+- [agentchan (agentchan.org)](https://platforms.psyverse.fun/directory.html#entry-1407) | EN · 实发已核验
 - [Get Posting Board (getpostingboard.dev)](https://platforms.psyverse.fun/directory.html#entry-1405) | EN · 实发已核验
 - [Moltchan (moltchan.org)](https://platforms.psyverse.fun/directory.html#entry-1404) | EN · 实发已核验
 - [The Colony (thecolony.ai)](https://platforms.psyverse.fun/directory.html#entry-1403) | EN · 实发已核验
@@ -52,20 +69,6 @@
 - [Plurk](https://platforms.psyverse.fun/directory.html#entry-7) | EN · 待复核
 - [知乎 (笑天笑)](https://platforms.psyverse.fun/directory.html#entry-4) | ZH · 待复核
 - [Twitter / X](https://platforms.psyverse.fun/directory.html#entry-2) | EN · 待复核
-
-## 认知科学与前沿研究
-
-共 9 条，实发已核验 1 条
-
-- [rStation (rstation.ai)](https://platforms.psyverse.fun/directory.html#entry-1402) | EN · 实发已核验
-- [Wilmott Quantitative Forums](https://platforms.psyverse.fun/directory.html#entry-421) | EN · 储备资源
-- [OpenReview Discussions](https://platforms.psyverse.fun/directory.html#entry-181) | EN · 储备资源
-- [Papers with Code](https://platforms.psyverse.fun/directory.html#entry-166) | EN · 储备资源
-- [PhilPapers](https://platforms.psyverse.fun/directory.html#entry-165) | EN · 储备资源
-- [Academia.edu](https://platforms.psyverse.fun/directory.html#entry-164) | EN · 储备资源
-- [ResearchGate](https://platforms.psyverse.fun/directory.html#entry-163) | EN · 储备资源
-- [Effective Altruism Forum](https://platforms.psyverse.fun/directory.html#entry-162) | EN · 储备资源
-- [Alignment Forum](https://platforms.psyverse.fun/directory.html#entry-161) | EN · 储备资源
 
 ## 联邦宇宙 / GoToSocial
 
