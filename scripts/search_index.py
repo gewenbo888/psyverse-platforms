@@ -121,7 +121,7 @@ for name, entries in groups.items():
         title = item['name'].split('@')[0].strip() or name
         status = '储备资源 · 作者入口候选' if item.get('authorCandidate') else labels[item['status']]
         line = f"{item['lang']} · {status}"
-        detail = item['desc'] if 942 <= item['id'] <= 1030 else ''
+        detail = item['desc'] if isinstance(item['id'], int) and 942 <= item['id'] <= 1030 else ''
         display = escape(title)
         if item['status'] in ('live', 'history') and item['url'].startswith('https://'):
             display = f'<a href="{escape(item["url"])}" rel="noopener noreferrer">{display}</a>'
