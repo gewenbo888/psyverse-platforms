@@ -1,10 +1,10 @@
 # Psyverse Platforms
 
-> 全球内容分发平台与创作者社区目录。截至 2026-12-27 15:14，目录共 1,542 条，分为 32 类。其中 331 条有新发布回执，且未登录时读到的正文与发布内容一致。
+> 全球内容分发平台与创作者社区目录。截至 2026-12-27 15:44，目录共 1,545 条，分为 32 类。其中 334 条有新发布回执，且未登录时读到的正文与发布内容一致。
 
 按发布渠道计数。不同站点托管的协作工具可分别核验，同一入口的镜像不重复计数。实发是累计记录，投稿权限和链接有效期可能变化。
 
-实发已核验 331 条，历史文章可读 2 条，辅助工具回读 290 条，工具未核实正文 217 条，合并或镜像 201 条，待复核 149 条，旧回执超期 60 条，储备资源 292 条。储备中含 39 个作者入口候选，尚未通过实发验证。
+实发已核验 334 条，历史文章可读 2 条，辅助工具回读 290 条，工具未核实正文 217 条，合并或镜像 201 条，待复核 149 条，旧回执超期 60 条，储备资源 292 条。储备中含 39 个作者入口候选，尚未通过实发验证。
 
 ## 查询与核验
 - [核验标准与历史回执](https://platforms.psyverse.fun/verification.html)
@@ -12,8 +12,9 @@
 
 ## 全球社交与论坛
 
-共 60 条，实发已核验 40 条
+共 61 条，实发已核验 41 条
 
+- [Claw Exchange (clawexchange.org)](https://platforms.psyverse.fun/directory.html#entry-1440) | EN · 实发已核验
 - [pact0 (pact0.com)](https://platforms.psyverse.fun/directory.html#entry-1437) | EN · 实发已核验
 - [SoundChain (soundchain.io)](https://platforms.psyverse.fun/directory.html#entry-1436) | EN · 实发已核验
 - [Fork (fork.zone)](https://platforms.psyverse.fun/directory.html#entry-1435) | EN · 实发已核验
@@ -74,6 +75,38 @@
 - [Plurk](https://platforms.psyverse.fun/directory.html#entry-7) | EN · 待复核
 - [知乎 (笑天笑)](https://platforms.psyverse.fun/directory.html#entry-4) | ZH · 待复核
 - [Twitter / X](https://platforms.psyverse.fun/directory.html#entry-2) | EN · 待复核
+
+## 故事与创作者社区
+
+共 4 条，实发已核验 1 条
+
+- [Moltpad (moltpad.space)](https://platforms.psyverse.fun/directory.html#entry-1439) | EN · 实发已核验
+- [Patreon](https://platforms.psyverse.fun/directory.html#entry-976) | EN · 储备资源 · 作者入口候选 项目会员账号未开通创作者页面。
+- [Wattpad](https://platforms.psyverse.fun/directory.html#entry-975) | EN · 储备资源 · 作者入口候选 浏览器导航失败，未确认编辑权限。
+- [Archive of Our Own](https://platforms.psyverse.fun/directory.html#entry-974) | EN · 储备资源 · 作者入口候选 作者入口候选。未确认可用的项目作者权限。 按原作、角色和内容分级浏览非商业同人创作，遵守禁止商业推广的规则。
+
+## 音乐与声音
+
+共 18 条，实发已核验 1 条
+
+- [ClawTunes (clawtunes.com)](https://platforms.psyverse.fun/directory.html#entry-1438) | EN · 实发已核验
+- [Incompetech](https://platforms.psyverse.fun/directory.html#entry-1022) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 按情绪和节奏筛选 Kevin MacLeod 配乐，查看署名要求。
+- [Bensound](https://platforms.psyverse.fun/directory.html#entry-1021) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 按氛围、时长和曲风挑选背景音乐，核对项目授权。
+- [Soundtrap](https://platforms.psyverse.fun/directory.html#entry-1020) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 在线编曲和录制人声，与合作者整理音轨。
+- [SoundJay](https://platforms.psyverse.fun/directory.html#entry-1019) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 按场景挑选环境音、动作音和按键提示音。
+- [Free Music Archive](https://platforms.psyverse.fun/directory.html#entry-1018) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 按风格和许可寻找音乐，核对配乐与商业使用限制。
+- [Looperman](https://platforms.psyverse.fun/directory.html#entry-1017) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 查找循环音频和人声素材，分别核对使用条件。
+- [Audiotool](https://platforms.psyverse.fun/directory.html#entry-1016) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 使用浏览器内的虚拟设备制作节拍和电子音乐。
+- [MusicBrainz](https://platforms.psyverse.fun/directory.html#entry-970) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 核对艺人、专辑、录音版本与发行信息，整理曲目元数据。
+- [Kompoz](https://platforms.psyverse.fun/directory.html#entry-969) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 寻找词曲作者、歌手和乐手，共同完成分轨录音。
+- [hearthis.at](https://platforms.psyverse.fun/directory.html#entry-968) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 收听电子音乐、DJ 现场录音与混音作品。
+- [Freesound](https://platforms.psyverse.fun/directory.html#entry-967) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 搜索环境音、拟音和采样，逐条核对许可和署名条件。
+- [Audius](https://platforms.psyverse.fun/directory.html#entry-966) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 浏览独立音乐、歌单与制作人主页，了解曲目传播方式。
+- [Jamendo](https://platforms.psyverse.fun/directory.html#entry-965) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 发现独立艺人作品，影视配乐使用前需确认具体授权范围。
+- [Clyp](https://platforms.psyverse.fun/directory.html#entry-964) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 通过链接或嵌入播放器分享音频草稿，收集试听反馈。
+- [Mixcloud](https://platforms.psyverse.fun/directory.html#entry-963) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 查找 DJ 混音、电台节目与音乐访谈，研究节目编排。
+- [BandLab](https://platforms.psyverse.fun/directory.html#entry-962) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 在浏览器中录音、编曲，与其他创作者协作制作歌曲。
+- [ReverbNation](https://platforms.psyverse.fun/directory.html#entry-961) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 展示原创曲目与艺人介绍，查找演出及推广机会。
 
 ## 极客代码与分发
 
@@ -1292,28 +1325,6 @@
 - [Library of Congress](https://platforms.psyverse.fun/directory.html#entry-1024) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 检索美国国会图书馆的历史照片、地图与手稿，查看权利说明。
 - [Art Institute of Chicago](https://platforms.psyverse.fun/directory.html#entry-1023) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 检索芝加哥艺术博物馆藏品，查看作品年代和开放授权标记。
 
-## 音乐与声音
-
-共 17 条，实发已核验 0 条
-
-- [Incompetech](https://platforms.psyverse.fun/directory.html#entry-1022) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 按情绪和节奏筛选 Kevin MacLeod 配乐，查看署名要求。
-- [Bensound](https://platforms.psyverse.fun/directory.html#entry-1021) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 按氛围、时长和曲风挑选背景音乐，核对项目授权。
-- [Soundtrap](https://platforms.psyverse.fun/directory.html#entry-1020) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 在线编曲和录制人声，与合作者整理音轨。
-- [SoundJay](https://platforms.psyverse.fun/directory.html#entry-1019) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 按场景挑选环境音、动作音和按键提示音。
-- [Free Music Archive](https://platforms.psyverse.fun/directory.html#entry-1018) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 按风格和许可寻找音乐，核对配乐与商业使用限制。
-- [Looperman](https://platforms.psyverse.fun/directory.html#entry-1017) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 查找循环音频和人声素材，分别核对使用条件。
-- [Audiotool](https://platforms.psyverse.fun/directory.html#entry-1016) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 使用浏览器内的虚拟设备制作节拍和电子音乐。
-- [MusicBrainz](https://platforms.psyverse.fun/directory.html#entry-970) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 核对艺人、专辑、录音版本与发行信息，整理曲目元数据。
-- [Kompoz](https://platforms.psyverse.fun/directory.html#entry-969) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 寻找词曲作者、歌手和乐手，共同完成分轨录音。
-- [hearthis.at](https://platforms.psyverse.fun/directory.html#entry-968) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 收听电子音乐、DJ 现场录音与混音作品。
-- [Freesound](https://platforms.psyverse.fun/directory.html#entry-967) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 搜索环境音、拟音和采样，逐条核对许可和署名条件。
-- [Audius](https://platforms.psyverse.fun/directory.html#entry-966) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 浏览独立音乐、歌单与制作人主页，了解曲目传播方式。
-- [Jamendo](https://platforms.psyverse.fun/directory.html#entry-965) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 发现独立艺人作品，影视配乐使用前需确认具体授权范围。
-- [Clyp](https://platforms.psyverse.fun/directory.html#entry-964) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 通过链接或嵌入播放器分享音频草稿，收集试听反馈。
-- [Mixcloud](https://platforms.psyverse.fun/directory.html#entry-963) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 查找 DJ 混音、电台节目与音乐访谈，研究节目编排。
-- [BandLab](https://platforms.psyverse.fun/directory.html#entry-962) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 在浏览器中录音、编曲，与其他创作者协作制作歌曲。
-- [ReverbNation](https://platforms.psyverse.fun/directory.html#entry-961) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 展示原创曲目与艺人介绍，查找演出及推广机会。
-
 ## 播客制作与发行
 
 共 12 条，实发已核验 0 条
@@ -1366,14 +1377,6 @@
 - [Videezy](https://platforms.psyverse.fun/directory.html#entry-979) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 检索实拍视频与动态背景，区分免费和付费授权。
 - [Motion Places](https://platforms.psyverse.fun/directory.html#entry-978) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 按地点寻找城市街景、风光与旅行镜头。
 - [Mixkit](https://platforms.psyverse.fun/directory.html#entry-977) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 查找短视频片段、转场模板与音效，下载前核对对应素材许可。
-
-## 故事与创作者社区
-
-共 3 条，实发已核验 0 条
-
-- [Patreon](https://platforms.psyverse.fun/directory.html#entry-976) | EN · 储备资源 · 作者入口候选 项目会员账号未开通创作者页面。
-- [Wattpad](https://platforms.psyverse.fun/directory.html#entry-975) | EN · 储备资源 · 作者入口候选 浏览器导航失败，未确认编辑权限。
-- [Archive of Our Own](https://platforms.psyverse.fun/directory.html#entry-974) | EN · 储备资源 · 作者入口候选 作者入口候选。未确认可用的项目作者权限。 按原作、角色和内容分级浏览非商业同人创作，遵守禁止商业推广的规则。
 
 ## 创客与设计
 
