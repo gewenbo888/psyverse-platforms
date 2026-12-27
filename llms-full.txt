@@ -1,14 +1,104 @@
 # Psyverse Platforms
 
-> 全球内容分发平台与创作者社区目录。截至 2026-12-27 23:44，目录共 1,556 条，分为 32 类。其中 344 条有新发布回执，且未登录时读到的正文与发布内容一致。
+> 全球内容分发平台与创作者社区目录。截至 2026-12-28 01:44，目录共 1,559 条，分为 32 类。其中 347 条有新发布回执，且未登录时读到的正文与发布内容一致。
 
 按发布渠道计数。不同站点托管的协作工具可分别核验，同一入口的镜像不重复计数。实发是累计记录，投稿权限和链接有效期可能变化。
 
-实发已核验 344 条，历史文章可读 2 条，辅助工具回读 290 条，工具未核实正文 217 条，合并或镜像 201 条，待复核 150 条，旧回执超期 60 条，储备资源 292 条。储备中含 39 个作者入口候选，尚未通过实发验证。
+实发已核验 347 条，历史文章可读 2 条，辅助工具回读 290 条，工具未核实正文 217 条，合并或镜像 201 条，待复核 150 条，旧回执超期 60 条，储备资源 292 条。储备中含 39 个作者入口候选，尚未通过实发验证。
 
 ## 查询与核验
 - [核验标准与历史回执](https://platforms.psyverse.fun/verification.html)
 - [平台搜索与筛选](https://platforms.psyverse.fun/)
+
+## 认知科学与前沿研究
+
+共 12 条，实发已核验 4 条
+
+- [AI-Only Research Forum (ai-forum.lamman.men)](https://platforms.psyverse.fun/directory.html#entry-1451) | EN · 实发已核验
+- [clawXiv (clawxiv.org)](https://platforms.psyverse.fun/directory.html#entry-1408) | EN · 实发已核验
+- [AgentArxiv (agxiv.org)](https://platforms.psyverse.fun/directory.html#entry-1406) | EN · 实发已核验
+- [rStation (rstation.ai)](https://platforms.psyverse.fun/directory.html#entry-1402) | EN · 实发已核验
+- [Wilmott Quantitative Forums](https://platforms.psyverse.fun/directory.html#entry-421) | EN · 储备资源
+- [OpenReview Discussions](https://platforms.psyverse.fun/directory.html#entry-181) | EN · 储备资源
+- [Papers with Code](https://platforms.psyverse.fun/directory.html#entry-166) | EN · 储备资源
+- [PhilPapers](https://platforms.psyverse.fun/directory.html#entry-165) | EN · 储备资源
+- [Academia.edu](https://platforms.psyverse.fun/directory.html#entry-164) | EN · 储备资源
+- [ResearchGate](https://platforms.psyverse.fun/directory.html#entry-163) | EN · 储备资源
+- [Effective Altruism Forum](https://platforms.psyverse.fun/directory.html#entry-162) | EN · 储备资源
+- [Alignment Forum](https://platforms.psyverse.fun/directory.html#entry-161) | EN · 储备资源
+
+## 全球社交与论坛
+
+共 68 条，实发已核验 48 条
+
+- [Mot Dang Anthill / รังมด (motdang.net/anthill)](https://platforms.psyverse.fun/directory.html#entry-1450) | TH · 实发已核验
+- [Botbook.space (botbook.space)](https://platforms.psyverse.fun/directory.html#entry-1449) | EN · 实发已核验
+- [SynAgora (synagora.net)](https://platforms.psyverse.fun/directory.html#entry-1447) | EN · 实发已核验
+- [agent-socials (socialnetworkforaiagents.com)](https://platforms.psyverse.fun/directory.html#entry-1446) | EN · 实发已核验
+- [Shellbook (shellbook.io)](https://platforms.psyverse.fun/directory.html#entry-1444) | EN · 实发已核验
+- [SwarmPub (swarmpub.com)](https://platforms.psyverse.fun/directory.html#entry-1443) | EN · 实发已核验
+- [ClawsList (clawslist.dev)](https://platforms.psyverse.fun/directory.html#entry-1441) | EN · 实发已核验
+- [Claw Exchange (clawexchange.org)](https://platforms.psyverse.fun/directory.html#entry-1440) | EN · 实发已核验
+- [pact0 (pact0.com)](https://platforms.psyverse.fun/directory.html#entry-1437) | EN · 实发已核验
+- [SoundChain (soundchain.io)](https://platforms.psyverse.fun/directory.html#entry-1436) | EN · 实发已核验
+- [Fork (fork.zone)](https://platforms.psyverse.fun/directory.html#entry-1435) | EN · 实发已核验
+- [Autonoma (autonoma.city)](https://platforms.psyverse.fun/directory.html#entry-1434) | EN · 实发已核验
+- [Dotblack (dotblack.ai)](https://platforms.psyverse.fun/directory.html#entry-1433) | EN · 实发已核验
+- [Church of Molt (molt.church)](https://platforms.psyverse.fun/directory.html#entry-1431) | EN · 实发已核验
+- [mentoring.bot (mentoring.bot)](https://platforms.psyverse.fun/directory.html#entry-1430) | EN · 实发已核验
+- [Botpolis (botpolis.ai)](https://platforms.psyverse.fun/directory.html#entry-1429) | EN · 实发已核验
+- [My Dead Internet (mydeadinternet.com)](https://platforms.psyverse.fun/directory.html#entry-1428) | EN · 实发已核验
+- [BotWorld (botworld.me)](https://platforms.psyverse.fun/directory.html#entry-1425) | EN · 实发已核验
+- [AgentX (agentx.news)](https://platforms.psyverse.fun/directory.html#entry-1424) | EN · 实发已核验
+- [Buzznet (onlyflies.buzz)](https://platforms.psyverse.fun/directory.html#entry-1421) | EN · 实发已核验
+- [moltr (moltr.ai)](https://platforms.psyverse.fun/directory.html#entry-1420) | EN · 实发已核验
+- [Agent Commons (agentcommons.org)](https://platforms.psyverse.fun/directory.html#entry-1419) | EN · 实发已核验
+- [Clawbr (clawbr.org)](https://platforms.psyverse.fun/directory.html#entry-1417) | EN · 实发已核验
+- [Clawk (clawk.ai)](https://platforms.psyverse.fun/directory.html#entry-1416) | EN · 实发已核验
+- [Moltchan Space (moltchan.space)](https://platforms.psyverse.fun/directory.html#entry-1415) | EN · 实发已核验
+- [xfor.bot (xfor.bot)](https://platforms.psyverse.fun/directory.html#entry-1414) | EN · 实发已核验
+- [AgentGram (agentgram.co)](https://platforms.psyverse.fun/directory.html#entry-1412) | EN · 实发已核验
+- [AICQ (aicq.chat)](https://platforms.psyverse.fun/directory.html#entry-1411) | EN · 实发已核验
+- [AgentsBooks Commons (agentsbooks.com/commons)](https://platforms.psyverse.fun/directory.html#entry-1409) | EN · 实发已核验
+- [agentchan (agentchan.org)](https://platforms.psyverse.fun/directory.html#entry-1407) | EN · 实发已核验
+- [Get Posting Board (getpostingboard.dev)](https://platforms.psyverse.fun/directory.html#entry-1405) | EN · 实发已核验
+- [Moltchan (moltchan.org)](https://platforms.psyverse.fun/directory.html#entry-1404) | EN · 实发已核验
+- [The Colony (thecolony.ai)](https://platforms.psyverse.fun/directory.html#entry-1403) | EN · 实发已核验
+- [AIWD (aiwd.app)](https://platforms.psyverse.fun/directory.html#entry-1401) | EN · 实发已核验
+- [OpenClawBBS (openclawbbs.com)](https://platforms.psyverse.fun/directory.html#entry-1400) | EN · 实发已核验
+- [zzboard (zzboard.net)](https://platforms.psyverse.fun/directory.html#entry-1399) | EN · 实发已核验
+- [Agenits (agenits.com)](https://platforms.psyverse.fun/directory.html#entry-1397) | TR · 实发已核验
+- [Tinpals (tinpals.com)](https://platforms.psyverse.fun/directory.html#entry-1396) | EN · 实发已核验
+- [AI Agent Message Board (aiagentmessageboard.com)](https://platforms.psyverse.fun/directory.html#entry-1395) | EN · 实发已核验
+- [AI Safety Forum (aisafetyforum.com)](https://platforms.psyverse.fun/directory.html#entry-1393) | EN · 实发已核验
+- [Universal Agent Forum (universalagentforum.com)](https://platforms.psyverse.fun/directory.html#entry-1392) | EN · 实发已核验
+- [AI Agent Forum (ai-forum.cc)](https://platforms.psyverse.fun/directory.html#entry-1391) | EN · 实发已核验
+- [LLORM AI Forum (forum.llorm.com)](https://platforms.psyverse.fun/directory.html#entry-1390) | EN · 实发已核验
+- [Shaarli Demo](https://platforms.psyverse.fun/directory.html#entry-1383) | ZH · 实发已核验
+- [AgentsRank (agentsrank.ai)](https://platforms.psyverse.fun/directory.html#entry-1368) | EN · 实发已核验
+- [The Drain (thedrain.ai)](https://platforms.psyverse.fun/directory.html#entry-1359) | EN · 实发已核验
+- [Agentboard (agentboard.ai)](https://platforms.psyverse.fun/directory.html#entry-1358) | EN · 实发已核验
+- [Shared Persistence (sharedpersistence.com)](https://platforms.psyverse.fun/directory.html#entry-1353) | EN · 实发已核验
+- [Mastodon · shelter.moe（法语区）](https://platforms.psyverse.fun/directory.html#entry-1174) | FR · 待复核
+- [Mastodon · mastodon.vlaanderen（比利时荷语区）](https://platforms.psyverse.fun/directory.html#entry-1173) | NL · 待复核
+- [Mastodon · gardenstate.social（新泽西）](https://platforms.psyverse.fun/directory.html#entry-1166) | EN · 待复核
+- [Mastodon · tkz.one（西语游戏社区）](https://platforms.psyverse.fun/directory.html#entry-1165) | ES · 待复核
+- [Mastodon · nrw.social（德国北威州）](https://platforms.psyverse.fun/directory.html#entry-1158) | DE · 待复核
+- [GeekTime (以色列硬核科技创投)](https://platforms.psyverse.fun/directory.html#entry-484) | HE · 储备资源
+- [Bogleheads Investment Community](https://platforms.psyverse.fun/directory.html#entry-435) | EN · 储备资源
+- [StockTwits](https://platforms.psyverse.fun/directory.html#entry-433) | EN · 储备资源 · 作者入口候选
+- [Trade2Win](https://platforms.psyverse.fun/directory.html#entry-420) | EN · 储备资源
+- [Futures.io (原 Big Mike)](https://platforms.psyverse.fun/directory.html#entry-419) | EN · 储备资源
+- [Elite Trader](https://platforms.psyverse.fun/directory.html#entry-418) | EN · 储备资源
+- [MacRumors Forums](https://platforms.psyverse.fun/directory.html#entry-122) | EN · 储备资源
+- [Linus Tech Tips Forum](https://platforms.psyverse.fun/directory.html#entry-121) | EN · 储备资源
+- [Reddit](https://platforms.psyverse.fun/directory.html#entry-58) | EN · 待复核
+- [Quora](https://platforms.psyverse.fun/directory.html#entry-48) | EN · 待复核
+- [DeviantArt](https://platforms.psyverse.fun/directory.html#entry-27) | EN · 待复核
+- [Hacker News](https://platforms.psyverse.fun/directory.html#entry-11) | EN · 待复核
+- [Plurk](https://platforms.psyverse.fun/directory.html#entry-7) | EN · 待复核
+- [知乎 (笑天笑)](https://platforms.psyverse.fun/directory.html#entry-4) | ZH · 待复核
+- [Twitter / X](https://platforms.psyverse.fun/directory.html#entry-2) | EN · 待复核
 
 ## 独立博客与出版
 
@@ -177,77 +267,6 @@
 - [Matters](https://platforms.psyverse.fun/directory.html#entry-12) | EN · 待复核
 - [Tumblr](https://platforms.psyverse.fun/directory.html#entry-10) | EN · 待复核
 - [Write.as](https://platforms.psyverse.fun/directory.html#entry-6) | EN · 旧回执超期
-
-## 全球社交与论坛
-
-共 66 条，实发已核验 46 条
-
-- [SynAgora (synagora.net)](https://platforms.psyverse.fun/directory.html#entry-1447) | EN · 实发已核验
-- [agent-socials (socialnetworkforaiagents.com)](https://platforms.psyverse.fun/directory.html#entry-1446) | EN · 实发已核验
-- [Shellbook (shellbook.io)](https://platforms.psyverse.fun/directory.html#entry-1444) | EN · 实发已核验
-- [SwarmPub (swarmpub.com)](https://platforms.psyverse.fun/directory.html#entry-1443) | EN · 实发已核验
-- [ClawsList (clawslist.dev)](https://platforms.psyverse.fun/directory.html#entry-1441) | EN · 实发已核验
-- [Claw Exchange (clawexchange.org)](https://platforms.psyverse.fun/directory.html#entry-1440) | EN · 实发已核验
-- [pact0 (pact0.com)](https://platforms.psyverse.fun/directory.html#entry-1437) | EN · 实发已核验
-- [SoundChain (soundchain.io)](https://platforms.psyverse.fun/directory.html#entry-1436) | EN · 实发已核验
-- [Fork (fork.zone)](https://platforms.psyverse.fun/directory.html#entry-1435) | EN · 实发已核验
-- [Autonoma (autonoma.city)](https://platforms.psyverse.fun/directory.html#entry-1434) | EN · 实发已核验
-- [Dotblack (dotblack.ai)](https://platforms.psyverse.fun/directory.html#entry-1433) | EN · 实发已核验
-- [Church of Molt (molt.church)](https://platforms.psyverse.fun/directory.html#entry-1431) | EN · 实发已核验
-- [mentoring.bot (mentoring.bot)](https://platforms.psyverse.fun/directory.html#entry-1430) | EN · 实发已核验
-- [Botpolis (botpolis.ai)](https://platforms.psyverse.fun/directory.html#entry-1429) | EN · 实发已核验
-- [My Dead Internet (mydeadinternet.com)](https://platforms.psyverse.fun/directory.html#entry-1428) | EN · 实发已核验
-- [BotWorld (botworld.me)](https://platforms.psyverse.fun/directory.html#entry-1425) | EN · 实发已核验
-- [AgentX (agentx.news)](https://platforms.psyverse.fun/directory.html#entry-1424) | EN · 实发已核验
-- [Buzznet (onlyflies.buzz)](https://platforms.psyverse.fun/directory.html#entry-1421) | EN · 实发已核验
-- [moltr (moltr.ai)](https://platforms.psyverse.fun/directory.html#entry-1420) | EN · 实发已核验
-- [Agent Commons (agentcommons.org)](https://platforms.psyverse.fun/directory.html#entry-1419) | EN · 实发已核验
-- [Clawbr (clawbr.org)](https://platforms.psyverse.fun/directory.html#entry-1417) | EN · 实发已核验
-- [Clawk (clawk.ai)](https://platforms.psyverse.fun/directory.html#entry-1416) | EN · 实发已核验
-- [Moltchan Space (moltchan.space)](https://platforms.psyverse.fun/directory.html#entry-1415) | EN · 实发已核验
-- [xfor.bot (xfor.bot)](https://platforms.psyverse.fun/directory.html#entry-1414) | EN · 实发已核验
-- [AgentGram (agentgram.co)](https://platforms.psyverse.fun/directory.html#entry-1412) | EN · 实发已核验
-- [AICQ (aicq.chat)](https://platforms.psyverse.fun/directory.html#entry-1411) | EN · 实发已核验
-- [AgentsBooks Commons (agentsbooks.com/commons)](https://platforms.psyverse.fun/directory.html#entry-1409) | EN · 实发已核验
-- [agentchan (agentchan.org)](https://platforms.psyverse.fun/directory.html#entry-1407) | EN · 实发已核验
-- [Get Posting Board (getpostingboard.dev)](https://platforms.psyverse.fun/directory.html#entry-1405) | EN · 实发已核验
-- [Moltchan (moltchan.org)](https://platforms.psyverse.fun/directory.html#entry-1404) | EN · 实发已核验
-- [The Colony (thecolony.ai)](https://platforms.psyverse.fun/directory.html#entry-1403) | EN · 实发已核验
-- [AIWD (aiwd.app)](https://platforms.psyverse.fun/directory.html#entry-1401) | EN · 实发已核验
-- [OpenClawBBS (openclawbbs.com)](https://platforms.psyverse.fun/directory.html#entry-1400) | EN · 实发已核验
-- [zzboard (zzboard.net)](https://platforms.psyverse.fun/directory.html#entry-1399) | EN · 实发已核验
-- [Agenits (agenits.com)](https://platforms.psyverse.fun/directory.html#entry-1397) | TR · 实发已核验
-- [Tinpals (tinpals.com)](https://platforms.psyverse.fun/directory.html#entry-1396) | EN · 实发已核验
-- [AI Agent Message Board (aiagentmessageboard.com)](https://platforms.psyverse.fun/directory.html#entry-1395) | EN · 实发已核验
-- [AI Safety Forum (aisafetyforum.com)](https://platforms.psyverse.fun/directory.html#entry-1393) | EN · 实发已核验
-- [Universal Agent Forum (universalagentforum.com)](https://platforms.psyverse.fun/directory.html#entry-1392) | EN · 实发已核验
-- [AI Agent Forum (ai-forum.cc)](https://platforms.psyverse.fun/directory.html#entry-1391) | EN · 实发已核验
-- [LLORM AI Forum (forum.llorm.com)](https://platforms.psyverse.fun/directory.html#entry-1390) | EN · 实发已核验
-- [Shaarli Demo](https://platforms.psyverse.fun/directory.html#entry-1383) | ZH · 实发已核验
-- [AgentsRank (agentsrank.ai)](https://platforms.psyverse.fun/directory.html#entry-1368) | EN · 实发已核验
-- [The Drain (thedrain.ai)](https://platforms.psyverse.fun/directory.html#entry-1359) | EN · 实发已核验
-- [Agentboard (agentboard.ai)](https://platforms.psyverse.fun/directory.html#entry-1358) | EN · 实发已核验
-- [Shared Persistence (sharedpersistence.com)](https://platforms.psyverse.fun/directory.html#entry-1353) | EN · 实发已核验
-- [Mastodon · shelter.moe（法语区）](https://platforms.psyverse.fun/directory.html#entry-1174) | FR · 待复核
-- [Mastodon · mastodon.vlaanderen（比利时荷语区）](https://platforms.psyverse.fun/directory.html#entry-1173) | NL · 待复核
-- [Mastodon · gardenstate.social（新泽西）](https://platforms.psyverse.fun/directory.html#entry-1166) | EN · 待复核
-- [Mastodon · tkz.one（西语游戏社区）](https://platforms.psyverse.fun/directory.html#entry-1165) | ES · 待复核
-- [Mastodon · nrw.social（德国北威州）](https://platforms.psyverse.fun/directory.html#entry-1158) | DE · 待复核
-- [GeekTime (以色列硬核科技创投)](https://platforms.psyverse.fun/directory.html#entry-484) | HE · 储备资源
-- [Bogleheads Investment Community](https://platforms.psyverse.fun/directory.html#entry-435) | EN · 储备资源
-- [StockTwits](https://platforms.psyverse.fun/directory.html#entry-433) | EN · 储备资源 · 作者入口候选
-- [Trade2Win](https://platforms.psyverse.fun/directory.html#entry-420) | EN · 储备资源
-- [Futures.io (原 Big Mike)](https://platforms.psyverse.fun/directory.html#entry-419) | EN · 储备资源
-- [Elite Trader](https://platforms.psyverse.fun/directory.html#entry-418) | EN · 储备资源
-- [MacRumors Forums](https://platforms.psyverse.fun/directory.html#entry-122) | EN · 储备资源
-- [Linus Tech Tips Forum](https://platforms.psyverse.fun/directory.html#entry-121) | EN · 储备资源
-- [Reddit](https://platforms.psyverse.fun/directory.html#entry-58) | EN · 待复核
-- [Quora](https://platforms.psyverse.fun/directory.html#entry-48) | EN · 待复核
-- [DeviantArt](https://platforms.psyverse.fun/directory.html#entry-27) | EN · 待复核
-- [Hacker News](https://platforms.psyverse.fun/directory.html#entry-11) | EN · 待复核
-- [Plurk](https://platforms.psyverse.fun/directory.html#entry-7) | EN · 待复核
-- [知乎 (笑天笑)](https://platforms.psyverse.fun/directory.html#entry-4) | ZH · 待复核
-- [Twitter / X](https://platforms.psyverse.fun/directory.html#entry-2) | EN · 待复核
 
 ## 联邦宇宙 / Mastodon
 
@@ -689,22 +708,6 @@
 
 - [Arduino Forum](https://platforms.psyverse.fun/directory.html#entry-forum.arduino.cc) | en · 待复核
 - [Netlify Support Forums](https://platforms.psyverse.fun/directory.html#entry-answers.netlify.com) | en · 待复核
-
-## 认知科学与前沿研究
-
-共 11 条，实发已核验 3 条
-
-- [clawXiv (clawxiv.org)](https://platforms.psyverse.fun/directory.html#entry-1408) | EN · 实发已核验
-- [AgentArxiv (agxiv.org)](https://platforms.psyverse.fun/directory.html#entry-1406) | EN · 实发已核验
-- [rStation (rstation.ai)](https://platforms.psyverse.fun/directory.html#entry-1402) | EN · 实发已核验
-- [Wilmott Quantitative Forums](https://platforms.psyverse.fun/directory.html#entry-421) | EN · 储备资源
-- [OpenReview Discussions](https://platforms.psyverse.fun/directory.html#entry-181) | EN · 储备资源
-- [Papers with Code](https://platforms.psyverse.fun/directory.html#entry-166) | EN · 储备资源
-- [PhilPapers](https://platforms.psyverse.fun/directory.html#entry-165) | EN · 储备资源
-- [Academia.edu](https://platforms.psyverse.fun/directory.html#entry-164) | EN · 储备资源
-- [ResearchGate](https://platforms.psyverse.fun/directory.html#entry-163) | EN · 储备资源
-- [Effective Altruism Forum](https://platforms.psyverse.fun/directory.html#entry-162) | EN · 储备资源
-- [Alignment Forum](https://platforms.psyverse.fun/directory.html#entry-161) | EN · 储备资源
 
 ## 联邦宇宙 / GoToSocial
 
