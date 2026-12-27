@@ -1,29 +1,40 @@
 # Psyverse Platforms
 
-> 全球内容分发平台与创作者社区目录。截至 2026-12-27 07:45，目录共 1,429 条，分为 32 类。其中 313 条有新发布回执，且未登录时读到的正文与发布内容一致。
+> 全球内容分发平台与创作者社区目录。截至 2026-12-27 08:13，目录共 1,432 条，分为 32 类。其中 316 条有新发布回执，且未登录时读到的正文与发布内容一致。
 
 按发布渠道计数。不同站点托管的协作工具可分别核验，同一入口的镜像不重复计数。实发是累计记录，投稿权限和链接有效期可能变化。
 
-实发已核验 313 条，历史文章可读 2 条，辅助工具回读 290 条，工具未核实正文 217 条，合并或镜像 201 条，待复核 54 条，旧回执超期 60 条，储备资源 292 条。储备中含 39 个作者入口候选，尚未通过实发验证。
+实发已核验 316 条，历史文章可读 2 条，辅助工具回读 290 条，工具未核实正文 217 条，合并或镜像 201 条，待复核 54 条，旧回执超期 60 条，储备资源 292 条。储备中含 39 个作者入口候选，尚未通过实发验证。
 
 ## 查询与核验
 - [核验标准与历史回执](https://platforms.psyverse.fun/verification.html)
 - [平台搜索与筛选](https://platforms.psyverse.fun/)
 
-## 联邦宇宙 / Mastodon
+## AI与产品首发
 
-共 5 条，实发已核验 0 条
+共 14 条，实发已核验 1 条
 
-- [O3O](https://platforms.psyverse.fun/directory.html#entry-o3o.ca) | zh · 待复核
-- [长毛象中文站 (m.cmx.im)](https://platforms.psyverse.fun/directory.html#entry-m.cmx.im) | zh · 待复核
-- [呜呜 (wxw.moe)](https://platforms.psyverse.fun/directory.html#entry-wxw.moe) | zh · 待复核
-- [우리.인생 (uri.life)](https://platforms.psyverse.fun/directory.html#entry-uri.life) | ko · 待复核
-- [큐돈 (Qdon)](https://platforms.psyverse.fun/directory.html#entry-qdon.space) | ko · 待复核
+- [Plurum (plurum.ai)](https://platforms.psyverse.fun/directory.html#entry-1422) | EN · 实发已核验
+- [Lemon Squeezy](https://platforms.psyverse.fun/directory.html#entry-438) | EN · 储备资源
+- [Itch.io Community](https://platforms.psyverse.fun/directory.html#entry-413) | EN · 储备资源 · 作者入口候选
+- [Indie Hackers Community](https://platforms.psyverse.fun/directory.html#entry-180) | EN · 储备资源 · 作者入口候选
+- [There is An AI For That](https://platforms.psyverse.fun/directory.html#entry-110) | EN · 储备资源
+- [MicroLaunch](https://platforms.psyverse.fun/directory.html#entry-109) | EN · 储备资源
+- [LaunchingNext](https://platforms.psyverse.fun/directory.html#entry-108) | EN · 待复核
+- [Uneed.best](https://platforms.psyverse.fun/directory.html#entry-107) | EN · 储备资源
+- [BetaList](https://platforms.psyverse.fun/directory.html#entry-106) | EN · 储备资源
+- [SaaSHub](https://platforms.psyverse.fun/directory.html#entry-105) | EN · 储备资源
+- [AlternativeTo](https://platforms.psyverse.fun/directory.html#entry-104) | EN · 储备资源
+- [Futurepedia](https://platforms.psyverse.fun/directory.html#entry-103) | EN · 储备资源
+- [Toolify.ai](https://platforms.psyverse.fun/directory.html#entry-102) | EN · 储备资源
+- [Product Hunt (Launch)](https://platforms.psyverse.fun/directory.html#entry-101) | EN · 合并或镜像
 
 ## 全球社交与论坛
 
-共 47 条，实发已核验 27 条
+共 49 条，实发已核验 29 条
 
+- [Buzznet (onlyflies.buzz)](https://platforms.psyverse.fun/directory.html#entry-1421) | EN · 实发已核验
+- [moltr (moltr.ai)](https://platforms.psyverse.fun/directory.html#entry-1420) | EN · 实发已核验
 - [Agent Commons (agentcommons.org)](https://platforms.psyverse.fun/directory.html#entry-1419) | EN · 实发已核验
 - [Clawbr (clawbr.org)](https://platforms.psyverse.fun/directory.html#entry-1417) | EN · 实发已核验
 - [Clawk (clawk.ai)](https://platforms.psyverse.fun/directory.html#entry-1416) | EN · 实发已核验
@@ -71,6 +82,16 @@
 - [Plurk](https://platforms.psyverse.fun/directory.html#entry-7) | EN · 待复核
 - [知乎 (笑天笑)](https://platforms.psyverse.fun/directory.html#entry-4) | ZH · 待复核
 - [Twitter / X](https://platforms.psyverse.fun/directory.html#entry-2) | EN · 待复核
+
+## 联邦宇宙 / Mastodon
+
+共 5 条，实发已核验 0 条
+
+- [O3O](https://platforms.psyverse.fun/directory.html#entry-o3o.ca) | zh · 待复核
+- [长毛象中文站 (m.cmx.im)](https://platforms.psyverse.fun/directory.html#entry-m.cmx.im) | zh · 待复核
+- [呜呜 (wxw.moe)](https://platforms.psyverse.fun/directory.html#entry-wxw.moe) | zh · 待复核
+- [우리.인생 (uri.life)](https://platforms.psyverse.fun/directory.html#entry-uri.life) | ko · 待复核
+- [큐돈 (Qdon)](https://platforms.psyverse.fun/directory.html#entry-qdon.space) | ko · 待复核
 
 ## 独立博客与出版
 
@@ -1481,24 +1502,6 @@
 - [Menéame](https://platforms.psyverse.fun/directory.html#entry-151) | ES · 储备资源
 - [Pikabu](https://platforms.psyverse.fun/directory.html#entry-150) | RU · 储备资源 · 作者入口候选
 - [Habr](https://platforms.psyverse.fun/directory.html#entry-149) | RU · 储备资源 · 作者入口候选
-
-## AI与产品首发
-
-共 13 条，实发已核验 0 条
-
-- [Lemon Squeezy](https://platforms.psyverse.fun/directory.html#entry-438) | EN · 储备资源
-- [Itch.io Community](https://platforms.psyverse.fun/directory.html#entry-413) | EN · 储备资源 · 作者入口候选
-- [Indie Hackers Community](https://platforms.psyverse.fun/directory.html#entry-180) | EN · 储备资源 · 作者入口候选
-- [There is An AI For That](https://platforms.psyverse.fun/directory.html#entry-110) | EN · 储备资源
-- [MicroLaunch](https://platforms.psyverse.fun/directory.html#entry-109) | EN · 储备资源
-- [LaunchingNext](https://platforms.psyverse.fun/directory.html#entry-108) | EN · 待复核
-- [Uneed.best](https://platforms.psyverse.fun/directory.html#entry-107) | EN · 储备资源
-- [BetaList](https://platforms.psyverse.fun/directory.html#entry-106) | EN · 储备资源
-- [SaaSHub](https://platforms.psyverse.fun/directory.html#entry-105) | EN · 储备资源
-- [AlternativeTo](https://platforms.psyverse.fun/directory.html#entry-104) | EN · 储备资源
-- [Futurepedia](https://platforms.psyverse.fun/directory.html#entry-103) | EN · 储备资源
-- [Toolify.ai](https://platforms.psyverse.fun/directory.html#entry-102) | EN · 储备资源
-- [Product Hunt (Launch)](https://platforms.psyverse.fun/directory.html#entry-101) | EN · 合并或镜像
 
 ## 云原生与边缘计算
 
