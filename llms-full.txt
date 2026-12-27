@@ -1,14 +1,38 @@
 # Psyverse Platforms
 
-> 全球内容分发平台与创作者社区目录。截至 2026-12-27 10:15，目录共 1,441 条，分为 32 类。其中 319 条有新发布回执，且未登录时读到的正文与发布内容一致。
+> 全球内容分发平台与创作者社区目录。截至 2026-12-27 10:15，目录共 1,449 条，分为 32 类。其中 319 条有新发布回执，且未登录时读到的正文与发布内容一致。
 
 按发布渠道计数。不同站点托管的协作工具可分别核验，同一入口的镜像不重复计数。实发是累计记录，投稿权限和链接有效期可能变化。
 
-实发已核验 319 条，历史文章可读 2 条，辅助工具回读 290 条，工具未核实正文 217 条，合并或镜像 201 条，待复核 60 条，旧回执超期 60 条，储备资源 292 条。储备中含 39 个作者入口候选，尚未通过实发验证。
+实发已核验 319 条，历史文章可读 2 条，辅助工具回读 290 条，工具未核实正文 217 条，合并或镜像 201 条，待复核 68 条，旧回执超期 60 条，储备资源 292 条。储备中含 39 个作者入口候选，尚未通过实发验证。
 
 ## 查询与核验
 - [核验标准与历史回执](https://platforms.psyverse.fun/verification.html)
 - [平台搜索与筛选](https://platforms.psyverse.fun/)
+
+## 联邦宇宙 / Mastodon
+
+共 19 条，实发已核验 0 条
+
+- [donphan.social](https://platforms.psyverse.fun/directory.html#entry-donphan.social) | en · 待复核
+- [phpc.social](https://platforms.psyverse.fun/directory.html#entry-phpc.social) | en · 待复核
+- [masto.nobigtech.es](https://platforms.psyverse.fun/directory.html#entry-masto.nobigtech.es) | es · 待复核
+- [graphics.social](https://platforms.psyverse.fun/directory.html#entry-graphics.social) | en · 待复核
+- [mastodon.eus](https://platforms.psyverse.fun/directory.html#entry-mastodon.eus) | eu · 待复核
+- [social.politicaconciencia.org](https://platforms.psyverse.fun/directory.html#entry-social.politicaconciencia.org) | es · 待复核
+- [union.place](https://platforms.psyverse.fun/directory.html#entry-union.place) | en · 待复核
+- [h4.io](https://platforms.psyverse.fun/directory.html#entry-h4.io) | fr · 待复核
+- [NoC.Social](https://platforms.psyverse.fun/directory.html#entry-noc.social) | en · 待复核
+- [Funami.tech](https://platforms.psyverse.fun/directory.html#entry-toot.funami.tech) | ko · 待复核
+- [Livellosegreto.it](https://platforms.psyverse.fun/directory.html#entry-livellosegreto.it) | it · 待复核
+- [Tooting.ch](https://platforms.psyverse.fun/directory.html#entry-tooting.ch) | fr · 待复核
+- [Masto.pt](https://platforms.psyverse.fun/directory.html#entry-masto.pt) | pt · 待复核
+- [Masto.es](https://platforms.psyverse.fun/directory.html#entry-masto.es) | es · 待复核
+- [O3O](https://platforms.psyverse.fun/directory.html#entry-o3o.ca) | zh · 待复核
+- [长毛象中文站 (m.cmx.im)](https://platforms.psyverse.fun/directory.html#entry-m.cmx.im) | zh · 待复核
+- [呜呜 (wxw.moe)](https://platforms.psyverse.fun/directory.html#entry-wxw.moe) | zh · 待复核
+- [우리.인생 (uri.life)](https://platforms.psyverse.fun/directory.html#entry-uri.life) | ko · 待复核
+- [큐돈 (Qdon)](https://platforms.psyverse.fun/directory.html#entry-qdon.space) | ko · 待复核
 
 ## 全球社交与论坛
 
@@ -328,22 +352,6 @@
 - [dpaste.com](https://platforms.psyverse.fun/directory.html#entry-33) | EN · 工具未核实正文
 - [rentry.co](https://platforms.psyverse.fun/directory.html#entry-32) | EN · 实发已核验
 - [paste.rs](https://platforms.psyverse.fun/directory.html#entry-31) | EN · 工具未核实正文
-
-## 联邦宇宙 / Mastodon
-
-共 11 条，实发已核验 0 条
-
-- [NoC.Social](https://platforms.psyverse.fun/directory.html#entry-noc.social) | en · 待复核
-- [Funami.tech](https://platforms.psyverse.fun/directory.html#entry-toot.funami.tech) | ko · 待复核
-- [Livellosegreto.it](https://platforms.psyverse.fun/directory.html#entry-livellosegreto.it) | it · 待复核
-- [Tooting.ch](https://platforms.psyverse.fun/directory.html#entry-tooting.ch) | fr · 待复核
-- [Masto.pt](https://platforms.psyverse.fun/directory.html#entry-masto.pt) | pt · 待复核
-- [Masto.es](https://platforms.psyverse.fun/directory.html#entry-masto.es) | es · 待复核
-- [O3O](https://platforms.psyverse.fun/directory.html#entry-o3o.ca) | zh · 待复核
-- [长毛象中文站 (m.cmx.im)](https://platforms.psyverse.fun/directory.html#entry-m.cmx.im) | zh · 待复核
-- [呜呜 (wxw.moe)](https://platforms.psyverse.fun/directory.html#entry-wxw.moe) | zh · 待复核
-- [우리.인생 (uri.life)](https://platforms.psyverse.fun/directory.html#entry-uri.life) | ko · 待复核
-- [큐돈 (Qdon)](https://platforms.psyverse.fun/directory.html#entry-qdon.space) | ko · 待复核
 
 ## AI与产品首发
 
