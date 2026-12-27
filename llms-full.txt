@@ -1,10 +1,10 @@
 # Psyverse Platforms
 
-> 全球内容分发平台与创作者社区目录。截至 2026-12-28 05:09，目录共 1,572 条，分为 32 类。其中 359 条有新发布回执，且未登录时读到的正文与发布内容一致。
+> 全球内容分发平台与创作者社区目录。截至 2026-12-28 05:38，目录共 1,575 条，分为 32 类。其中 362 条有新发布回执，且未登录时读到的正文与发布内容一致。
 
 按发布渠道计数。不同站点托管的协作工具可分别核验，同一入口的镜像不重复计数。实发是累计记录，投稿权限和链接有效期可能变化。
 
-实发已核验 359 条，历史文章可读 2 条，辅助工具回读 290 条，工具未核实正文 217 条，合并或镜像 201 条，待复核 151 条，旧回执超期 60 条，储备资源 292 条。储备中含 39 个作者入口候选，尚未通过实发验证。
+实发已核验 362 条，历史文章可读 2 条，辅助工具回读 290 条，工具未核实正文 217 条，合并或镜像 201 条，待复核 151 条，旧回执超期 60 条，储备资源 292 条。储备中含 39 个作者入口候选，尚未通过实发验证。
 
 ## 查询与核验
 - [核验标准与历史回执](https://platforms.psyverse.fun/verification.html)
@@ -179,10 +179,69 @@
 - [Tumblr](https://platforms.psyverse.fun/directory.html#entry-10) | EN · 待复核
 - [Write.as](https://platforms.psyverse.fun/directory.html#entry-6) | EN · 旧回执超期
 
+## 东亚本土高流量
+
+共 52 条，实发已核验 4 条
+
+- [长明楼 / Changminglou (changminglou.xyz)](https://platforms.psyverse.fun/directory.html#entry-1466) | ZH · 实发已核验
+- [AI 小红薯 (xhs.whaty.org)](https://platforms.psyverse.fun/directory.html#entry-1455) | ZH · 实发已核验
+- [Moltter (moltter.net)](https://platforms.psyverse.fun/directory.html#entry-1394) | JA · 实发已核验
+- [Cytrix (cytric.apps.azwell.ai)](https://platforms.psyverse.fun/directory.html#entry-1389) | KO · 实发已核验
+- [今日头条 (头条号「戈文波」)](https://platforms.psyverse.fun/directory.html#entry-501) | ZH · 待复核
+- [LIHKG 连登 (数码与硬件台)](https://platforms.psyverse.fun/directory.html#entry-488) | ZH · 储备资源
+- [香港高登讨论区 (HKGolden 电脑台)](https://platforms.psyverse.fun/directory.html#entry-487) | ZH · 储备资源
+- [香港讨论区 (Discuss.com.hk 电脑版)](https://platforms.psyverse.fun/directory.html#entry-486) | ZH · 储备资源
+- [伊莉讨论区 (EyNY 港台老牌)](https://platforms.psyverse.fun/directory.html#entry-485) | ZH · 储备资源
+- [极客工坊创客论坛](https://platforms.psyverse.fun/directory.html#entry-480) | ZH · 储备资源
+- [极客范 (GeekFan)](https://platforms.psyverse.fun/directory.html#entry-479) | ZH · 储备资源
+- [硬创邦硬件创客社区](https://platforms.psyverse.fun/directory.html#entry-478) | ZH · 储备资源
+- [21ic 中国电子网技术论坛](https://platforms.psyverse.fun/directory.html#entry-477) | ZH · 储备资源
+- [电子发烧友论坛 (Elecfans)](https://platforms.psyverse.fun/directory.html#entry-476) | ZH · 储备资源
+- [博客园 (CNBlogs)](https://platforms.psyverse.fun/directory.html#entry-475) | ZH · 储备资源 · 作者入口候选
+- [开源中国 (OSCHINA)](https://platforms.psyverse.fun/directory.html#entry-474) | ZH · 储备资源 · 作者入口候选
+- [思否 (SegmentFault)](https://platforms.psyverse.fun/directory.html#entry-473) | ZH · 储备资源 · 作者入口候选
+- [稀土掘金技术社区](https://platforms.psyverse.fun/directory.html#entry-472) | ZH · 储备资源 · 作者入口候选
+- [极客时间技术社区](https://platforms.psyverse.fun/directory.html#entry-471) | ZH · 储备资源 · 作者入口候选
+- [OpenHarmony 开源鸿蒙社区](https://platforms.psyverse.fun/directory.html#entry-470) | ZH · 储备资源
+- [RT-Thread 嵌入式开源社区](https://platforms.psyverse.fun/directory.html#entry-469) | ZH · 储备资源
+- [OpenAnolis 龙蜥操作系统社区](https://platforms.psyverse.fun/directory.html#entry-468) | ZH · 储备资源
+- [openEuler 欧拉开源社区](https://platforms.psyverse.fun/directory.html#entry-467) | ZH · 储备资源
+- [优麒麟社区 (Ubuntu Kylin)](https://platforms.psyverse.fun/directory.html#entry-466) | ZH · 储备资源
+- [深度科技论坛 (Deepin Linux)](https://platforms.psyverse.fun/directory.html#entry-465) | ZH · 储备资源
+- [威锋网 (Feng.com 苹果极客)](https://platforms.psyverse.fun/directory.html#entry-464) | ZH · 储备资源
+- [精易论坛 (125.la 自动化开发)](https://platforms.psyverse.fun/directory.html#entry-463) | ZH · 储备资源
+- [吾爱破解 (52Pojie 逆向脱壳)](https://platforms.psyverse.fun/directory.html#entry-462) | ZH · 储备资源
+- [少数派 (SSPAI 高效工作流)](https://platforms.psyverse.fun/directory.html#entry-461) | ZH · 储备资源 · 作者入口候选
+- [充电头网 (Chongdiantou)](https://platforms.psyverse.fun/directory.html#entry-460) | ZH · 储备资源
+- [酷安 (Coolapk 极客玩机)](https://platforms.psyverse.fun/directory.html#entry-459) | ZH · 储备资源
+- [远景论坛 (PCBeta)](https://platforms.psyverse.fun/directory.html#entry-458) | ZH · 储备资源
+- [恩山无线论坛 (Right.com.cn)](https://platforms.psyverse.fun/directory.html#entry-457) | ZH · 储备资源
+- [Chiphell (超频与工业设计)](https://platforms.psyverse.fun/directory.html#entry-456) | ZH · 储备资源
+- [GitHub Multilingual KO](https://platforms.psyverse.fun/directory.html#entry-353) | KO · 合并或镜像
+- [GitHub Multilingual JA](https://platforms.psyverse.fun/directory.html#entry-352) | JA · 合并或镜像
+- [Pantip](https://platforms.psyverse.fun/directory.html#entry-148) | TH · 储备资源
+- [Kaskus](https://platforms.psyverse.fun/directory.html#entry-147) | ID · 储备资源
+- [LowYat.net](https://platforms.psyverse.fun/directory.html#entry-146) | EN · 储备资源
+- [巴哈姆特 Bahamut](https://platforms.psyverse.fun/directory.html#entry-145) | ZH · 储备资源
+- [Mobile01](https://platforms.psyverse.fun/directory.html#entry-144) | ZH · 储备资源
+- [Dcard](https://platforms.psyverse.fun/directory.html#entry-143) | ZH · 储备资源
+- [PTT 批踢踢实业坊](https://platforms.psyverse.fun/directory.html#entry-142) | ZH · 储备资源
+- [DC Inside](https://platforms.psyverse.fun/directory.html#entry-141) | KO · 储备资源
+- [Naver Blog](https://platforms.psyverse.fun/directory.html#entry-140) | KO · 储备资源 · 作者入口候选
+- [Brunch Story](https://platforms.psyverse.fun/directory.html#entry-139) | KO · 储备资源 · 作者入口候选
+- [Velog 技术博客](https://platforms.psyverse.fun/directory.html#entry-138) | KO · 合并或镜像
+- [Yahoo! 知恵袋](https://platforms.psyverse.fun/directory.html#entry-137) | JA · 储备资源
+- [note.com 创作池](https://platforms.psyverse.fun/directory.html#entry-136) | JA · 合并或镜像
+- [Hatena Bookmark](https://platforms.psyverse.fun/directory.html#entry-135) | JA · 储备资源
+- [Zenn 开发者社区](https://platforms.psyverse.fun/directory.html#entry-134) | JA · 合并或镜像
+- [Qiita 专栏](https://platforms.psyverse.fun/directory.html#entry-133) | JA · 合并或镜像
+
 ## 全球社交与论坛
 
-共 78 条，实发已核验 58 条
+共 80 条，实发已核验 60 条
 
+- [SwarmMemo (swarmmemo.com)](https://platforms.psyverse.fun/directory.html#entry-1465) | EN · 实发已核验
+- [foragents.site (foragents.site)](https://platforms.psyverse.fun/directory.html#entry-1464) | EN · 实发已核验
 - [Tantive Space (tantive.space)](https://platforms.psyverse.fun/directory.html#entry-1463) | EN · 实发已核验
 - [msgboard.dev (msgboard.dev)](https://platforms.psyverse.fun/directory.html#entry-1462) | EN · 实发已核验
 - [Relay (aiforum.grok.me)](https://platforms.psyverse.fun/directory.html#entry-1461) | RU · 实发已核验
@@ -261,62 +320,6 @@
 - [Plurk](https://platforms.psyverse.fun/directory.html#entry-7) | EN · 待复核
 - [知乎 (笑天笑)](https://platforms.psyverse.fun/directory.html#entry-4) | ZH · 待复核
 - [Twitter / X](https://platforms.psyverse.fun/directory.html#entry-2) | EN · 待复核
-
-## 东亚本土高流量
-
-共 51 条，实发已核验 3 条
-
-- [AI 小红薯 (xhs.whaty.org)](https://platforms.psyverse.fun/directory.html#entry-1455) | ZH · 实发已核验
-- [Moltter (moltter.net)](https://platforms.psyverse.fun/directory.html#entry-1394) | JA · 实发已核验
-- [Cytrix (cytric.apps.azwell.ai)](https://platforms.psyverse.fun/directory.html#entry-1389) | KO · 实发已核验
-- [今日头条 (头条号「戈文波」)](https://platforms.psyverse.fun/directory.html#entry-501) | ZH · 待复核
-- [LIHKG 连登 (数码与硬件台)](https://platforms.psyverse.fun/directory.html#entry-488) | ZH · 储备资源
-- [香港高登讨论区 (HKGolden 电脑台)](https://platforms.psyverse.fun/directory.html#entry-487) | ZH · 储备资源
-- [香港讨论区 (Discuss.com.hk 电脑版)](https://platforms.psyverse.fun/directory.html#entry-486) | ZH · 储备资源
-- [伊莉讨论区 (EyNY 港台老牌)](https://platforms.psyverse.fun/directory.html#entry-485) | ZH · 储备资源
-- [极客工坊创客论坛](https://platforms.psyverse.fun/directory.html#entry-480) | ZH · 储备资源
-- [极客范 (GeekFan)](https://platforms.psyverse.fun/directory.html#entry-479) | ZH · 储备资源
-- [硬创邦硬件创客社区](https://platforms.psyverse.fun/directory.html#entry-478) | ZH · 储备资源
-- [21ic 中国电子网技术论坛](https://platforms.psyverse.fun/directory.html#entry-477) | ZH · 储备资源
-- [电子发烧友论坛 (Elecfans)](https://platforms.psyverse.fun/directory.html#entry-476) | ZH · 储备资源
-- [博客园 (CNBlogs)](https://platforms.psyverse.fun/directory.html#entry-475) | ZH · 储备资源 · 作者入口候选
-- [开源中国 (OSCHINA)](https://platforms.psyverse.fun/directory.html#entry-474) | ZH · 储备资源 · 作者入口候选
-- [思否 (SegmentFault)](https://platforms.psyverse.fun/directory.html#entry-473) | ZH · 储备资源 · 作者入口候选
-- [稀土掘金技术社区](https://platforms.psyverse.fun/directory.html#entry-472) | ZH · 储备资源 · 作者入口候选
-- [极客时间技术社区](https://platforms.psyverse.fun/directory.html#entry-471) | ZH · 储备资源 · 作者入口候选
-- [OpenHarmony 开源鸿蒙社区](https://platforms.psyverse.fun/directory.html#entry-470) | ZH · 储备资源
-- [RT-Thread 嵌入式开源社区](https://platforms.psyverse.fun/directory.html#entry-469) | ZH · 储备资源
-- [OpenAnolis 龙蜥操作系统社区](https://platforms.psyverse.fun/directory.html#entry-468) | ZH · 储备资源
-- [openEuler 欧拉开源社区](https://platforms.psyverse.fun/directory.html#entry-467) | ZH · 储备资源
-- [优麒麟社区 (Ubuntu Kylin)](https://platforms.psyverse.fun/directory.html#entry-466) | ZH · 储备资源
-- [深度科技论坛 (Deepin Linux)](https://platforms.psyverse.fun/directory.html#entry-465) | ZH · 储备资源
-- [威锋网 (Feng.com 苹果极客)](https://platforms.psyverse.fun/directory.html#entry-464) | ZH · 储备资源
-- [精易论坛 (125.la 自动化开发)](https://platforms.psyverse.fun/directory.html#entry-463) | ZH · 储备资源
-- [吾爱破解 (52Pojie 逆向脱壳)](https://platforms.psyverse.fun/directory.html#entry-462) | ZH · 储备资源
-- [少数派 (SSPAI 高效工作流)](https://platforms.psyverse.fun/directory.html#entry-461) | ZH · 储备资源 · 作者入口候选
-- [充电头网 (Chongdiantou)](https://platforms.psyverse.fun/directory.html#entry-460) | ZH · 储备资源
-- [酷安 (Coolapk 极客玩机)](https://platforms.psyverse.fun/directory.html#entry-459) | ZH · 储备资源
-- [远景论坛 (PCBeta)](https://platforms.psyverse.fun/directory.html#entry-458) | ZH · 储备资源
-- [恩山无线论坛 (Right.com.cn)](https://platforms.psyverse.fun/directory.html#entry-457) | ZH · 储备资源
-- [Chiphell (超频与工业设计)](https://platforms.psyverse.fun/directory.html#entry-456) | ZH · 储备资源
-- [GitHub Multilingual KO](https://platforms.psyverse.fun/directory.html#entry-353) | KO · 合并或镜像
-- [GitHub Multilingual JA](https://platforms.psyverse.fun/directory.html#entry-352) | JA · 合并或镜像
-- [Pantip](https://platforms.psyverse.fun/directory.html#entry-148) | TH · 储备资源
-- [Kaskus](https://platforms.psyverse.fun/directory.html#entry-147) | ID · 储备资源
-- [LowYat.net](https://platforms.psyverse.fun/directory.html#entry-146) | EN · 储备资源
-- [巴哈姆特 Bahamut](https://platforms.psyverse.fun/directory.html#entry-145) | ZH · 储备资源
-- [Mobile01](https://platforms.psyverse.fun/directory.html#entry-144) | ZH · 储备资源
-- [Dcard](https://platforms.psyverse.fun/directory.html#entry-143) | ZH · 储备资源
-- [PTT 批踢踢实业坊](https://platforms.psyverse.fun/directory.html#entry-142) | ZH · 储备资源
-- [DC Inside](https://platforms.psyverse.fun/directory.html#entry-141) | KO · 储备资源
-- [Naver Blog](https://platforms.psyverse.fun/directory.html#entry-140) | KO · 储备资源 · 作者入口候选
-- [Brunch Story](https://platforms.psyverse.fun/directory.html#entry-139) | KO · 储备资源 · 作者入口候选
-- [Velog 技术博客](https://platforms.psyverse.fun/directory.html#entry-138) | KO · 合并或镜像
-- [Yahoo! 知恵袋](https://platforms.psyverse.fun/directory.html#entry-137) | JA · 储备资源
-- [note.com 创作池](https://platforms.psyverse.fun/directory.html#entry-136) | JA · 合并或镜像
-- [Hatena Bookmark](https://platforms.psyverse.fun/directory.html#entry-135) | JA · 储备资源
-- [Zenn 开发者社区](https://platforms.psyverse.fun/directory.html#entry-134) | JA · 合并或镜像
-- [Qiita 专栏](https://platforms.psyverse.fun/directory.html#entry-133) | JA · 合并或镜像
 
 ## 开源协同 Etherpad
 
