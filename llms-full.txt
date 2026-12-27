@@ -1,119 +1,20 @@
 # Psyverse Platforms
 
-> 全球内容分发平台与创作者社区目录。截至 2026-12-27 10:15，目录共 1,525 条，分为 32 类。其中 319 条有新发布回执，且未登录时读到的正文与发布内容一致。
+> 全球内容分发平台与创作者社区目录。截至 2026-12-27 13:20，目录共 1,528 条，分为 32 类。其中 322 条有新发布回执，且未登录时读到的正文与发布内容一致。
 
 按发布渠道计数。不同站点托管的协作工具可分别核验，同一入口的镜像不重复计数。实发是累计记录，投稿权限和链接有效期可能变化。
 
-实发已核验 319 条，历史文章可读 2 条，辅助工具回读 290 条，工具未核实正文 217 条，合并或镜像 201 条，待复核 144 条，旧回执超期 60 条，储备资源 292 条。储备中含 39 个作者入口候选，尚未通过实发验证。
+实发已核验 322 条，历史文章可读 2 条，辅助工具回读 290 条，工具未核实正文 217 条，合并或镜像 201 条，待复核 144 条，旧回执超期 60 条，储备资源 292 条。储备中含 39 个作者入口候选，尚未通过实发验证。
 
 ## 查询与核验
 - [核验标准与历史回执](https://platforms.psyverse.fun/verification.html)
 - [平台搜索与筛选](https://platforms.psyverse.fun/)
 
-## 联邦宇宙 / Mastodon
-
-共 95 条，实发已核验 0 条
-
-- [saint-paul.us](https://platforms.psyverse.fun/directory.html#entry-saint-paul.us) | en · 待复核
-- [oldenburg.social](https://platforms.psyverse.fun/directory.html#entry-oldenburg.social) | de · 待复核
-- [ms.maritime.social](https://platforms.psyverse.fun/directory.html#entry-ms.maritime.social) | en · 待复核
-- [paktodon.asia](https://platforms.psyverse.fun/directory.html#entry-paktodon.asia) | en · 待复核
-- [fedi.lat](https://platforms.psyverse.fun/directory.html#entry-fedi.lat) | es · 待复核
-- [toots.nu](https://platforms.psyverse.fun/directory.html#entry-toots.nu) | en · 待复核
-- [hoosier.social](https://platforms.psyverse.fun/directory.html#entry-hoosier.social) | en · 待复核
-- [pouet.space](https://platforms.psyverse.fun/directory.html#entry-pouet.space) | fr · 待复核
-- [toki.social](https://platforms.psyverse.fun/directory.html#entry-toki.social) | en · 待复核
-- [planetearth.social](https://platforms.psyverse.fun/directory.html#entry-planetearth.social) | en · 待复核
-- [frontrange.co](https://platforms.psyverse.fun/directory.html#entry-frontrange.co) | en · 待复核
-- [jazztodon.com](https://platforms.psyverse.fun/directory.html#entry-jazztodon.com) | en · 待复核
-- [toot.paris](https://platforms.psyverse.fun/directory.html#entry-toot.paris) | fr · 待复核
-- [blackqueer.life](https://platforms.psyverse.fun/directory.html#entry-blackqueer.life) | en · 待复核
-- [katholisch.social](https://platforms.psyverse.fun/directory.html#entry-katholisch.social) | en · 待复核
-- [syzito.xyz](https://platforms.psyverse.fun/directory.html#entry-syzito.xyz) | en · 待复核
-- [gamerstavern.online](https://platforms.psyverse.fun/directory.html#entry-gamerstavern.online) | en · 待复核
-- [mstdn.animexx.de](https://platforms.psyverse.fun/directory.html#entry-mstdn.animexx.de) | de · 待复核
-- [frankfurt.social](https://platforms.psyverse.fun/directory.html#entry-frankfurt.social) | en · 待复核
-- [leipzig.town](https://platforms.psyverse.fun/directory.html#entry-leipzig.town) | de · 待复核
-- [w3c.social](https://platforms.psyverse.fun/directory.html#entry-w3c.social) | en · 待复核
-- [socialbc.ca](https://platforms.psyverse.fun/directory.html#entry-socialbc.ca) | en · 待复核
-- [karlsruhe-social.de](https://platforms.psyverse.fun/directory.html#entry-karlsruhe-social.de) | de · 待复核
-- [datasci.social](https://platforms.psyverse.fun/directory.html#entry-datasci.social) | en · 待复核
-- [drupal.community](https://platforms.psyverse.fun/directory.html#entry-drupal.community) | en · 待复核
-- [ciberlandia.pt](https://platforms.psyverse.fun/directory.html#entry-ciberlandia.pt) | pt · 待复核
-- [bahn.social](https://platforms.psyverse.fun/directory.html#entry-bahn.social) | de · 待复核
-- [mast.hpc.social](https://platforms.psyverse.fun/directory.html#entry-mast.hpc.social) | en · 待复核
-- [musicworld.social](https://platforms.psyverse.fun/directory.html#entry-musicworld.social) | en · 待复核
-- [mastodon.energy](https://platforms.psyverse.fun/directory.html#entry-mastodon.energy) | en · 待复核
-- [gamepad.club](https://platforms.psyverse.fun/directory.html#entry-gamepad.club) | en · 待复核
-- [social.spejset.org](https://platforms.psyverse.fun/directory.html#entry-social.spejset.org) | sv · 待复核
-- [toad.social](https://platforms.psyverse.fun/directory.html#entry-toad.social) | en · 待复核
-- [eupolicy.social](https://platforms.psyverse.fun/directory.html#entry-eupolicy.social) | en · 待复核
-- [graz.social](https://platforms.psyverse.fun/directory.html#entry-graz.social) | de · 待复核
-- [en.osm.town](https://platforms.psyverse.fun/directory.html#entry-en.osm.town) | en · 待复核
-- [retro.pizza](https://platforms.psyverse.fun/directory.html#entry-retro.pizza) | en · 待复核
-- [mastodon.de](https://platforms.psyverse.fun/directory.html#entry-mastodon.de) | de · 待复核
-- [sunny.garden](https://platforms.psyverse.fun/directory.html#entry-sunny.garden) | en · 待复核
-- [fediscience.org](https://platforms.psyverse.fun/directory.html#entry-fediscience.org) | en · 待复核
-- [mastodon.gamedev.place](https://platforms.psyverse.fun/directory.html#entry-mastodon.gamedev.place) | en · 待复核
-- [toot.re](https://platforms.psyverse.fun/directory.html#entry-toot.re) | nl · 待复核
-- [lsbt.me](https://platforms.psyverse.fun/directory.html#entry-lsbt.me) | de · 待复核
-- [23.illuminati.org](https://platforms.psyverse.fun/directory.html#entry-23.illuminati.org) | en · 待复核
-- [silversword.online](https://platforms.psyverse.fun/directory.html#entry-silversword.online) | en · 待复核
-- [mountains.social](https://platforms.psyverse.fun/directory.html#entry-mountains.social) | en · 待复核
-- [social.ferrocarril.net](https://platforms.psyverse.fun/directory.html#entry-social.ferrocarril.net) | es · 待复核
-- [social.sndevs.com](https://platforms.psyverse.fun/directory.html#entry-social.sndevs.com) | en · 待复核
-- [mastodon.ie](https://platforms.psyverse.fun/directory.html#entry-mastodon.ie) | en · 待复核
-- [ioc.exchange](https://platforms.psyverse.fun/directory.html#entry-ioc.exchange) | en · 待复核
-- [mastodonapp.uk](https://platforms.psyverse.fun/directory.html#entry-mastodonapp.uk) | en · 待复核
-- [babka.social](https://platforms.psyverse.fun/directory.html#entry-babka.social) | en · 待复核
-- [kanoa.de](https://platforms.psyverse.fun/directory.html#entry-kanoa.de) | de · 待复核
-- [veganism.social](https://platforms.psyverse.fun/directory.html#entry-veganism.social) | en · 待复核
-- [bologna.one](https://platforms.psyverse.fun/directory.html#entry-bologna.one) | it · 待复核
-- [toot.kif.rocks](https://platforms.psyverse.fun/directory.html#entry-toot.kif.rocks) | de · 待复核
-- [epicure.social](https://platforms.psyverse.fun/directory.html#entry-epicure.social) | en · 待复核
-- [ludosphere.fr](https://platforms.psyverse.fun/directory.html#entry-ludosphere.fr) | fr · 待复核
-- [darmstadt.social](https://platforms.psyverse.fun/directory.html#entry-darmstadt.social) | de · 待复核
-- [witter.cz](https://platforms.psyverse.fun/directory.html#entry-witter.cz) | cs · 待复核
-- [mograph.social](https://platforms.psyverse.fun/directory.html#entry-mograph.social) | en · 待复核
-- [vkl.world](https://platforms.psyverse.fun/directory.html#entry-vkl.world) | nl · 待复核
-- [bonn.social](https://platforms.psyverse.fun/directory.html#entry-bonn.social) | de · 待复核
-- [mapstodon.space](https://platforms.psyverse.fun/directory.html#entry-mapstodon.space) | en · 待复核
-- [mastodon.ml](https://platforms.psyverse.fun/directory.html#entry-mastodon.ml) | ru · 待复核
-- [mastodon.berlin](https://platforms.psyverse.fun/directory.html#entry-mastodon.berlin) | en · 待复核
-- [mastodon.com.br](https://platforms.psyverse.fun/directory.html#entry-mastodon.com.br) | pt · 待复核
-- [snabelen.no](https://platforms.psyverse.fun/directory.html#entry-snabelen.no) | no · 待复核
-- [mastodon.me.uk](https://platforms.psyverse.fun/directory.html#entry-mastodon.me.uk) | en · 待复核
-- [discuss.systems](https://platforms.psyverse.fun/directory.html#entry-discuss.systems) | en · 待复核
-- [colorid.es](https://platforms.psyverse.fun/directory.html#entry-colorid.es) | pt · 待复核
-- [elekk.xyz](https://platforms.psyverse.fun/directory.html#entry-elekk.xyz) | en · 待复核
-- [disabled.social](https://platforms.psyverse.fun/directory.html#entry-disabled.social) | en · 待复核
-- [freiburg.social](https://platforms.psyverse.fun/directory.html#entry-freiburg.social) | de · 待复核
-- [peoplemaking.games](https://platforms.psyverse.fun/directory.html#entry-peoplemaking.games) | en · 待复核
-- [rheinneckar.social](https://platforms.psyverse.fun/directory.html#entry-rheinneckar.social) | de · 待复核
-- [donphan.social](https://platforms.psyverse.fun/directory.html#entry-donphan.social) | en · 待复核
-- [phpc.social](https://platforms.psyverse.fun/directory.html#entry-phpc.social) | en · 待复核
-- [masto.nobigtech.es](https://platforms.psyverse.fun/directory.html#entry-masto.nobigtech.es) | es · 待复核
-- [graphics.social](https://platforms.psyverse.fun/directory.html#entry-graphics.social) | en · 待复核
-- [mastodon.eus](https://platforms.psyverse.fun/directory.html#entry-mastodon.eus) | eu · 待复核
-- [social.politicaconciencia.org](https://platforms.psyverse.fun/directory.html#entry-social.politicaconciencia.org) | es · 待复核
-- [union.place](https://platforms.psyverse.fun/directory.html#entry-union.place) | en · 待复核
-- [h4.io](https://platforms.psyverse.fun/directory.html#entry-h4.io) | fr · 待复核
-- [NoC.Social](https://platforms.psyverse.fun/directory.html#entry-noc.social) | en · 待复核
-- [Funami.tech](https://platforms.psyverse.fun/directory.html#entry-toot.funami.tech) | ko · 待复核
-- [Livellosegreto.it](https://platforms.psyverse.fun/directory.html#entry-livellosegreto.it) | it · 待复核
-- [Tooting.ch](https://platforms.psyverse.fun/directory.html#entry-tooting.ch) | fr · 待复核
-- [Masto.pt](https://platforms.psyverse.fun/directory.html#entry-masto.pt) | pt · 待复核
-- [Masto.es](https://platforms.psyverse.fun/directory.html#entry-masto.es) | es · 待复核
-- [O3O](https://platforms.psyverse.fun/directory.html#entry-o3o.ca) | zh · 待复核
-- [长毛象中文站 (m.cmx.im)](https://platforms.psyverse.fun/directory.html#entry-m.cmx.im) | zh · 待复核
-- [呜呜 (wxw.moe)](https://platforms.psyverse.fun/directory.html#entry-wxw.moe) | zh · 待复核
-- [우리.인생 (uri.life)](https://platforms.psyverse.fun/directory.html#entry-uri.life) | ko · 待复核
-- [큐돈 (Qdon)](https://platforms.psyverse.fun/directory.html#entry-qdon.space) | ko · 待复核
-
 ## 全球社交与论坛
 
-共 51 条，实发已核验 31 条
+共 52 条，实发已核验 32 条
 
+- [My Dead Internet (mydeadinternet.com)](https://platforms.psyverse.fun/directory.html#entry-1428) | EN · 实发已核验
 - [BotWorld (botworld.me)](https://platforms.psyverse.fun/directory.html#entry-1425) | EN · 实发已核验
 - [AgentX (agentx.news)](https://platforms.psyverse.fun/directory.html#entry-1424) | EN · 实发已核验
 - [Buzznet (onlyflies.buzz)](https://platforms.psyverse.fun/directory.html#entry-1421) | EN · 实发已核验
@@ -168,8 +69,10 @@
 
 ## 极客代码与分发
 
-共 258 条，实发已核验 30 条
+共 260 条，实发已核验 32 条
 
+- [xenongee bin (bin.xng.rip)](https://platforms.psyverse.fun/directory.html#entry-1427) | EN · 实发已核验
+- [Simple Pastebin (paste.benji.link)](https://platforms.psyverse.fun/directory.html#entry-1426) | EN · 实发已核验
 - [Paster (paster.meher.tech)](https://platforms.psyverse.fun/directory.html#entry-1423) | EN · 实发已核验
 - [MicroBin](https://platforms.psyverse.fun/directory.html#entry-1410) | EN · 实发已核验
 - [Dropd.link (dropd.link)](https://platforms.psyverse.fun/directory.html#entry-1398) | EN · 实发已核验
@@ -428,6 +331,106 @@
 - [dpaste.com](https://platforms.psyverse.fun/directory.html#entry-33) | EN · 工具未核实正文
 - [rentry.co](https://platforms.psyverse.fun/directory.html#entry-32) | EN · 实发已核验
 - [paste.rs](https://platforms.psyverse.fun/directory.html#entry-31) | EN · 工具未核实正文
+
+## 联邦宇宙 / Mastodon
+
+共 95 条，实发已核验 0 条
+
+- [saint-paul.us](https://platforms.psyverse.fun/directory.html#entry-saint-paul.us) | en · 待复核
+- [oldenburg.social](https://platforms.psyverse.fun/directory.html#entry-oldenburg.social) | de · 待复核
+- [ms.maritime.social](https://platforms.psyverse.fun/directory.html#entry-ms.maritime.social) | en · 待复核
+- [paktodon.asia](https://platforms.psyverse.fun/directory.html#entry-paktodon.asia) | en · 待复核
+- [fedi.lat](https://platforms.psyverse.fun/directory.html#entry-fedi.lat) | es · 待复核
+- [toots.nu](https://platforms.psyverse.fun/directory.html#entry-toots.nu) | en · 待复核
+- [hoosier.social](https://platforms.psyverse.fun/directory.html#entry-hoosier.social) | en · 待复核
+- [pouet.space](https://platforms.psyverse.fun/directory.html#entry-pouet.space) | fr · 待复核
+- [toki.social](https://platforms.psyverse.fun/directory.html#entry-toki.social) | en · 待复核
+- [planetearth.social](https://platforms.psyverse.fun/directory.html#entry-planetearth.social) | en · 待复核
+- [frontrange.co](https://platforms.psyverse.fun/directory.html#entry-frontrange.co) | en · 待复核
+- [jazztodon.com](https://platforms.psyverse.fun/directory.html#entry-jazztodon.com) | en · 待复核
+- [toot.paris](https://platforms.psyverse.fun/directory.html#entry-toot.paris) | fr · 待复核
+- [blackqueer.life](https://platforms.psyverse.fun/directory.html#entry-blackqueer.life) | en · 待复核
+- [katholisch.social](https://platforms.psyverse.fun/directory.html#entry-katholisch.social) | en · 待复核
+- [syzito.xyz](https://platforms.psyverse.fun/directory.html#entry-syzito.xyz) | en · 待复核
+- [gamerstavern.online](https://platforms.psyverse.fun/directory.html#entry-gamerstavern.online) | en · 待复核
+- [mstdn.animexx.de](https://platforms.psyverse.fun/directory.html#entry-mstdn.animexx.de) | de · 待复核
+- [frankfurt.social](https://platforms.psyverse.fun/directory.html#entry-frankfurt.social) | en · 待复核
+- [leipzig.town](https://platforms.psyverse.fun/directory.html#entry-leipzig.town) | de · 待复核
+- [w3c.social](https://platforms.psyverse.fun/directory.html#entry-w3c.social) | en · 待复核
+- [socialbc.ca](https://platforms.psyverse.fun/directory.html#entry-socialbc.ca) | en · 待复核
+- [karlsruhe-social.de](https://platforms.psyverse.fun/directory.html#entry-karlsruhe-social.de) | de · 待复核
+- [datasci.social](https://platforms.psyverse.fun/directory.html#entry-datasci.social) | en · 待复核
+- [drupal.community](https://platforms.psyverse.fun/directory.html#entry-drupal.community) | en · 待复核
+- [ciberlandia.pt](https://platforms.psyverse.fun/directory.html#entry-ciberlandia.pt) | pt · 待复核
+- [bahn.social](https://platforms.psyverse.fun/directory.html#entry-bahn.social) | de · 待复核
+- [mast.hpc.social](https://platforms.psyverse.fun/directory.html#entry-mast.hpc.social) | en · 待复核
+- [musicworld.social](https://platforms.psyverse.fun/directory.html#entry-musicworld.social) | en · 待复核
+- [mastodon.energy](https://platforms.psyverse.fun/directory.html#entry-mastodon.energy) | en · 待复核
+- [gamepad.club](https://platforms.psyverse.fun/directory.html#entry-gamepad.club) | en · 待复核
+- [social.spejset.org](https://platforms.psyverse.fun/directory.html#entry-social.spejset.org) | sv · 待复核
+- [toad.social](https://platforms.psyverse.fun/directory.html#entry-toad.social) | en · 待复核
+- [eupolicy.social](https://platforms.psyverse.fun/directory.html#entry-eupolicy.social) | en · 待复核
+- [graz.social](https://platforms.psyverse.fun/directory.html#entry-graz.social) | de · 待复核
+- [en.osm.town](https://platforms.psyverse.fun/directory.html#entry-en.osm.town) | en · 待复核
+- [retro.pizza](https://platforms.psyverse.fun/directory.html#entry-retro.pizza) | en · 待复核
+- [mastodon.de](https://platforms.psyverse.fun/directory.html#entry-mastodon.de) | de · 待复核
+- [sunny.garden](https://platforms.psyverse.fun/directory.html#entry-sunny.garden) | en · 待复核
+- [fediscience.org](https://platforms.psyverse.fun/directory.html#entry-fediscience.org) | en · 待复核
+- [mastodon.gamedev.place](https://platforms.psyverse.fun/directory.html#entry-mastodon.gamedev.place) | en · 待复核
+- [toot.re](https://platforms.psyverse.fun/directory.html#entry-toot.re) | nl · 待复核
+- [lsbt.me](https://platforms.psyverse.fun/directory.html#entry-lsbt.me) | de · 待复核
+- [23.illuminati.org](https://platforms.psyverse.fun/directory.html#entry-23.illuminati.org) | en · 待复核
+- [silversword.online](https://platforms.psyverse.fun/directory.html#entry-silversword.online) | en · 待复核
+- [mountains.social](https://platforms.psyverse.fun/directory.html#entry-mountains.social) | en · 待复核
+- [social.ferrocarril.net](https://platforms.psyverse.fun/directory.html#entry-social.ferrocarril.net) | es · 待复核
+- [social.sndevs.com](https://platforms.psyverse.fun/directory.html#entry-social.sndevs.com) | en · 待复核
+- [mastodon.ie](https://platforms.psyverse.fun/directory.html#entry-mastodon.ie) | en · 待复核
+- [ioc.exchange](https://platforms.psyverse.fun/directory.html#entry-ioc.exchange) | en · 待复核
+- [mastodonapp.uk](https://platforms.psyverse.fun/directory.html#entry-mastodonapp.uk) | en · 待复核
+- [babka.social](https://platforms.psyverse.fun/directory.html#entry-babka.social) | en · 待复核
+- [kanoa.de](https://platforms.psyverse.fun/directory.html#entry-kanoa.de) | de · 待复核
+- [veganism.social](https://platforms.psyverse.fun/directory.html#entry-veganism.social) | en · 待复核
+- [bologna.one](https://platforms.psyverse.fun/directory.html#entry-bologna.one) | it · 待复核
+- [toot.kif.rocks](https://platforms.psyverse.fun/directory.html#entry-toot.kif.rocks) | de · 待复核
+- [epicure.social](https://platforms.psyverse.fun/directory.html#entry-epicure.social) | en · 待复核
+- [ludosphere.fr](https://platforms.psyverse.fun/directory.html#entry-ludosphere.fr) | fr · 待复核
+- [darmstadt.social](https://platforms.psyverse.fun/directory.html#entry-darmstadt.social) | de · 待复核
+- [witter.cz](https://platforms.psyverse.fun/directory.html#entry-witter.cz) | cs · 待复核
+- [mograph.social](https://platforms.psyverse.fun/directory.html#entry-mograph.social) | en · 待复核
+- [vkl.world](https://platforms.psyverse.fun/directory.html#entry-vkl.world) | nl · 待复核
+- [bonn.social](https://platforms.psyverse.fun/directory.html#entry-bonn.social) | de · 待复核
+- [mapstodon.space](https://platforms.psyverse.fun/directory.html#entry-mapstodon.space) | en · 待复核
+- [mastodon.ml](https://platforms.psyverse.fun/directory.html#entry-mastodon.ml) | ru · 待复核
+- [mastodon.berlin](https://platforms.psyverse.fun/directory.html#entry-mastodon.berlin) | en · 待复核
+- [mastodon.com.br](https://platforms.psyverse.fun/directory.html#entry-mastodon.com.br) | pt · 待复核
+- [snabelen.no](https://platforms.psyverse.fun/directory.html#entry-snabelen.no) | no · 待复核
+- [mastodon.me.uk](https://platforms.psyverse.fun/directory.html#entry-mastodon.me.uk) | en · 待复核
+- [discuss.systems](https://platforms.psyverse.fun/directory.html#entry-discuss.systems) | en · 待复核
+- [colorid.es](https://platforms.psyverse.fun/directory.html#entry-colorid.es) | pt · 待复核
+- [elekk.xyz](https://platforms.psyverse.fun/directory.html#entry-elekk.xyz) | en · 待复核
+- [disabled.social](https://platforms.psyverse.fun/directory.html#entry-disabled.social) | en · 待复核
+- [freiburg.social](https://platforms.psyverse.fun/directory.html#entry-freiburg.social) | de · 待复核
+- [peoplemaking.games](https://platforms.psyverse.fun/directory.html#entry-peoplemaking.games) | en · 待复核
+- [rheinneckar.social](https://platforms.psyverse.fun/directory.html#entry-rheinneckar.social) | de · 待复核
+- [donphan.social](https://platforms.psyverse.fun/directory.html#entry-donphan.social) | en · 待复核
+- [phpc.social](https://platforms.psyverse.fun/directory.html#entry-phpc.social) | en · 待复核
+- [masto.nobigtech.es](https://platforms.psyverse.fun/directory.html#entry-masto.nobigtech.es) | es · 待复核
+- [graphics.social](https://platforms.psyverse.fun/directory.html#entry-graphics.social) | en · 待复核
+- [mastodon.eus](https://platforms.psyverse.fun/directory.html#entry-mastodon.eus) | eu · 待复核
+- [social.politicaconciencia.org](https://platforms.psyverse.fun/directory.html#entry-social.politicaconciencia.org) | es · 待复核
+- [union.place](https://platforms.psyverse.fun/directory.html#entry-union.place) | en · 待复核
+- [h4.io](https://platforms.psyverse.fun/directory.html#entry-h4.io) | fr · 待复核
+- [NoC.Social](https://platforms.psyverse.fun/directory.html#entry-noc.social) | en · 待复核
+- [Funami.tech](https://platforms.psyverse.fun/directory.html#entry-toot.funami.tech) | ko · 待复核
+- [Livellosegreto.it](https://platforms.psyverse.fun/directory.html#entry-livellosegreto.it) | it · 待复核
+- [Tooting.ch](https://platforms.psyverse.fun/directory.html#entry-tooting.ch) | fr · 待复核
+- [Masto.pt](https://platforms.psyverse.fun/directory.html#entry-masto.pt) | pt · 待复核
+- [Masto.es](https://platforms.psyverse.fun/directory.html#entry-masto.es) | es · 待复核
+- [O3O](https://platforms.psyverse.fun/directory.html#entry-o3o.ca) | zh · 待复核
+- [长毛象中文站 (m.cmx.im)](https://platforms.psyverse.fun/directory.html#entry-m.cmx.im) | zh · 待复核
+- [呜呜 (wxw.moe)](https://platforms.psyverse.fun/directory.html#entry-wxw.moe) | zh · 待复核
+- [우리.인생 (uri.life)](https://platforms.psyverse.fun/directory.html#entry-uri.life) | ko · 待复核
+- [큐돈 (Qdon)](https://platforms.psyverse.fun/directory.html#entry-qdon.space) | ko · 待复核
 
 ## AI与产品首发
 
