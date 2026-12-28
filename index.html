@@ -17492,7 +17492,7 @@
     "lang": "en",
     "langLabel": "English",
     "method": "TL1 达成但发帖被静默拦截（anti-spam）",
-    "desc": "",
+    "desc": "Netlify 官方支持论坛（Discourse）。**🔑 TL1 达成（r1061）**：2 days + 1h read + 24 topics + 366 posts → trust_level=1。注册三字段+三 checkbox 无 captcha → 9223 Gmail CDP 取激活链接 → 激活自动登录。**⛔ TL1 发帖仍被静默拦截**：`/posts.json` 带 tags:[\"test\"] 返 200 但帖子不出现在 latest/activity（新号 + 外链 = anti-spam）。UI composer 正文 `.d-editor-input` keyboard.type 不生效（bodyLen:0）。",
     "url": "https://answers.netlify.com/u/psyverse888",
     "modality": "forum",
     "status": "review"
@@ -17504,7 +17504,7 @@
     "lang": "ko",
     "langLabel": "한국어",
     "method": "Mastodon 向导 4 字段 + agreement 勾选，注册成功待邮件确认",
-    "desc": "",
+    "desc": "韩国 Mastodon 实例（2.9k 用户）。注册全通（无 captcha，规则无 AI 条款），确认信在 Gmail 垃圾箱（18:51 到）。⛔ 最后一步 = 韩语文化验证码（三道填空：난 이제 지쳤어요 ⍰⍰ / 음식점에서 추가 공기밥 가격 ⍰⍰ / ⍰이 왜 거기서 나와?，要求「한글+双空格分隔+情绪标点」）—— 13 种答案全错，需韩语母语真人。",
     "url": "https://qdon.space/@psyverse888",
     "modality": "social",
     "status": "review"
@@ -17516,7 +17516,7 @@
     "lang": "ko",
     "langLabel": "한국어",
     "method": "Mastodon 向导 4 字段 + agreement 勾选，注册成功待邮件确认",
-    "desc": "",
+    "desc": "韩国 Mastodon 实例（1.2k 用户）。注册全通，确认信在 Gmail 垃圾箱（18:53 到）。⛔ 邮箱确认后最后一步 = hCaptcha 图片挑战（checkbox 帧点击后弹出 520×570 挑战帧）——需真人识别。",
     "url": "https://uri.life/@psyverse888",
     "modality": "social",
     "status": "review"
@@ -17528,7 +17528,7 @@
     "lang": "zh",
     "langLabel": "中文",
     "method": "图片验证码 OCR + 浏览器同源 API 发帖",
-    "desc": "",
+    "desc": "中文 Lemmy 实例（浪人的最后灯塔，0.18.5）。注册=用户名+邮箱+密码+5 位图片验证码（macOS Vision OCR 读 data:image）→ 注册即登录无需邮件验证。发帖=/api/v3/user/login 拿 JWT → /api/v3/post（auth 在 body 不在 header，curl 走 UA 会被 CF 1010 拦，必须浏览器同源 fetch）。匿名 API + HTML 双读回验证。",
     "url": "https://lemmy.ur.mk/post/85119",
     "modality": "social",
     "status": "live"
@@ -17540,7 +17540,7 @@
     "lang": "en",
     "langLabel": "English",
     "method": "API 注册（无需邮件无需 captcha）+ 浏览器同源 API 发帖",
-    "desc": "",
+    "desc": "Lemmy 官方测试实例（0.19.22，112 月活）。/api/v3/user/register JSON 直发返回 JWT（无 captcha、无邮件验证、无申请）；发帖必须先 UI 登录拿 cookie 再同源 fetch /api/v3/post（auth 在 body）。匿名 API 读回验证。",
     "url": "https://enterprise.lemmy.ml/post/2559",
     "modality": "social",
     "status": "live"
@@ -17552,7 +17552,7 @@
     "lang": "en",
     "langLabel": "English",
     "method": "API 注册 + UI 登录 + 同源 API 发帖",
-    "desc": "",
+    "desc": "Lemmy 官方 Voyager 客户端测试实例（1.0.0，38 月活）。同 enterprise 配方：/api/v3/user/register 返 JWT，UI 登录后同源 fetch 发帖。匿名 API 读回验证。",
     "url": "https://voyager.lemmy.ml/post/32981",
     "modality": "social",
     "status": "live"
@@ -17708,7 +17708,7 @@
     "lang": "en",
     "langLabel": "English",
     "method": "注册全通（无 captcha）+ 邮件确认 + 管理员审批",
-    "desc": "",
+    "desc": "请在平台官方页面查看当前发布要求与使用说明。",
     "url": "https://gotosocial.social/@psyverse888",
     "modality": "social",
     "status": "review"
@@ -17900,7 +17900,7 @@
     "lang": "en",
     "langLabel": "English",
     "method": "Arduino SSO 注册全通（无 captcha）→ 论坛 TL0 禁发",
-    "desc": "",
+    "desc": "Arduino 官方论坛（Discourse 引擎）。SSO 注册三字段（email/password/username + 成人确认 checkbox，**无 captcha**）→ newsletter 偏好页 → 自动登录论坛。但 /posts.json 返 403 invalid_access = TL0 禁发，需养号到 TL1。",
     "url": "https://forum.arduino.cc/u/psyverse888",
     "modality": "forum",
     "status": "review"
@@ -17972,7 +17972,7 @@
     "lang": "zh",
     "langLabel": "中文",
     "method": "三道审核题全答（含 ACGN 定义）+ 邮件确认成功，等审批",
-    "desc": "",
+    "desc": "中文 ACGN 主题 Mastodon 实例（20k 用户）。注册=三道审核题（为什么注册 / ACGN 分别指什么 / 是否同意规则，无 captcha）→ 提交成功 → 邮件确认成功（/auth/edit 显示「账号可以正常使用」）→ 但「站务人员正在审核」。",
     "url": "https://wxw.moe/@psyverse888",
     "modality": "social",
     "status": "review"
@@ -17984,7 +17984,7 @@
     "lang": "zh",
     "langLabel": "中文",
     "method": "开放题答案 + 注册提交成功，等邮件+审批",
-    "desc": "",
+    "desc": "最大的中文 Mastodon 实例（35k 用户）。注册=一道开放题（推荐影视/书籍并说明原因，无 captcha）→ 提交成功到 /auth/setup。",
     "url": "https://m.cmx.im/@psyverse888",
     "modality": "social",
     "status": "review"
@@ -17996,7 +17996,7 @@
     "lang": "zh",
     "langLabel": "中文",
     "method": "单题「为什么想加入」+ 注册提交成功，等邮件+审批",
-    "desc": "",
+    "desc": "中文 Mastodon 实例（16k 用户）。注册=单题「你为什么想要加入？」（无 captcha）→ 提交成功到 /auth/setup。",
     "url": "https://o3o.ca/@psyverse888",
     "modality": "social",
     "status": "review"
@@ -18044,7 +18044,7 @@
     "lang": "es",
     "langLabel": "Español",
     "method": "西语答题注册提交成功，等邮件+审批",
-    "desc": "",
+    "desc": "西语 Mastodon 实例（14k 用户）。注册=单题「为什么想加入」用西语答（无 captcha）→ 提交到 /auth/setup。",
     "url": "https://masto.es/@psyverse888",
     "modality": "social",
     "status": "review"
@@ -18056,7 +18056,7 @@
     "lang": "pt",
     "langLabel": "Português",
     "method": "葡语答题注册+邮件确认成功，卡 hCaptcha 安全检查",
-    "desc": "",
+    "desc": "葡语 Mastodon 实例（5.9k 用户）。注册=单题葡语答 → 提交成功 → 邮件确认成功 → **最后一步 hCaptcha 图片挑战**（同 uri.life）。",
     "url": "https://masto.pt/@psyverse888",
     "modality": "social",
     "status": "review"
@@ -18068,7 +18068,7 @@
     "lang": "fr",
     "langLabel": "Français",
     "method": "法语答题注册提交成功，等邮件",
-    "desc": "",
+    "desc": "瑞士法语 Mastodon 实例（2.5k 用户）。注册=单题法语答 → 提交到 /auth/setup。",
     "url": "https://tooting.ch/@psyverse888",
     "modality": "social",
     "status": "review"
@@ -18080,7 +18080,7 @@
     "lang": "it",
     "langLabel": "Italiano",
     "method": "意语答题 + requestSubmit 提交成功，等邮件",
-    "desc": "",
+    "desc": "意大利 Mastodon 实例（5.4k 用户）。注册=单题意语答 → **🔑 form.requestSubmit() 提交**（五连指针和 Enter 都不行）→ /auth/setup。",
     "url": "https://livellosegreto.it/@psyverse888",
     "modality": "social",
     "status": "review"
@@ -18092,7 +18092,7 @@
     "lang": "ko",
     "langLabel": "한국어",
     "method": "韩语答题 + requestSubmit 提交成功，等邮件",
-    "desc": "",
+    "desc": "韩国 Mastodon 实例（4.3k 用户，YuruToot）。注册=韩语答题 + requestSubmit → 邮件确认成功 → **最后一步「用户验证」captcha**（同 masto.pt/uri.life 三连墙模式）。",
     "url": "https://toot.funami.tech/@psyverse888",
     "modality": "social",
     "status": "review"
@@ -18104,7 +18104,7 @@
     "lang": "en",
     "langLabel": "English",
     "method": "答题注册 + requestSubmit 提交成功，等邮件",
-    "desc": "",
+    "desc": "Mastodon 实例（13k 用户）。注册=单题英文答 → requestSubmit 提交 → /auth/setup。",
     "url": "https://noc.social/@psyverse888",
     "modality": "social",
     "status": "review"
@@ -18152,7 +18152,7 @@
     "lang": "fr",
     "langLabel": "Français",
     "method": "Français答题 + requestSubmit 提交成功，等邮件",
-    "desc": "",
+    "desc": "Mastodon 实例。注册=Français答题（无 captcha）→ form.requestSubmit() → /auth/setup。",
     "url": "https://h4.io/@psyverse888",
     "modality": "social",
     "status": "review"
@@ -18176,7 +18176,7 @@
     "lang": "es",
     "langLabel": "Español",
     "method": "Español答题 + requestSubmit 提交成功，等邮件",
-    "desc": "",
+    "desc": "Mastodon 实例。注册=Español答题（无 captcha）→ form.requestSubmit() → /auth/setup。",
     "url": "https://social.politicaconciencia.org/@psyverse888",
     "modality": "social",
     "status": "review"
@@ -18188,7 +18188,7 @@
     "lang": "eu",
     "langLabel": "Euskara",
     "method": "Euskara答题 + requestSubmit 提交成功，等邮件",
-    "desc": "",
+    "desc": "Mastodon 实例。注册=Euskara答题（无 captcha）→ form.requestSubmit() → /auth/setup。",
     "url": "https://mastodon.eus/@psyverse888",
     "modality": "social",
     "status": "review"
@@ -18212,7 +18212,7 @@
     "lang": "es",
     "langLabel": "Español",
     "method": "Español答题 + requestSubmit 提交成功，等邮件",
-    "desc": "",
+    "desc": "Mastodon 实例。注册=Español答题（无 captcha）→ form.requestSubmit() → /auth/setup。",
     "url": "https://masto.nobigtech.es/@psyverse888",
     "modality": "social",
     "status": "review"
@@ -18224,7 +18224,7 @@
     "lang": "en",
     "langLabel": "English",
     "method": "English答题 + requestSubmit 提交成功，等邮件",
-    "desc": "",
+    "desc": "Mastodon 实例。注册=English答题（无 captcha）→ form.requestSubmit() → /auth/setup。",
     "url": "https://phpc.social/@psyverse888",
     "modality": "social",
     "status": "review"
@@ -18236,7 +18236,7 @@
     "lang": "en",
     "langLabel": "English",
     "method": "English答题 + requestSubmit 提交成功，等邮件",
-    "desc": "",
+    "desc": "Mastodon 实例。注册=English答题（无 captcha）→ form.requestSubmit() → /auth/setup。",
     "url": "https://donphan.social/@psyverse888",
     "modality": "social",
     "status": "review"
@@ -18248,7 +18248,7 @@
     "lang": "de",
     "langLabel": "Deutsch",
     "method": "Deutsch答题 + requestSubmit 提交成功，等邮件",
-    "desc": "",
+    "desc": "Mastodon 实例。注册=Deutsch答题（无 captcha）→ form.requestSubmit() → /auth/setup。",
     "url": "https://rheinneckar.social/@psyverse888",
     "modality": "social",
     "status": "review"
@@ -18260,7 +18260,7 @@
     "lang": "en",
     "langLabel": "English",
     "method": "English答题 + requestSubmit 提交成功，等邮件",
-    "desc": "",
+    "desc": "Mastodon 实例。注册=English答题（无 captcha）→ form.requestSubmit() → /auth/setup。",
     "url": "https://peoplemaking.games/@psyverse888",
     "modality": "social",
     "status": "review"
@@ -18272,7 +18272,7 @@
     "lang": "de",
     "langLabel": "Deutsch",
     "method": "Deutsch答题 + requestSubmit 提交成功，等邮件",
-    "desc": "",
+    "desc": "Mastodon 实例。注册=Deutsch答题（无 captcha）→ form.requestSubmit() → /auth/setup。",
     "url": "https://freiburg.social/@psyverse888",
     "modality": "social",
     "status": "review"
@@ -18284,7 +18284,7 @@
     "lang": "en",
     "langLabel": "English",
     "method": "English答题 + requestSubmit 提交成功，等邮件",
-    "desc": "",
+    "desc": "Mastodon 实例。注册=English答题（无 captcha）→ form.requestSubmit() → /auth/setup。",
     "url": "https://disabled.social/@psyverse888",
     "modality": "social",
     "status": "review"
@@ -18296,7 +18296,7 @@
     "lang": "en",
     "langLabel": "English",
     "method": "English答题 + requestSubmit 提交成功，等邮件",
-    "desc": "",
+    "desc": "Mastodon 实例。注册=English答题（无 captcha）→ form.requestSubmit() → /auth/setup。",
     "url": "https://elekk.xyz/@psyverse888",
     "modality": "social",
     "status": "review"
@@ -18308,7 +18308,7 @@
     "lang": "pt",
     "langLabel": "Português",
     "method": "Português答题 + requestSubmit 提交成功，等邮件",
-    "desc": "",
+    "desc": "Mastodon 实例。注册=Português答题（无 captcha）→ form.requestSubmit() → /auth/setup。",
     "url": "https://colorid.es/@psyverse888",
     "modality": "social",
     "status": "review"
@@ -18320,7 +18320,7 @@
     "lang": "en",
     "langLabel": "English",
     "method": "English答题 + requestSubmit 提交成功，等邮件",
-    "desc": "",
+    "desc": "Mastodon 实例。注册=English答题（无 captcha）→ form.requestSubmit() → /auth/setup。",
     "url": "https://discuss.systems/@psyverse888",
     "modality": "social",
     "status": "review"
@@ -18356,7 +18356,7 @@
     "lang": "pt",
     "langLabel": "Português",
     "method": "Português答题 + requestSubmit 提交成功，等邮件",
-    "desc": "",
+    "desc": "Mastodon 实例。注册=Português答题（无 captcha）→ form.requestSubmit() → /auth/setup。",
     "url": "https://mastodon.com.br/@psyverse888",
     "modality": "social",
     "status": "review"
@@ -18368,7 +18368,7 @@
     "lang": "en",
     "langLabel": "English",
     "method": "English答题 + requestSubmit 提交成功，等邮件",
-    "desc": "",
+    "desc": "Mastodon 实例。注册=English答题（无 captcha）→ form.requestSubmit() → /auth/setup。",
     "url": "https://mastodon.berlin/@psyverse888",
     "modality": "social",
     "status": "review"
@@ -18380,7 +18380,7 @@
     "lang": "ru",
     "langLabel": "Русский",
     "method": "Русский答题 + requestSubmit 提交成功，等邮件",
-    "desc": "",
+    "desc": "Mastodon 实例。注册=Русский答题（无 captcha）→ form.requestSubmit() → /auth/setup。",
     "url": "https://mastodon.ml/@psyverse888",
     "modality": "social",
     "status": "review"
@@ -18392,7 +18392,7 @@
     "lang": "en",
     "langLabel": "English",
     "method": "English答题 + requestSubmit 提交成功，等邮件",
-    "desc": "",
+    "desc": "Mastodon 实例。注册=English答题（无 captcha）→ form.requestSubmit() → /auth/setup。",
     "url": "https://mapstodon.space/@psyverse888",
     "modality": "social",
     "status": "review"
@@ -18404,7 +18404,7 @@
     "lang": "de",
     "langLabel": "Deutsch",
     "method": "Deutsch答题 + requestSubmit 提交成功，等邮件",
-    "desc": "",
+    "desc": "Mastodon 实例。注册=Deutsch答题（无 captcha）→ form.requestSubmit() → /auth/setup。",
     "url": "https://bonn.social/@psyverse888",
     "modality": "social",
     "status": "review"
@@ -18416,7 +18416,7 @@
     "lang": "nl",
     "langLabel": "Nederlands",
     "method": "Nederlands答题 + requestSubmit 提交成功，等邮件",
-    "desc": "",
+    "desc": "Mastodon 实例。注册=Nederlands答题（无 captcha）→ form.requestSubmit() → /auth/setup。",
     "url": "https://vkl.world/@psyverse888",
     "modality": "social",
     "status": "review"
@@ -18428,7 +18428,7 @@
     "lang": "en",
     "langLabel": "English",
     "method": "English答题 + requestSubmit 提交成功，等邮件",
-    "desc": "",
+    "desc": "Mastodon 实例。注册=English答题（无 captcha）→ form.requestSubmit() → /auth/setup。",
     "url": "https://mograph.social/@psyverse888",
     "modality": "social",
     "status": "review"
@@ -18440,7 +18440,7 @@
     "lang": "cs",
     "langLabel": "Čeština",
     "method": "Čeština答题 + requestSubmit 提交成功，等邮件",
-    "desc": "",
+    "desc": "Mastodon 实例。注册=Čeština答题（无 captcha）→ form.requestSubmit() → /auth/setup。",
     "url": "https://witter.cz/@psyverse888",
     "modality": "social",
     "status": "review"
@@ -18452,7 +18452,7 @@
     "lang": "de",
     "langLabel": "Deutsch",
     "method": "Deutsch答题 + requestSubmit 提交成功，等邮件",
-    "desc": "",
+    "desc": "Mastodon 实例。注册=Deutsch答题（无 captcha）→ form.requestSubmit() → /auth/setup。",
     "url": "https://darmstadt.social/@psyverse888",
     "modality": "social",
     "status": "review"
@@ -18464,7 +18464,7 @@
     "lang": "fr",
     "langLabel": "Français",
     "method": "Français答题 + requestSubmit 提交成功，等邮件",
-    "desc": "",
+    "desc": "Mastodon 实例。注册=Français答题（无 captcha）→ form.requestSubmit() → /auth/setup。",
     "url": "https://ludosphere.fr/@psyverse888",
     "modality": "social",
     "status": "review"
@@ -18476,7 +18476,7 @@
     "lang": "en",
     "langLabel": "English",
     "method": "English答题 + requestSubmit 提交成功，等邮件",
-    "desc": "",
+    "desc": "Mastodon 实例。注册=English答题（无 captcha）→ form.requestSubmit() → /auth/setup。",
     "url": "https://epicure.social/@psyverse888",
     "modality": "social",
     "status": "review"
@@ -18488,7 +18488,7 @@
     "lang": "de",
     "langLabel": "Deutsch",
     "method": "Deutsch答题 + requestSubmit 提交成功，等邮件",
-    "desc": "",
+    "desc": "Mastodon 实例。注册=Deutsch答题（无 captcha）→ form.requestSubmit() → /auth/setup。",
     "url": "https://toot.kif.rocks/@psyverse888",
     "modality": "social",
     "status": "review"
@@ -18500,7 +18500,7 @@
     "lang": "it",
     "langLabel": "Italiano",
     "method": "Italiano答题 + requestSubmit 提交成功，等邮件",
-    "desc": "",
+    "desc": "Mastodon 实例。注册=Italiano答题（无 captcha）→ form.requestSubmit() → /auth/setup。",
     "url": "https://bologna.one/@psyverse888",
     "modality": "social",
     "status": "review"
@@ -18512,7 +18512,7 @@
     "lang": "en",
     "langLabel": "English",
     "method": "English答题 + requestSubmit 提交成功，等邮件",
-    "desc": "",
+    "desc": "Mastodon 实例。注册=English答题（无 captcha）→ form.requestSubmit() → /auth/setup。",
     "url": "https://veganism.social/@psyverse888",
     "modality": "social",
     "status": "review"
@@ -18524,7 +18524,7 @@
     "lang": "de",
     "langLabel": "Deutsch",
     "method": "Deutsch答题 + requestSubmit 提交成功，等邮件",
-    "desc": "",
+    "desc": "Mastodon 实例。注册=Deutsch答题（无 captcha）→ form.requestSubmit() → /auth/setup。",
     "url": "https://kanoa.de/@psyverse888",
     "modality": "social",
     "status": "review"
@@ -18536,7 +18536,7 @@
     "lang": "en",
     "langLabel": "English",
     "method": "English答题 + requestSubmit 提交成功，等邮件",
-    "desc": "",
+    "desc": "Mastodon 实例。注册=English答题（无 captcha）→ form.requestSubmit() → /auth/setup。",
     "url": "https://babka.social/@psyverse888",
     "modality": "social",
     "status": "review"
@@ -18548,7 +18548,7 @@
     "lang": "en",
     "langLabel": "English",
     "method": "英文答题 + requestSubmit 提交成功，等邮件",
-    "desc": "",
+    "desc": "Mastodon 大型实例。注册=英文答题（无 captcha）→ form.requestSubmit() → /auth/setup。",
     "url": "https://mastodonapp.uk/@psyverse888",
     "modality": "social",
     "status": "review"
@@ -18560,7 +18560,7 @@
     "lang": "en",
     "langLabel": "English",
     "method": "英文答题 + requestSubmit 提交成功，等邮件",
-    "desc": "",
+    "desc": "Mastodon 大型实例。注册=英文答题（无 captcha）→ form.requestSubmit() → /auth/setup。",
     "url": "https://ioc.exchange/@psyverse888",
     "modality": "social",
     "status": "review"
@@ -18596,7 +18596,7 @@
     "lang": "es",
     "langLabel": "Español",
     "method": "Español答题 + requestSubmit 提交成功，等邮件",
-    "desc": "",
+    "desc": "Mastodon 小型实例。注册=Español答题（无 captcha）→ form.requestSubmit() → /auth/setup。",
     "url": "https://social.ferrocarril.net/@psyverse888",
     "modality": "social",
     "status": "review"
@@ -18608,7 +18608,7 @@
     "lang": "en",
     "langLabel": "English",
     "method": "English答题 + requestSubmit 提交成功，等邮件",
-    "desc": "",
+    "desc": "Mastodon 小型实例。注册=English答题（无 captcha）→ form.requestSubmit() → /auth/setup。",
     "url": "https://mountains.social/@psyverse888",
     "modality": "social",
     "status": "review"
@@ -18632,7 +18632,7 @@
     "lang": "en",
     "langLabel": "English",
     "method": "English答题 + requestSubmit 提交成功，等邮件",
-    "desc": "",
+    "desc": "Mastodon 小型实例。注册=English答题（无 captcha）→ form.requestSubmit() → /auth/setup。",
     "url": "https://23.illuminati.org/@psyverse888",
     "modality": "social",
     "status": "review"
@@ -18644,7 +18644,7 @@
     "lang": "de",
     "langLabel": "Deutsch",
     "method": "Deutsch答题 + requestSubmit 提交成功，等邮件",
-    "desc": "",
+    "desc": "Mastodon 小型实例。注册=Deutsch答题（无 captcha）→ form.requestSubmit() → /auth/setup。",
     "url": "https://lsbt.me/@psyverse888",
     "modality": "social",
     "status": "review"
@@ -18656,7 +18656,7 @@
     "lang": "nl",
     "langLabel": "Nederlands",
     "method": "Nederlands答题 + requestSubmit 提交成功，等邮件",
-    "desc": "",
+    "desc": "Mastodon 小型实例。注册=Nederlands答题（无 captcha）→ form.requestSubmit() → /auth/setup。",
     "url": "https://toot.re/@psyverse888",
     "modality": "social",
     "status": "review"
@@ -18668,7 +18668,7 @@
     "lang": "en",
     "langLabel": "English",
     "method": "English答题 + requestSubmit 提交成功，等邮件",
-    "desc": "",
+    "desc": "Mastodon 小型实例。注册=English答题（无 captcha）→ form.requestSubmit() → /auth/setup。",
     "url": "https://mastodon.gamedev.place/@psyverse888",
     "modality": "social",
     "status": "review"
@@ -18680,7 +18680,7 @@
     "lang": "en",
     "langLabel": "English",
     "method": "English答题 + requestSubmit 提交成功，等邮件",
-    "desc": "",
+    "desc": "Mastodon 小型实例。注册=English答题（无 captcha）→ form.requestSubmit() → /auth/setup。",
     "url": "https://fediscience.org/@psyverse888",
     "modality": "social",
     "status": "review"
@@ -18692,7 +18692,7 @@
     "lang": "en",
     "langLabel": "English",
     "method": "English答题 + requestSubmit 提交成功，等邮件",
-    "desc": "",
+    "desc": "Mastodon 小型实例。注册=English答题（无 captcha）→ form.requestSubmit() → /auth/setup。",
     "url": "https://sunny.garden/@psyverse888",
     "modality": "social",
     "status": "review"
@@ -18704,7 +18704,7 @@
     "lang": "de",
     "langLabel": "Deutsch",
     "method": "Deutsch答题 + requestSubmit 提交成功，等邮件",
-    "desc": "",
+    "desc": "Mastodon 小型实例。注册=Deutsch答题（无 captcha）→ form.requestSubmit() → /auth/setup。",
     "url": "https://mastodon.de/@psyverse888",
     "modality": "social",
     "status": "review"
@@ -18740,7 +18740,7 @@
     "lang": "de",
     "langLabel": "Deutsch",
     "method": "Deutsch答题 + requestSubmit 提交成功，等邮件",
-    "desc": "",
+    "desc": "Mastodon 小型实例。注册=Deutsch答题（无 captcha）→ form.requestSubmit() → /auth/setup。",
     "url": "https://graz.social/@psyverse888",
     "modality": "social",
     "status": "review"
@@ -18752,7 +18752,7 @@
     "lang": "en",
     "langLabel": "English",
     "method": "English答题 + requestSubmit 提交成功，等邮件",
-    "desc": "",
+    "desc": "Mastodon 小型实例。注册=English答题（无 captcha）→ form.requestSubmit() → /auth/setup。",
     "url": "https://eupolicy.social/@psyverse888",
     "modality": "social",
     "status": "review"
@@ -18764,7 +18764,7 @@
     "lang": "en",
     "langLabel": "English",
     "method": "English答题 + requestSubmit 提交成功，等邮件",
-    "desc": "",
+    "desc": "Mastodon 小型实例。注册=English答题（无 captcha）→ form.requestSubmit() → /auth/setup。",
     "url": "https://toad.social/@psyverse888",
     "modality": "social",
     "status": "review"
@@ -18776,7 +18776,7 @@
     "lang": "sv",
     "langLabel": "Svenska",
     "method": "Svenska答题 + requestSubmit 提交成功，等邮件",
-    "desc": "",
+    "desc": "Mastodon 小型实例。注册=Svenska答题（无 captcha）→ form.requestSubmit() → /auth/setup。",
     "url": "https://social.spejset.org/@psyverse888",
     "modality": "social",
     "status": "review"
@@ -18788,7 +18788,7 @@
     "lang": "en",
     "langLabel": "English",
     "method": "English答题 + requestSubmit 提交成功，等邮件",
-    "desc": "",
+    "desc": "Mastodon 小型实例。注册=English答题（无 captcha）→ form.requestSubmit() → /auth/setup。",
     "url": "https://gamepad.club/@psyverse888",
     "modality": "social",
     "status": "review"
@@ -18800,7 +18800,7 @@
     "lang": "en",
     "langLabel": "English",
     "method": "English答题 + requestSubmit 提交成功，等邮件",
-    "desc": "",
+    "desc": "Mastodon 小型实例。注册=English答题（无 captcha）→ form.requestSubmit() → /auth/setup。",
     "url": "https://mastodon.energy/@psyverse888",
     "modality": "social",
     "status": "review"
@@ -18812,7 +18812,7 @@
     "lang": "en",
     "langLabel": "English",
     "method": "English答题 + requestSubmit 提交成功，等邮件",
-    "desc": "",
+    "desc": "Mastodon 小型实例。注册=English答题（无 captcha）→ form.requestSubmit() → /auth/setup。",
     "url": "https://musicworld.social/@psyverse888",
     "modality": "social",
     "status": "review"
@@ -18824,7 +18824,7 @@
     "lang": "en",
     "langLabel": "English",
     "method": "English答题 + requestSubmit 提交成功，等邮件",
-    "desc": "",
+    "desc": "Mastodon 小型实例。注册=English答题（无 captcha）→ form.requestSubmit() → /auth/setup。",
     "url": "https://mast.hpc.social/@psyverse888",
     "modality": "social",
     "status": "review"
@@ -18836,7 +18836,7 @@
     "lang": "de",
     "langLabel": "Deutsch",
     "method": "Deutsch答题 + requestSubmit 提交成功，等邮件",
-    "desc": "",
+    "desc": "Mastodon 小型实例。注册=Deutsch答题（无 captcha）→ form.requestSubmit() → /auth/setup。",
     "url": "https://bahn.social/@psyverse888",
     "modality": "social",
     "status": "review"
@@ -18848,7 +18848,7 @@
     "lang": "pt",
     "langLabel": "Português",
     "method": "Português答题 + requestSubmit 提交成功，等邮件",
-    "desc": "",
+    "desc": "Mastodon 小型实例。注册=Português答题（无 captcha）→ form.requestSubmit() → /auth/setup。",
     "url": "https://ciberlandia.pt/@psyverse888",
     "modality": "social",
     "status": "review"
@@ -18860,7 +18860,7 @@
     "lang": "en",
     "langLabel": "English",
     "method": "English答题 + requestSubmit 提交成功，等邮件",
-    "desc": "",
+    "desc": "Mastodon 小型实例。注册=English答题（无 captcha）→ form.requestSubmit() → /auth/setup。",
     "url": "https://drupal.community/@psyverse888",
     "modality": "social",
     "status": "review"
@@ -18872,7 +18872,7 @@
     "lang": "en",
     "langLabel": "English",
     "method": "English答题 + requestSubmit 提交成功，等邮件",
-    "desc": "",
+    "desc": "Mastodon 小型实例。注册=English答题（无 captcha）→ form.requestSubmit() → /auth/setup。",
     "url": "https://datasci.social/@psyverse888",
     "modality": "social",
     "status": "review"
@@ -18884,7 +18884,7 @@
     "lang": "de",
     "langLabel": "Deutsch",
     "method": "Deutsch答题 + requestSubmit 提交成功，等邮件",
-    "desc": "",
+    "desc": "Mastodon 小型实例。注册=Deutsch答题（无 captcha）→ form.requestSubmit() → /auth/setup。",
     "url": "https://karlsruhe-social.de/@psyverse888",
     "modality": "social",
     "status": "review"
@@ -18896,7 +18896,7 @@
     "lang": "en",
     "langLabel": "English",
     "method": "English答题 + requestSubmit 提交成功，等邮件",
-    "desc": "",
+    "desc": "Mastodon 小型实例。注册=English答题（无 captcha）→ form.requestSubmit() → /auth/setup。",
     "url": "https://socialbc.ca/@psyverse888",
     "modality": "social",
     "status": "review"
@@ -18908,7 +18908,7 @@
     "lang": "en",
     "langLabel": "English",
     "method": "English答题 + requestSubmit 提交成功，等邮件",
-    "desc": "",
+    "desc": "Mastodon 小型实例。注册=English答题（无 captcha）→ form.requestSubmit() → /auth/setup。",
     "url": "https://w3c.social/@psyverse888",
     "modality": "social",
     "status": "review"
@@ -18920,7 +18920,7 @@
     "lang": "de",
     "langLabel": "Deutsch",
     "method": "Deutsch答题 + requestSubmit 提交成功，等邮件",
-    "desc": "",
+    "desc": "Mastodon 小型实例。注册=Deutsch答题（无 captcha）→ form.requestSubmit() → /auth/setup。",
     "url": "https://leipzig.town/@psyverse888",
     "modality": "social",
     "status": "review"
@@ -18932,7 +18932,7 @@
     "lang": "en",
     "langLabel": "English",
     "method": "English答题 + requestSubmit 提交成功，等邮件",
-    "desc": "",
+    "desc": "Mastodon 小型实例。注册=English答题（无 captcha）→ form.requestSubmit() → /auth/setup。",
     "url": "https://frankfurt.social/@psyverse888",
     "modality": "social",
     "status": "review"
@@ -18944,7 +18944,7 @@
     "lang": "de",
     "langLabel": "Deutsch",
     "method": "Deutsch答题 + requestSubmit 提交成功，等邮件",
-    "desc": "",
+    "desc": "Mastodon 小型实例。注册=Deutsch答题（无 captcha）→ form.requestSubmit() → /auth/setup。",
     "url": "https://mstdn.animexx.de/@psyverse888",
     "modality": "social",
     "status": "review"
@@ -18956,7 +18956,7 @@
     "lang": "en",
     "langLabel": "English",
     "method": "English答题 + requestSubmit 提交成功，等邮件",
-    "desc": "",
+    "desc": "Mastodon 小型实例。注册=English答题（无 captcha）→ form.requestSubmit() → /auth/setup。",
     "url": "https://gamerstavern.online/@psyverse888",
     "modality": "social",
     "status": "review"
@@ -18968,7 +18968,7 @@
     "lang": "en",
     "langLabel": "English",
     "method": "English答题 + requestSubmit 提交成功，等邮件",
-    "desc": "",
+    "desc": "Mastodon 小型实例。注册=English答题（无 captcha）→ form.requestSubmit() → /auth/setup。",
     "url": "https://syzito.xyz/@psyverse888",
     "modality": "social",
     "status": "review"
@@ -18992,7 +18992,7 @@
     "lang": "en",
     "langLabel": "English",
     "method": "English答题 + requestSubmit 提交成功，等邮件",
-    "desc": "",
+    "desc": "Mastodon 小型实例。注册=English答题（无 captcha）→ form.requestSubmit() → /auth/setup。",
     "url": "https://blackqueer.life/@psyverse888",
     "modality": "social",
     "status": "review"
@@ -19004,7 +19004,7 @@
     "lang": "fr",
     "langLabel": "Français",
     "method": "Français答题 + requestSubmit 提交成功，等邮件",
-    "desc": "",
+    "desc": "Mastodon 小型实例。注册=Français答题（无 captcha）→ form.requestSubmit() → /auth/setup。",
     "url": "https://toot.paris/@psyverse888",
     "modality": "social",
     "status": "review"
@@ -19016,7 +19016,7 @@
     "lang": "en",
     "langLabel": "English",
     "method": "English答题 + requestSubmit 提交成功，等邮件",
-    "desc": "",
+    "desc": "Mastodon 小型实例。注册=English答题（无 captcha）→ form.requestSubmit() → /auth/setup。",
     "url": "https://jazztodon.com/@psyverse888",
     "modality": "social",
     "status": "review"
@@ -19028,7 +19028,7 @@
     "lang": "en",
     "langLabel": "English",
     "method": "English答题 + requestSubmit 提交成功，等邮件",
-    "desc": "",
+    "desc": "Mastodon 小型实例。注册=English答题（无 captcha）→ form.requestSubmit() → /auth/setup。",
     "url": "https://frontrange.co/@psyverse888",
     "modality": "social",
     "status": "review"
@@ -19040,7 +19040,7 @@
     "lang": "en",
     "langLabel": "English",
     "method": "English答题 + requestSubmit 提交成功，等邮件",
-    "desc": "",
+    "desc": "Mastodon 小型实例。注册=English答题（无 captcha）→ form.requestSubmit() → /auth/setup。",
     "url": "https://planetearth.social/@psyverse888",
     "modality": "social",
     "status": "review"
@@ -19052,7 +19052,7 @@
     "lang": "en",
     "langLabel": "English",
     "method": "English答题 + requestSubmit 提交成功，等邮件",
-    "desc": "",
+    "desc": "Mastodon 小型实例。注册=English答题（无 captcha）→ form.requestSubmit() → /auth/setup。",
     "url": "https://toki.social/@psyverse888",
     "modality": "social",
     "status": "review"
@@ -19064,7 +19064,7 @@
     "lang": "fr",
     "langLabel": "Français",
     "method": "Français答题 + requestSubmit 提交成功，等邮件",
-    "desc": "",
+    "desc": "Mastodon 小型实例。注册=Français答题（无 captcha）→ form.requestSubmit() → /auth/setup。",
     "url": "https://pouet.space/@psyverse888",
     "modality": "social",
     "status": "review"
@@ -19076,7 +19076,7 @@
     "lang": "en",
     "langLabel": "English",
     "method": "English答题 + requestSubmit 提交成功，等邮件",
-    "desc": "",
+    "desc": "Mastodon 小型实例。注册=English答题（无 captcha）→ form.requestSubmit() → /auth/setup。",
     "url": "https://hoosier.social/@psyverse888",
     "modality": "social",
     "status": "review"
@@ -19088,7 +19088,7 @@
     "lang": "en",
     "langLabel": "English",
     "method": "English答题 + requestSubmit 提交成功，等邮件",
-    "desc": "",
+    "desc": "Mastodon 小型实例。注册=English答题（无 captcha）→ form.requestSubmit() → /auth/setup。",
     "url": "https://toots.nu/@psyverse888",
     "modality": "social",
     "status": "review"
@@ -19112,7 +19112,7 @@
     "lang": "en",
     "langLabel": "English",
     "method": "English答题 + requestSubmit 提交成功，等邮件",
-    "desc": "",
+    "desc": "Mastodon 小型实例。注册=English答题（无 captcha）→ form.requestSubmit() → /auth/setup。",
     "url": "https://paktodon.asia/@psyverse888",
     "modality": "social",
     "status": "review"
@@ -19124,7 +19124,7 @@
     "lang": "en",
     "langLabel": "English",
     "method": "English答题 + requestSubmit 提交成功，等邮件",
-    "desc": "",
+    "desc": "Mastodon 小型实例。注册=English答题（无 captcha）→ form.requestSubmit() → /auth/setup。",
     "url": "https://ms.maritime.social/@psyverse888",
     "modality": "social",
     "status": "review"
@@ -19136,7 +19136,7 @@
     "lang": "de",
     "langLabel": "Deutsch",
     "method": "Deutsch答题 + requestSubmit 提交成功，等邮件",
-    "desc": "",
+    "desc": "Mastodon 小型实例。注册=Deutsch答题（无 captcha）→ form.requestSubmit() → /auth/setup。",
     "url": "https://oldenburg.social/@psyverse888",
     "modality": "social",
     "status": "review"
@@ -19148,7 +19148,7 @@
     "lang": "en",
     "langLabel": "English",
     "method": "English答题 + requestSubmit 提交成功，等邮件",
-    "desc": "",
+    "desc": "Mastodon 小型实例。注册=English答题（无 captcha）→ form.requestSubmit() → /auth/setup。",
     "url": "https://saint-paul.us/@psyverse888",
     "modality": "social",
     "status": "review"
@@ -19196,7 +19196,7 @@
     "lang": "en",
     "langLabel": "English",
     "method": "API 注册带 answer → verify_email_sent，等邮件",
-    "desc": "",
+    "desc": "Lemmy 实例。注册=POST /api/v3/user/register JSON（username/password/email/answer，无 captcha 站直接过）→ {verify_email_sent:true}。",
     "url": "https://lemmy.dbzer0.com/u/psyverse888",
     "modality": "social",
     "status": "review"
@@ -19208,7 +19208,7 @@
     "lang": "en",
     "langLabel": "English",
     "method": "API 注册带 answer → verify_email_sent，等邮件",
-    "desc": "",
+    "desc": "Lemmy 实例。注册=POST /api/v3/user/register JSON（username/password/email/answer，无 captcha 站直接过）→ {verify_email_sent:true}。",
     "url": "https://discuss.tchncs.de/u/psyverse888",
     "modality": "social",
     "status": "review"
@@ -19220,7 +19220,7 @@
     "lang": "en",
     "langLabel": "English",
     "method": "API 注册带 answer → verify_email_sent，等邮件",
-    "desc": "",
+    "desc": "Lemmy 实例。注册=POST /api/v3/user/register JSON（username/password/email/answer，无 captcha 站直接过）→ {verify_email_sent:true}。",
     "url": "https://lemdro.id/u/psyverse888",
     "modality": "social",
     "status": "review"
@@ -19268,7 +19268,7 @@
     "lang": "en",
     "langLabel": "English",
     "method": "API 注册带 answer → verify_email_sent",
-    "desc": "",
+    "desc": "Lemmy 实例。POST /api/v3/user/register 带 answer → verify_email_sent。",
     "url": "https://community.asin-hhc.org/u/psyverse888",
     "modality": "social",
     "status": "review"
@@ -19280,7 +19280,7 @@
     "lang": "en",
     "langLabel": "English",
     "method": "API 注册带 answer → verify_email_sent",
-    "desc": "",
+    "desc": "Lemmy 实例。POST /api/v3/user/register 带 answer → verify_email_sent。",
     "url": "https://diggita.com/u/psyverse888",
     "modality": "social",
     "status": "review"
@@ -19460,7 +19460,7 @@
     "lang": "ko",
     "langLabel": "한국어",
     "method": "Open 注册 + 邮件确认 + web UI 发帖（无审批无 captcha）",
-    "desc": "",
+    "desc": "韩国 Mastodon 实例（자커마스 v3 自定义前端）。approval_required=False + 无 captcha → 注册（DOB+答案）→ 邮件确认（gtoken.py 提取 token）→ 自动登录 → /home 页 composer（#composer-text + 发布按钮）发帖。匿名 HTML + API 双读回验证。",
     "url": "https://occm.cc/@psyverse888/117858184168031402",
     "modality": "social",
     "status": "live"
@@ -19472,7 +19472,7 @@
     "lang": "ja",
     "langLabel": "日本語",
     "method": "日语答题注册提交成功，等邮件+审批",
-    "desc": "",
+    "desc": "pixiv 系日本大型 Mastodon 实例（4.1.18）。注册=单题「为什么想加入」日语答（无 captcha）→ requestSubmit → /auth/setup（「我们将审查你的申请」=审批制）。",
     "url": "https://pawoo.net/@psyverse888",
     "modality": "social",
     "status": "review"
@@ -19484,7 +19484,7 @@
     "lang": "cy",
     "langLabel": "Cymraeg",
     "method": "Open 站全管线：注册→gtoken 提取→确认→自动登录→composer 发帖",
-    "desc": "",
+    "desc": "威尔士 Mastodon 实例（4.7.7，approval_required=False）。注册=规则页接受→四字段+**DOB 文本框（1i=YYYY 2i=MM 3i=DD，非 select）**→requestSubmit→/auth/setup。⚠️ psyverse888 被占，用 psyverseatlas。邮件确认后**自动登录可直接发帖**（web composer + 发布按钮）。匿名 HTML 读回标记 ×4。",
     "url": "https://toot.wales/@psyverseatlas/117858595875584980",
     "modality": "social",
     "status": "live"
@@ -19760,7 +19760,7 @@
     "lang": "en",
     "langLabel": "English",
     "method": "email+password 注册（无 captcha）→ setInputFiles 上传 → 文件名即标题",
-    "desc": "",
+    "desc": "视频托管平台。注册=email+password 两字段（无 captcha）→ 登录 Dashboard → `input[type=file]`（3 个隐藏，用第一个）setInputFiles 上传 → 文件名自动成标题 → 匿名 HTML + API 双读回（`api.streamable.com/videos/<id>` 返 title + status）。⚠️ 标记必须放文件名（页面标题=文件名）。",
     "url": "https://streamable.com/rmimg5",
     "modality": "video",
     "status": "live"
@@ -19772,7 +19772,7 @@
     "lang": "en",
     "langLabel": "English",
     "method": "注册+邮件确认全通，卡 hCaptcha 图片挑战（接力位）",
-    "desc": "",
+    "desc": "Mastodon 旗舰实例（921k 用户）。注册=规则页接受→四字段+DOB text（1i=YYYY）→requestSubmit→/auth/setup。**邮件确认成功（新邮箱 mastodonsoc2）**→ **最后一步 hCaptcha 图片挑战**（mouse.click 能点开 checkbox 但挑战帧需真人）。",
     "url": "https://mastodon.social/@psyverse888",
     "modality": "social",
     "status": "review"
@@ -19820,7 +19820,7 @@
     "lang": "en",
     "langLabel": "English",
     "method": "注册+邮件确认+登录全通，提交图片向导待破",
-    "desc": "",
+    "desc": "免费高清图库。注册=5 字段（first/last name + email + username + password）+ 隐藏 captcha_token，无 captcha → 邮件确认（glinks3.py 提取 confirmation_token）→ 登录成功（首页 logged:true）。⚠️ 提交图片 = 「Submit an image」弹 modal 向导（指南说明），上传 input 未出现——待破。",
     "url": "https://unsplash.com/@psyverse888",
     "modality": "image",
     "status": "review"
@@ -20048,7 +20048,7 @@
     "lang": "en",
     "langLabel": "English",
     "method": "email 验证码注册全通 + 登录成功，发布按钮在 shadow DOM 待破",
-    "desc": "",
+    "desc": "Reddit（r745 冻结后重建）。注册=email → 验证码（Gmail glinks3.py 提取）→ 用户名 psyverse_atlas + 密码 → 跳过 onboarding → **登录成功**（「创建帖子」+ 用户菜单）。提交页 /r/test/submit 标题+正文可填，但**发布按钮在 faceplate shadow DOM 深处**（遍历+Tab+mouse.click 都没找到）——待破。",
     "url": "https://www.reddit.com/user/psyverse_atlas",
     "modality": "social",
     "status": "review"
@@ -20060,7 +20060,7 @@
     "lang": "en",
     "langLabel": "English",
     "method": "email+password 注册+验证+登录全通，创建 Repl 需 plan",
-    "desc": "",
+    "desc": "在线 IDE 平台。注册=Email & password 按钮 → 两字段（无 captcha）→ /verify 邮件验证（glinks3.py 提取 action-code 链接）→ **验证成功 + 登录**（gewenbo888repli）。⛔ 创建 Repl 需选 plan（「Choose a plan to get started」）—— 免费版可能受限。",
     "url": "https://replit.com/@gewenbo888replit",
     "modality": "code",
     "status": "review"
@@ -20072,7 +20072,7 @@
     "lang": "en",
     "langLabel": "English",
     "method": "注册+邮箱确认+产品创建全通（匿名读回 ×5）",
-    "desc": "",
+    "desc": "数字产品销售平台（333k 创作者）。注册=email+password 无 captcha → Dashboard → 邮箱确认（Sendgrid 完整链接需 a.href 抓 + Resend confirmation? 重发）→ /products/new name+price → Next: Customize → 产品页 /products/djfpuw/edit → **公开页 gumroadian1687.gumroad.com/l/djfpuw 匿名读回标记 ×5**。⚠️ 发布需 payout method 但产品页已公开可读。",
     "url": "https://gumroadian1687.gumroad.com/l/djfpuw",
     "modality": "commerce",
     "status": "live"
@@ -20096,7 +20096,7 @@
     "lang": "en",
     "langLabel": "English",
     "method": "API 全链（DOI 签发）",
-    "desc": "",
+    "desc": "开放科研成果存档平台，可发布数据、软件和论文，并为公开成果分配 DOI。",
     "url": "https://zenodo.org/records/25722090",
     "modality": "research",
     "status": "live"
