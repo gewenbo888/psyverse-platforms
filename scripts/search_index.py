@@ -6,18 +6,14 @@ from collections import Counter
 from html import escape
 from pathlib import Path
 
+from public_guard import check_text, directory_data
+
 root = Path(__file__).resolve().parents[1]
 base = 'https://platforms.psyverse.fun/'
 src = (root / 'index.html').read_text()
 
 
-def data(name):
-    return json.JSONDecoder().raw_decode(src.split(f'const {name} = ', 1)[1])[0]
-
-
-if any(item.get('account') for item in data('devResources')):
-    raise ValueError('Remove private account fields before publishing.')
-rows = data('platforms')
+rows = directory_data(src)['platforms']
 assert len({p['id'] for p in rows}) == len(rows)
 labels = {'live': '实发已核验', 'history': '历史文章可读', 'support': '辅助工具回读', 'utility': '工具未核实正文', 'mirror': '合并或镜像', 'review': '待复核', 'expired': '旧回执超期', 'cataloged': '储备资源'}
 counts = Counter(row['status'] for row in rows)
@@ -145,9 +141,13 @@ outputs = {'directory.html': '\n'.join(page) + '\n', 'verification.html': verify
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument('--check', action='store_true')
 check = parser.parse_args().check
-for filename, content in {'index.html': src, **outputs}.items():
+# Validate the entire batch before writing even the first generated file.
+batch = {'index.html': src, **outputs}
+for filename, content in batch.items():
+    check_text(content)
     if re.search(r'(?<![0-9a-fA-F])1[3-9]\d{9}(?![0-9a-fA-F])', content):
         raise ValueError(f'Possible private phone number in {filename}')
+for filename, content in batch.items():
     if check:
         if (root / filename).read_text() != content:
             raise SystemExit('Stale index: ' + filename)
