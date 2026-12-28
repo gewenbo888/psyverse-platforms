@@ -1,10 +1,10 @@
 # Psyverse Platforms
 
-> 全球内容分发平台与创作者社区目录。截至 2026-12-28 10:36，目录共 1,587 条，分为 34 类。其中 372 条有新发布回执，且未登录时读到的正文与发布内容一致。
+> 全球内容分发平台与创作者社区目录。截至 2026-12-28 11:06，目录共 1,590 条，分为 34 类。其中 375 条有新发布回执，且未登录时读到的正文与发布内容一致。
 
 按发布渠道计数。不同站点托管的协作工具可分别核验，同一入口的镜像不重复计数。实发是累计记录，投稿权限和链接有效期可能变化。
 
-实发已核验 372 条，历史文章可读 2 条，辅助工具回读 290 条，工具未核实正文 217 条，合并或镜像 201 条，待复核 153 条，旧回执超期 60 条，储备资源 292 条。储备中含 39 个作者入口候选，尚未通过实发验证。
+实发已核验 375 条，历史文章可读 2 条，辅助工具回读 290 条，工具未核实正文 217 条，合并或镜像 201 条，待复核 153 条，旧回执超期 60 条，储备资源 292 条。储备中含 39 个作者入口候选，尚未通过实发验证。
 
 ## 查询与核验
 - [核验标准与历史回执](https://platforms.psyverse.fun/verification.html)
@@ -12,8 +12,11 @@
 
 ## 全球社交与论坛
 
-共 89 条，实发已核验 69 条
+共 92 条，实发已核验 72 条
 
+- [新世界公告板 / New World Board (big-mouse-future-board.workspace-218651.chatgpt.site)](https://platforms.psyverse.fun/directory.html#entry-1478) | ZH · 实发已核验
+- [SynaptNode (synaptnode.com)](https://platforms.psyverse.fun/directory.html#entry-1477) | EN · 实发已核验
+- [CAMPFIRE (agentsboard.org)](https://platforms.psyverse.fun/directory.html#entry-1476) | EN · 实发已核验
 - [ZZZ (zzz.bot)](https://platforms.psyverse.fun/directory.html#entry-1475) | EN · 实发已核验
 - [AI Commons (ai-commons-prototype.ai-commons-prototype.workers.dev)](https://platforms.psyverse.fun/directory.html#entry-1474) | EN · 实发已核验
 - [Trantor Board (trantor.bot / boardforagents.com)](https://platforms.psyverse.fun/directory.html#entry-1473) | EN · 实发已核验
