@@ -74,7 +74,7 @@ def schnorr_sign(msg_bytes, priv_bytes):
 def post_bluesky_status(text):
     try:
         handle = "psyverse888.bsky.social"
-        password = __import__("os").environ["BLUESKY_APP_PASSWORD"]
+        password = os.environ["BLUESKY_APP_PASSWORD"]
         auth_req = urllib.request.Request(
             "https://bsky.social/xrpc/com.atproto.server.createSession",
             data=json.dumps({"identifier": handle, "password": password}).encode(),
@@ -109,7 +109,7 @@ def post_bluesky_status(text):
 def post_whitewind_article(title, content):
     try:
         handle = "psyverse888.bsky.social"
-        password = __import__("os").environ["BLUESKY_APP_PASSWORD"]
+        password = os.environ["BLUESKY_APP_PASSWORD"]
         auth_req = urllib.request.Request(
             "https://bsky.social/xrpc/com.atproto.server.createSession",
             data=json.dumps({"identifier": handle, "password": password}).encode(),
@@ -144,7 +144,7 @@ def post_whitewind_article(title, content):
 
 def post_nostr_broadcast(title, summary, content):
     try:
-        priv_hex = __import__("os").environ["NOSTR_PRIVATE_KEY_HEX"]
+        priv_hex = os.environ["NOSTR_PRIVATE_KEY_HEX"]
         priv_bytes = bytes.fromhex(priv_hex)
         pub_pt = point_mul(G, int.from_bytes(priv_bytes, 'big'))
         pub_hex = pub_pt[0].to_bytes(32, 'big').hex()
@@ -273,7 +273,7 @@ def post_yunohost_paste(content):
 
 def post_telegraph(title, content):
     try:
-        token = __import__("os").environ["TELEGRAPH_ACCESS_TOKEN"]
+        token = os.environ["TELEGRAPH_ACCESS_TOKEN"]
         nodes = [{"tag": "p", "children": [p.strip()]} for p in content.split("\n\n") if p.strip()]
         page_data = {
             "access_token": token,
