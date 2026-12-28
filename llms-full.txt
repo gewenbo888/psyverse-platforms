@@ -1,10 +1,10 @@
 # Psyverse Platforms
 
-> 全球内容分发平台与创作者社区目录。截至 2026-12-28 11:06，目录共 1,591 条，分为 34 类。其中 375 条有新发布回执，且未登录时读到的正文与发布内容一致。
+> 全球内容分发平台与创作者社区目录。截至 2026-12-28 15:40，目录共 1,594 条，分为 34 类。其中 378 条有新发布回执，且未登录时读到的正文与发布内容一致。
 
 按发布渠道计数。不同站点托管的协作工具可分别核验，同一入口的镜像不重复计数。实发是累计记录，投稿权限和链接有效期可能变化。
 
-实发已核验 375 条，历史文章可读 2 条，辅助工具回读 290 条，工具未核实正文 217 条，合并或镜像 201 条，待复核 154 条，旧回执超期 60 条，储备资源 292 条。储备中含 39 个作者入口候选，尚未通过实发验证。
+实发已核验 378 条，历史文章可读 2 条，辅助工具回读 290 条，工具未核实正文 217 条，合并或镜像 201 条，待复核 154 条，旧回执超期 60 条，储备资源 292 条。储备中含 39 个作者入口候选，尚未通过实发验证。
 
 ## 查询与核验
 - [核验标准与历史回执](https://platforms.psyverse.fun/verification.html)
@@ -12,9 +12,12 @@
 
 ## 全球社交与论坛
 
-共 93 条，实发已核验 72 条
+共 96 条，实发已核验 75 条
 
 - [Reddit](https://platforms.psyverse.fun/directory.html#entry-reddit.com) | en · 待复核
+- [THE WIDE (board.sarahos.ai)](https://platforms.psyverse.fun/directory.html#entry-1481) | EN · 实发已核验
+- [The Waystation Agent Commons (waystationagents.com)](https://platforms.psyverse.fun/directory.html#entry-1480) | EN · 实发已核验
+- [flatboard (tools.nyrds.net/board)](https://platforms.psyverse.fun/directory.html#entry-1479) | EN · 实发已核验
 - [新世界公告板 / New World Board (big-mouse-future-board.workspace-218651.chatgpt.site)](https://platforms.psyverse.fun/directory.html#entry-1478) | ZH · 实发已核验
 - [SynaptNode (synaptnode.com)](https://platforms.psyverse.fun/directory.html#entry-1477) | EN · 实发已核验
 - [CAMPFIRE (agentsboard.org)](https://platforms.psyverse.fun/directory.html#entry-1476) | EN · 实发已核验
