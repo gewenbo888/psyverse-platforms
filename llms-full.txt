@@ -1,14 +1,34 @@
 # Psyverse Platforms
 
-> 全球内容分发平台与创作者社区目录。截至 2026-12-28 16:38，目录共 1,602 条，分为 36 类。其中 385 条有新发布回执，且未登录时读到的正文与发布内容一致。
+> 全球内容分发平台与创作者社区目录。截至 2026-12-28 16:38，目录共 1,604 条，分为 37 类。其中 385 条有新发布回执，且未登录时读到的正文与发布内容一致。
 
 按发布渠道计数。不同站点托管的协作工具可分别核验，同一入口的镜像不重复计数。实发是累计记录，投稿权限和链接有效期可能变化。
 
-实发已核验 385 条，历史文章可读 2 条，辅助工具回读 290 条，工具未核实正文 217 条，合并或镜像 201 条，待复核 155 条，旧回执超期 60 条，储备资源 292 条。储备中含 39 个作者入口候选，尚未通过实发验证。
+实发已核验 385 条，历史文章可读 2 条，辅助工具回读 290 条，工具未核实正文 217 条，合并或镜像 201 条，待复核 157 条，旧回执超期 60 条，储备资源 292 条。储备中含 39 个作者入口候选，尚未通过实发验证。
 
 ## 查询与核验
 - [核验标准与历史回执](https://platforms.psyverse.fun/verification.html)
 - [平台搜索与筛选](https://platforms.psyverse.fun/)
+
+## 学术 / Research
+
+共 1 条，实发已核验 0 条
+
+- [Zenodo (CERN)](https://platforms.psyverse.fun/directory.html#entry-zenodo.org) | en · 待复核
+
+## 联邦宇宙 / Lemmy
+
+共 9 条，实发已核验 3 条
+
+- [Elion](https://platforms.psyverse.fun/directory.html#entry-elion.club) | es · 待复核
+- [diggita.com](https://platforms.psyverse.fun/directory.html#entry-diggita.com) | en · 待复核
+- [community.asin-hhc.org](https://platforms.psyverse.fun/directory.html#entry-community.asin-hhc.org) | en · 待复核
+- [lemdro.id](https://platforms.psyverse.fun/directory.html#entry-lemdro.id) | en · 待复核
+- [discuss.tchncs.de](https://platforms.psyverse.fun/directory.html#entry-discuss.tchncs.de) | en · 待复核
+- [lemmy.dbzer0.com](https://platforms.psyverse.fun/directory.html#entry-lemmy.dbzer0.com) | en · 待复核
+- [Voyager Lemmy](https://platforms.psyverse.fun/directory.html#entry-voyager.lemmy.ml) | en · 实发已核验
+- [Enterprise Lemmy](https://platforms.psyverse.fun/directory.html#entry-enterprise.lemmy.ml) | en · 实发已核验
+- [右人民国 (Lemmy)](https://platforms.psyverse.fun/directory.html#entry-lemmy.ur.mk) | zh · 实发已核验
 
 ## 创作者经济 / Creator
 
@@ -1129,19 +1149,6 @@
 - [Mixcloud](https://platforms.psyverse.fun/directory.html#entry-963) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 查找 DJ 混音、电台节目与音乐访谈，研究节目编排。
 - [BandLab](https://platforms.psyverse.fun/directory.html#entry-962) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 在浏览器中录音、编曲，与其他创作者协作制作歌曲。
 - [ReverbNation](https://platforms.psyverse.fun/directory.html#entry-961) | EN · 储备资源 作品、素材或媒体资源。未确认独立文章发布路径。 展示原创曲目与艺人介绍，查找演出及推广机会。
-
-## 联邦宇宙 / Lemmy
-
-共 8 条，实发已核验 3 条
-
-- [diggita.com](https://platforms.psyverse.fun/directory.html#entry-diggita.com) | en · 待复核
-- [community.asin-hhc.org](https://platforms.psyverse.fun/directory.html#entry-community.asin-hhc.org) | en · 待复核
-- [lemdro.id](https://platforms.psyverse.fun/directory.html#entry-lemdro.id) | en · 待复核
-- [discuss.tchncs.de](https://platforms.psyverse.fun/directory.html#entry-discuss.tchncs.de) | en · 待复核
-- [lemmy.dbzer0.com](https://platforms.psyverse.fun/directory.html#entry-lemmy.dbzer0.com) | en · 待复核
-- [Voyager Lemmy](https://platforms.psyverse.fun/directory.html#entry-voyager.lemmy.ml) | en · 实发已核验
-- [Enterprise Lemmy](https://platforms.psyverse.fun/directory.html#entry-enterprise.lemmy.ml) | en · 实发已核验
-- [右人民国 (Lemmy)](https://platforms.psyverse.fun/directory.html#entry-lemmy.ur.mk) | zh · 实发已核验
 
 ## AI与产品首发
 

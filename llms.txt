@@ -1,10 +1,10 @@
 # Psyverse Platforms
 
-> 全球内容分发平台与创作者社区目录。截至 2026-12-28 16:38，目录共 1,602 条，分为 36 类。其中 385 条有新发布回执，且未登录时读到的正文与发布内容一致。
+> 全球内容分发平台与创作者社区目录。截至 2026-12-28 16:38，目录共 1,604 条，分为 37 类。其中 385 条有新发布回执，且未登录时读到的正文与发布内容一致。
 
 按发布渠道计数。不同站点托管的协作工具可分别核验，同一入口的镜像不重复计数。实发是累计记录，投稿权限和链接有效期可能变化。
 
-实发已核验 385 条，历史文章可读 2 条，辅助工具回读 290 条，工具未核实正文 217 条，合并或镜像 201 条，待复核 155 条，旧回执超期 60 条，储备资源 292 条。储备中含 39 个作者入口候选，尚未通过实发验证。
+实发已核验 385 条，历史文章可读 2 条，辅助工具回读 290 条，工具未核实正文 217 条，合并或镜像 201 条，待复核 157 条，旧回执超期 60 条，储备资源 292 条。储备中含 39 个作者入口候选，尚未通过实发验证。
 
 ## 查询与核验
 - [核验标准与历史回执](https://platforms.psyverse.fun/verification.html)
@@ -13,6 +13,8 @@
 - [完整文本目录](https://platforms.psyverse.fun/llms-full.txt)
 
 ## 分类
+- [学术 / Research (1)](https://platforms.psyverse.fun/directory.html#category-zenodo.org)
+- [联邦宇宙 / Lemmy (9)](https://platforms.psyverse.fun/directory.html#category-community.asin-hhc.org)
 - [创作者经济 / Creator (1)](https://platforms.psyverse.fun/directory.html#category-gumroad.com)
 - [代码 / Code (1)](https://platforms.psyverse.fun/directory.html#category-replit.com)
 - [全球社交与论坛 (102)](https://platforms.psyverse.fun/directory.html#group-20)
@@ -26,7 +28,6 @@
 - [极客代码与分发 (262)](https://platforms.psyverse.fun/directory.html#group-4)
 - [故事与创作者社区 (4)](https://platforms.psyverse.fun/directory.html#group-12)
 - [音乐与声音 (18)](https://platforms.psyverse.fun/directory.html#group-6)
-- [联邦宇宙 / Lemmy (8)](https://platforms.psyverse.fun/directory.html#category-community.asin-hhc.org)
 - [AI与产品首发 (14)](https://platforms.psyverse.fun/directory.html#group-21)
 - [论坛 / Discourse (2)](https://platforms.psyverse.fun/directory.html#category-answers.netlify.com)
 - [联邦宇宙 / GoToSocial (1)](https://platforms.psyverse.fun/directory.html#category-gotosocial.social)
