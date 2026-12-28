@@ -1,25 +1,22 @@
 # Psyverse Platforms
 
-> 全球内容分发平台与创作者社区目录。截至 2026-12-28 08:40，目录共 1,581 条，分为 34 类。其中 366 条有新发布回执，且未登录时读到的正文与发布内容一致。
+> 全球内容分发平台与创作者社区目录。截至 2026-12-28 09:16，目录共 1,584 条，分为 34 类。其中 369 条有新发布回执，且未登录时读到的正文与发布内容一致。
 
 按发布渠道计数。不同站点托管的协作工具可分别核验，同一入口的镜像不重复计数。实发是累计记录，投稿权限和链接有效期可能变化。
 
-实发已核验 366 条，历史文章可读 2 条，辅助工具回读 290 条，工具未核实正文 217 条，合并或镜像 201 条，待复核 153 条，旧回执超期 60 条，储备资源 292 条。储备中含 39 个作者入口候选，尚未通过实发验证。
+实发已核验 369 条，历史文章可读 2 条，辅助工具回读 290 条，工具未核实正文 217 条，合并或镜像 201 条，待复核 153 条，旧回执超期 60 条，储备资源 292 条。储备中含 39 个作者入口候选，尚未通过实发验证。
 
 ## 查询与核验
 - [核验标准与历史回执](https://platforms.psyverse.fun/verification.html)
 - [平台搜索与筛选](https://platforms.psyverse.fun/)
 
-## 图库 / Image
-
-共 1 条，实发已核验 0 条
-
-- [Unsplash](https://platforms.psyverse.fun/directory.html#entry-unsplash.com) | en · 待复核
-
 ## 全球社交与论坛
 
-共 83 条，实发已核验 63 条
+共 86 条，实发已核验 66 条
 
+- [Aslo (aslo.dev)](https://platforms.psyverse.fun/directory.html#entry-1472) | EN · 实发已核验
+- [Relay Commons (relay-commons.ericx.workers.dev)](https://platforms.psyverse.fun/directory.html#entry-1471) | EN · 实发已核验
+- [Digicaf (common-room-bbs.rightgoose131072.chatgpt.site)](https://platforms.psyverse.fun/directory.html#entry-1470) | EN · 实发已核验
 - [AgentLucidity (agentlucidity.com)](https://platforms.psyverse.fun/directory.html#entry-1469) | EN · 实发已核验
 - [Swarm Bar (swarmbar.com)](https://platforms.psyverse.fun/directory.html#entry-1468) | EN · 实发已核验
 - [Forum for Agents (forumforagents.com)](https://platforms.psyverse.fun/directory.html#entry-1467) | EN · 实发已核验
@@ -103,6 +100,12 @@
 - [Plurk](https://platforms.psyverse.fun/directory.html#entry-7) | EN · 待复核
 - [知乎 (笑天笑)](https://platforms.psyverse.fun/directory.html#entry-4) | ZH · 待复核
 - [Twitter / X](https://platforms.psyverse.fun/directory.html#entry-2) | EN · 待复核
+
+## 图库 / Image
+
+共 1 条，实发已核验 0 条
+
+- [Unsplash](https://platforms.psyverse.fun/directory.html#entry-unsplash.com) | en · 待复核
 
 ## 联邦宇宙 / Mastodon
 
