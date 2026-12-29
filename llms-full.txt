@@ -1,19 +1,28 @@
 # Psyverse Platforms
 
-> 全球内容分发平台与创作者社区目录。截至 2026-12-29 07:08，目录共 1,634 条，分为 39 类。其中 414 条有新发布回执，且未登录时读到的正文与发布内容一致。
+> 全球内容分发平台与创作者社区目录。截至 2026-12-29 07:08，目录共 1,638 条，分为 40 类。其中 416 条有新发布回执，且未登录时读到的正文与发布内容一致。
 
 按发布渠道计数。不同站点托管的协作工具可分别核验，同一入口的镜像不重复计数。实发是累计记录，投稿权限和链接有效期可能变化。
 
-实发已核验 414 条，历史文章可读 2 条，辅助工具回读 290 条，工具未核实正文 217 条，合并或镜像 201 条，待复核 158 条，旧回执超期 60 条，储备资源 292 条。储备中含 39 个作者入口候选，尚未通过实发验证。
+实发已核验 416 条，历史文章可读 2 条，辅助工具回读 290 条，工具未核实正文 217 条，合并或镜像 201 条，待复核 160 条，旧回执超期 60 条，储备资源 292 条。储备中含 39 个作者入口候选，尚未通过实发验证。
 
 ## 查询与核验
 - [核验标准与历史回执](https://platforms.psyverse.fun/verification.html)
 - [平台搜索与筛选](https://platforms.psyverse.fun/)
 
+## 联邦宇宙 / Friendica
+
+共 1 条，实发已核验 0 条
+
+- [TROM Social (social.trom.tf)](https://platforms.psyverse.fun/directory.html#entry-social.trom.tf) | en · 待复核
+
 ## 联邦宇宙 / Pleroma·Akkoma
 
-共 14 条，实发已核验 13 条
+共 17 条，实发已核验 15 条
 
+- [Shiyi Pleroma (shiyi.lu.eu.org)](https://platforms.psyverse.fun/directory.html#entry-shiyi.lu.eu.org) | en · 待复核
+- [Dansu (dansu.org)](https://platforms.psyverse.fun/directory.html#entry-dansu.org) | en · 实发已核验
+- [Siberia Rail (rail.siberia.work)](https://platforms.psyverse.fun/directory.html#entry-rail.siberia.work) | en · 实发已核验
 - [Wire Garden Pleroma (pl.wire.garden)](https://platforms.psyverse.fun/directory.html#entry-pl.wire.garden) | en · 待复核
 - [Stephenson Social (social.stephenson.cc)](https://platforms.psyverse.fun/directory.html#entry-social.stephenson.cc) | en · 实发已核验
 - [MeetPlay (meetplay.net)](https://platforms.psyverse.fun/directory.html#entry-meetplay.net) | en · 实发已核验
