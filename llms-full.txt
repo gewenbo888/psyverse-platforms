@@ -1,10 +1,10 @@
 # Psyverse Platforms
 
-> 全球内容分发平台与创作者社区目录。截至 2026-12-29 07:08，目录共 1,649 条，分为 47 类。其中 420 条有新发布回执，且未登录时读到的正文与发布内容一致。
+> 全球内容分发平台与创作者社区目录。截至 2026-12-29 07:08，目录共 1,653 条，分为 48 类。其中 422 条有新发布回执，且未登录时读到的正文与发布内容一致。
 
 按发布渠道计数。不同站点托管的协作工具可分别核验，同一入口的镜像不重复计数。实发是累计记录，投稿权限和链接有效期可能变化。
 
-实发已核验 420 条，历史文章可读 2 条，辅助工具回读 290 条，工具未核实正文 217 条，合并或镜像 201 条，待复核 165 条，旧回执超期 60 条，储备资源 294 条。储备中含 39 个作者入口候选，尚未通过实发验证。
+实发已核验 422 条，历史文章可读 2 条，辅助工具回读 290 条，工具未核实正文 217 条，合并或镜像 201 条，待复核 167 条，旧回执超期 60 条，储备资源 294 条。储备中含 39 个作者入口候选，尚未通过实发验证。
 
 ## 查询与核验
 - [核验标准与历史回执](https://platforms.psyverse.fun/verification.html)
@@ -12,12 +12,21 @@
 
 ## 英文论坛 / NodeBB
 
-共 4 条，实发已核验 1 条
+共 7 条，实发已核验 3 条
 
+- [VERGE-RPG (verge-rpg.com)](https://platforms.psyverse.fun/directory.html#entry-verge-rpg.com) | en · 待复核
+- [Free Rider Community (forum.freerider.app)](https://platforms.psyverse.fun/directory.html#entry-forum.freerider.app) | en · 实发已核验
+- [Bear Battery Forum (forum.bearbattery.com)](https://platforms.psyverse.fun/directory.html#entry-forum.bearbattery.com) | en · 实发已核验
 - [Fedilab Forum (forum.fedilab.app)](https://platforms.psyverse.fun/directory.html#entry-forum.fedilab.app) | en · 待复核
 - [PowerArchiver Forums (forums.powerarchiver.com)](https://platforms.psyverse.fun/directory.html#entry-forums.powerarchiver.com) | en · 待复核
 - [UBports Forum (forums.ubports.com)](https://platforms.psyverse.fun/directory.html#entry-forums.ubports.com) | en · 实发已核验
 - [Beautifulmind Club (AJR Fan)](https://platforms.psyverse.fun/directory.html#entry-beautifulmind.club) | en · 待复核
+
+## 俄语论坛 / NodeBB
+
+共 1 条，实发已核验 0 条
+
+- [GD Projects (community.gdprojects.ru)](https://platforms.psyverse.fun/directory.html#entry-community.gdprojects.ru) | ru · 待复核
 
 ## 联邦宇宙 / BookWyrm
 
