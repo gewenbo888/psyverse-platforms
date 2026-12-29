@@ -6,3 +6,8 @@ lemmy-all65.txt
 lemmy-rest.txt
 tried.txt
 wxchk.js
+
+__pycache__/
+*.py[cod]
+.env
+.env.*

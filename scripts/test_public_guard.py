@@ -37,6 +37,13 @@ class GuardTest(unittest.TestCase):
             with self.assertRaises(PrivateData):
                 check_text(fragment)
 
+    def test_private_material_in_free_text(self):
+        for candidate in ('a' * 60, '7' * 64, 'nsec1' + 'q' * 58,
+                          'ghp_' + 't' * 36, 'sk-' + 'g' * 46,
+                          'priv_hex="synthetic"', 'demo%2540example.invalid'):
+            with self.assertRaises(PrivateData):
+                check_text(candidate)
+
     def test_literal_secrets(self):
         for statement in ('password = "example"', 'priv_hex = "example"',
                           'payload = {"access_token":"example"}'):

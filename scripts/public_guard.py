@@ -16,9 +16,15 @@ FIELDS = {
     'twitterAccounts': {'id', 'handle', 'role', 'browser', 'note', 'url'},
 }
 PRIVATE_FIELD = re.compile(
-    r'(?i)^(?:account|password|passwd|pwd|passphrase|api[_-]?key|token|access[_-]?token|'
+    r'(?i)^(?:account|email|login|password|passwd|pwd|passphrase|api[_-]?key|token|access[_-]?token|'
     r'secret|private[_-]?key|priv_hex|client[_-]?secret|credentials?|密码|凭据|口令|令牌|密钥)$')
 SIGNALS = (
+    # Public Nostr event IDs and document references also use 64 hex characters.
+    re.compile(r'(?i)(?<![a-z0-9/~=>])[a-f0-9]{64}(?![a-z0-9])'),
+    re.compile(r'(?i)(?:priv_hex|private[_ -]?key|nsec|私钥|secret|签名密钥).{0,30}[a-f0-9]{64}'),
+    re.compile(r'(?i)(?<![a-z0-9])(?:[a-f0-9]{60}|nsec1[a-z0-9]{58})(?![a-z0-9])'),
+    re.compile(r'(?i)\b(?:gh[pousr]_[a-z0-9]{30,}|github_pat_[a-z0-9_]{40,}|sk-[a-z0-9_-]{24,})\b'),
+    re.compile(r'(?i)(?:account|email|login|priv_hex|passphrase|密码|密钥|令牌)["\']?\s*[:：=]\s*["\'][^"\'\s]+'),
     re.compile(r'(?i)(?:凭据|凭证|登录信息|账号密码|credentials?)\s*[:：=]'),
     re.compile(r'(?i)(?:凭据|凭证|登录信息|账号密码|credentials?)\s+[^\s，。；<>]{1,90}\s+[/|]\s*\S+'),
     re.compile(r'(?i)(?:password|passwd|passphrase|pwd|api[_ -]?key|access[_ -]?token|'
@@ -36,9 +42,14 @@ class PrivateData(ValueError):
 
 
 def check_text(text):
-    for value in {text, unquote(html.unescape(text))}:
+    value = text
+    for _ in range(3):
         if any(rule.search(value) for rule in SIGNALS):
             raise PrivateData('Possible private information in public content.')
+        decoded = unquote(html.unescape(value))
+        if decoded == value:
+            break
+        value = decoded
 
 
 def unique_fields(pairs):
